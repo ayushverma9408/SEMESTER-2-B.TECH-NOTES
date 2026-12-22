@@ -66,9 +66,9 @@ A variable is **free** if it is not controlled by a quantifier. A variable is **
 
 Example:
 
-$
+$$
 \forall x\,(x+y=0)
-$
+$$
 
 - $x$ is bound by $\forall x$.
 - $y$ is free.
@@ -77,9 +77,9 @@ The expression still depends on $y$, so it is not a complete proposition until $
 
 Compare:
 
-$
+$$
 \forall x\,\exists y\,(x+y=0)
-$
+$$
 
 Both $x$ and $y$ are bound. Given a specified domain, this is a proposition.
 
@@ -87,9 +87,9 @@ Both $x$ and $y$ are bound. Given a specified domain, this is a proposition.
 
 The symbol $\forall$ means **for all**, **for every**, or **for each**.
 
-$
+$$
 \forall x\,P(x)
-$
+$$
 
 This says that $P(x)$ is true for every value of $x$ in the domain.
 
@@ -97,9 +97,9 @@ Example:
 
 Let the domain be the integers and let $P(x)$ be $x+0=x$.
 
-$
+$$
 \forall x\in\mathbb Z,\;x+0=x
-$
+$$
 
 This statement is true because adding zero leaves every integer unchanged.
 
@@ -107,9 +107,9 @@ Counterexample idea: To show that a universal statement is false, it is enough t
 
 For example:
 
-$
+$$
 \forall x\in\mathbb Z,\;x^2>x
-$
+$$
 
 This is false. Choose $x=0$: $0^2>0$ becomes $0>0$, which is false.
 
@@ -119,17 +119,17 @@ That single counterexample disproves the universal statement.
 
 The symbol $\exists$ means **there exists at least one** value in the domain for which the predicate is true.
 
-$
+$$
 \exists x\,P(x)
-$
+$$
 
 Example:
 
 Let the domain be the integers and $P(x)$ be $x^2=9$.
 
-$
+$$
 \exists x\in\mathbb Z,\;x^2=9
-$
+$$
 
 This is true because $x=3$ (and also $x=-3$) satisfies the condition.
 
@@ -141,15 +141,15 @@ To show an existential statement is false, the predicate must fail for every val
 
 The symbol $\exists!$ means **there exists exactly one** value satisfying the condition.
 
-$
+$$
 \exists!x\,P(x)
-$
+$$
 
 Example, with the domain of integers:
 
-$
+$$
 \exists!x\in\mathbb Z,\;x+4=0
-$
+$$
 
 This is true because exactly one integer, $x=-4$, satisfies the equation.
 
@@ -160,12 +160,12 @@ Compare:
 
 A useful logical expansion is:
 
-$
+$$
 \exists!x\,P(x)
 \equiv
 \exists x\left(P(x)\land
 \forall y\,(P(y)\rightarrow y=x)\right)
-$
+$$
 
 It says: some $x$ satisfies the predicate, and every value $y$ satisfying it must equal that $x$.
 
@@ -184,27 +184,27 @@ The safest method is:
 Domain: integers.  
 Let $E(x)$: “$x$ is even” and $O(x)$: “$x$ is odd”.
 
-$
+$$
 \forall x\in\mathbb Z,\;(E(x)\lor O(x))
-$
+$$
 
 ### Example 2: Some integer is negative
 
 Domain: integers.  
 Let $N(x)$: “$x$ is negative”.
 
-$
+$$
 \exists x\in\mathbb Z,\;N(x)
-$
+$$
 
 ### Example 3: Every student studies at least one subject
 
 Let $S(x)$: “$x$ is a student” and $T(y)$: “$y$ is a subject”. Let $Studies(x,y)$ mean “student $x$ studies subject $y$”.
 
-$
+$$
 \forall x\left(S(x)\rightarrow
 \exists y\,(T(y)\land Studies(x,y))\right)
-$
+$$
 
 Notice the implication: we are making a claim about every student, not every possible object in the domain.
 
@@ -212,10 +212,10 @@ Notice the implication: we are making a claim about every student, not every pos
 
 Using the same predicates:
 
-$
+$$
 \exists x\left(S(x)\land
 \forall y\,(T(y)\rightarrow Studies(x,y))\right)
-$
+$$
 
 This says that at least one student studies all subjects.
 
@@ -225,11 +225,11 @@ This is one of the most important rules in predicate logic.
 
 ### Rule 1: Negation of “for all”
 
-$
+$$
 \neg(\forall x\,P(x))
 \equiv
 \exists x\,\neg P(x)
-$
+$$
 
 Meaning:
 
@@ -245,11 +245,11 @@ It does **not** mean that no student passed.
 
 ### Rule 2: Negation of “there exists”
 
-$
+$$
 \neg(\exists x\,P(x))
 \equiv
 \forall x\,\neg P(x)
-$
+$$
 
 Meaning:
 
@@ -274,21 +274,21 @@ Negation: No integer is divisible by 7.
 
 Original:
 
-$
+$$
 \forall x\in\mathbb Z,\;(x>0\rightarrow x^2>0)
-$
+$$
 
 Negate the universal quantifier:
 
-$
+$$
 \exists x\in\mathbb Z,\;\neg(x>0\rightarrow x^2>0)
-$
+$$
 
 Use $\neg(A\rightarrow B)\equiv A\land\neg B$:
 
-$
+$$
 \exists x\in\mathbb Z,\;(x>0\land x^2\leq 0)
-$
+$$
 
 The negation says that there is a positive integer whose square is not positive.
 
@@ -307,9 +307,9 @@ Consider two statements over the integers:
 
 ### Statement A
 
-$
+$$
 \forall x\in\mathbb Z,\;\exists y\in\mathbb Z,\;(y>x)
-$
+$$
 
 Meaning: For every integer $x$, we can find an integer $y$ greater than it.
 
@@ -317,9 +317,9 @@ This is **true**. For any chosen $x$, take $y=x+1$.
 
 ### Statement B
 
-$
+$$
 \exists y\in\mathbb Z,\;\forall x\in\mathbb Z,\;(y>x)
-$
+$$
 
 Meaning: There is one integer $y$ that is greater than every integer $x$.
 
@@ -327,11 +327,11 @@ This is **false**. No greatest integer exists.
 
 Therefore:
 
-$
+$$
 \forall x\,\exists y\,P(x,y)
 \not\equiv
 \exists y\,\forall x\,P(x,y)
-$
+$$
 
 **Intuition:**
 
@@ -353,25 +353,25 @@ Change each quantifier as the negation moves inward, then negate the predicate.
 
 Example:
 
-$
+$$
 \neg\left(\forall x\,\exists y\,P(x,y)\right)
-$
+$$
 
 First change $\forall x$ to $\exists x$, then change $\exists y$ to $\forall y$:
 
-$
+$$
 \exists x\,\forall y\,\neg P(x,y)
-$
+$$
 
 In words: There is at least one $x$ for which no $y$ makes $P(x,y)$ true.
 
 Another example:
 
-$
+$$
 \neg\left(\exists x\,\forall y\,P(x,y)\right)
 \equiv
 \forall x\,\exists y\,\neg P(x,y)
-$
+$$
 
 Do not simply put a negation in front of the predicate while leaving the quantifiers unchanged.
 
@@ -403,9 +403,9 @@ Let $P(x): x^2=16$, with domain $\mathbb Z$.
 
 Let the domain be $\mathbb R$.
 
-$
+$$
 \forall x\in\mathbb R,\;(x^2\geq 0)
-$
+$$
 
 ### Question 3 — Negate the statement
 
@@ -415,15 +415,15 @@ Assume $\mathbb N=\{1,2,3,\ldots\}$. Let $P(x)$ mean $x>0$.
 
 Original:
 
-$
+$$
 \forall x\in\mathbb N,\;P(x)
-$
+$$
 
 Negation:
 
-$
+$$
 \exists x\in\mathbb N,\;\neg P(x)
-$
+$$
 
 That is: There exists a natural number that is not positive. Under this convention for natural numbers, the original statement is true and its negation is false.
 
@@ -431,17 +431,17 @@ That is: There exists a natural number that is not positive. Under this conventi
 
 Over the integers, determine the truth of:
 
-$
+$$
 \forall x\,\exists y\;(x+y=0)
-$
+$$
 
 True: for every integer $x$, choose $y=-x$.
 
 Now consider:
 
-$
+$$
 \exists y\,\forall x\;(x+y=0)
-$
+$$
 
 False: one fixed integer $y$ cannot equal $-x$ for every integer $x$.
 
