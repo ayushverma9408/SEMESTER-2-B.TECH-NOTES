@@ -46,7 +46,7 @@ Avoid the oversimplification that every thermoplastic is flexible or every therm
 
 Polyethylene is an addition polymer made from ethene:
 
-$$n\\,CH_2=CH_2 \\longrightarrow [-CH_2-CH_2-]_n$$
+$$n\,CH_2=CH_2 \longrightarrow [-CH_2-CH_2-]_n$$
 
 The repeat unit is \(-CH_2-CH_2-\).
 
@@ -105,7 +105,7 @@ HDPE has less branching, allowing chains to pack more closely. LDPE has more bra
 Thermoplastics soften repeatedly on heating and are commonly linear/branched. Thermosets form cross-linked networks during curing and do not remelt on reheating.
 
 **Q4. Write the formation reaction and two uses of polyethylene. (3 marks)**  
-$$n\\,CH_2=CH_2 \\rightarrow [-CH_2-CH_2-]_n$$
+$$n\,CH_2=CH_2 \rightarrow [-CH_2-CH_2-]_n$$
 It is used in packaging films and containers; HDPE is also used for pipes.
 
 ## 9. Practice
