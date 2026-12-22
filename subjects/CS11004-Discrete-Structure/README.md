@@ -24,6 +24,10 @@
 2. [08 — Set Operations and Laws](Unit-02-Sets-Functions-Algebra/08-Set-Operations-and-Laws.md)
 3. [09 — Cardinality and Countability](Unit-02-Sets-Functions-Algebra/09-Cardinality-and-Countability.md)
 4. [10 — Inductive Definitions](Unit-02-Sets-Functions-Algebra/10-Inductive-Definitions.md)
+5. [11 — Relations: Fundamentals and Representations](Unit-02-Sets-Functions-Algebra/11-Relations-Fundamentals-and-Representations.md)
+6. [12 — Properties of Relations](Unit-02-Sets-Functions-Algebra/12-Properties-of-Relations.md)
+7. [13 — Equivalence Relations and Partitions](Unit-02-Sets-Functions-Algebra/13-Equivalence-Relations-and-Partitions.md)
+8. [14 — Partial Orders, Posets and Hasse Diagrams](Unit-02-Sets-Functions-Algebra/14-Partial-Orders-Posets-and-Hasse-Diagrams.md)
 
 ## Study material
 
