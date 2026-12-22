@@ -75,13 +75,13 @@ If $|A|=3$ and $|B|=4$, then $|A\times B|=12$.
 If a set has $n$ distinct elements, the number of ways to choose exactly $r$ of them is:
 
 $$
-\binom nr=\frac{n!}{r!(n-r)!}
+\binom{n}{r}=\frac{n!}{r!(n-r)!}
 $$
 
 Example: The number of 2-element subsets of a 5-element set is:
 
 $$
-\binom52=\frac{5!}{2!3!}=10
+\binom{5}{2}=\frac{5!}{2!3!}=10
 $$
 
 This connects cardinality with combinations, which will be studied in Unit III.
