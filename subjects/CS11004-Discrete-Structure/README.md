@@ -18,6 +18,10 @@
 5. [05 — Introduction to Proofs and Proof Methods](Unit-01-Logic/05-Introduction-to-Proofs-and-Proof-Methods.md)
 6. [06 — Mathematical Induction](Unit-01-Logic/06-Mathematical-Induction.md)
 
+## Unit II — Set Theory, Functions and Algebraic Structures
+
+1. [07 — Set Theory Fundamentals](Unit-02-Sets-Functions-Algebra/07-Set-Theory-Fundamentals.md)
+
 ## Study material
 
 - [ ] Unit notes and proof templates
