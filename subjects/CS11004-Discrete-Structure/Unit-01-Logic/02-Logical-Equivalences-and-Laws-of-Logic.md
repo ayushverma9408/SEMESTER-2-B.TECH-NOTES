@@ -356,8 +356,8 @@ Try these without looking at the answer check.
 1. (p \land (p \lor q))
 2. (p \lor (p \land q))
 3. (\neg(\neg p))
-4. (\neg(p \lor F)\)
-5. (\neg(p \land F)\)
+4. $\neg(p \lor F)$
+5. $\neg(p \land F)$
 
 ### D. Reasoning
 
