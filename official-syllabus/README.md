@@ -19,6 +19,5 @@ The CSE department section begins after the earlier department sections in the P
 - ME12002 — Workshop Practice
 - EE12002 — Electrical and Electronics Science Laboratory
 - CY12002 — Chemistry Laboratory
-- HS11001/11002 — English for Technical Communication (listed for Ist / IInd semester; verify section allocation)
 
 This index is a navigation aid, not a replacement for the institute's official syllabus or department timetable.
