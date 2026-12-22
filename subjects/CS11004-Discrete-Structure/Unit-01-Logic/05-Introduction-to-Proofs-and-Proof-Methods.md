@@ -12,9 +12,9 @@ A proof is not merely a collection of examples. Examples can help us discover a 
 
 For example, checking that
 
-$
+$$
 1+3=4,\quad 1+3+5=9,\quad 1+3+5+7=16
-$
+$$
 
 suggests that the sum of the first $n$ odd positive integers is $n^2$. These checks alone do not prove the formula for every positive integer $n$.
 
@@ -38,15 +38,15 @@ Let $a$ and $b$ be any two even integers.
 
 Then, by the definition of even integers, there exist integers $m,n$ such that
 
-$
+$$
 a=2m,\qquad b=2n.
-$
+$$
 
 Therefore,
 
-$
+$$
 a+b=2m+2n=2(m+n).
-$
+$$
 
 Since integers are closed under addition, $m+n$ is an integer. Hence $a+b$ is twice an integer, so it is even.
 
@@ -74,9 +74,9 @@ A **direct proof** starts from the hypothesis and uses definitions and valid ded
 
 General structure for an implication:
 
-$
+$$
 P\rightarrow Q
-$
+$$
 
 Assume $P$ is true, then derive $Q$.
 
@@ -86,16 +86,16 @@ Let $a,b$ be odd integers.
 
 By definition, there exist integers $m,n$ such that
 
-$
+$$
 a=2m+1,\qquad b=2n+1.
-$
+$$
 
 Then
 
-$
+$$
 a+b=2m+1+2n+1
 =2(m+n+1).
-$
+$$
 
 Since $m+n+1$ is an integer, $a+b$ is even.
 
@@ -107,9 +107,9 @@ Since $a\mid c$, there exists an integer $n$ such that $c=an$.
 
 Adding,
 
-$
+$$
 b+c=am+an=a(m+n).
-$
+$$
 
 As $m+n\in\mathbb Z$, we have $a\mid(b+c)$.
 
@@ -121,11 +121,11 @@ Use it when the hypothesis naturally gives an expression that can be transformed
 
 An implication and its contrapositive are logically equivalent:
 
-$
+$$
 P\rightarrow Q
 \equiv
 \neg Q\rightarrow\neg P.
-$
+$$
 
 So instead of proving $P\rightarrow Q$, we can prove $\neg Q\rightarrow\neg P$.
 
@@ -133,23 +133,23 @@ So instead of proving $P\rightarrow Q$, we can prove $\neg Q\rightarrow\neg P$.
 
 We want to prove:
 
-$
+$$
 n^2\text{ even}\rightarrow n\text{ even}.
-$
+$$
 
 The contrapositive is:
 
-$
+$$
 n\text{ odd}\rightarrow n^2\text{ odd}.
-$
+$$
 
 Assume $n$ is odd. Then $n=2k+1$ for some integer $k$.
 
-$
+$$
 n^2=(2k+1)^2
 =4k^2+4k+1
 =2(2k^2+2k)+1.
-$
+$$
 
 This is odd. Hence the contrapositive is true, so the original implication is true.
 
@@ -176,9 +176,9 @@ Suppose, for contradiction, that a greatest integer $N$ exists.
 
 But $N+1$ is also an integer, and
 
-$
+$$
 N+1>N.
-$
+$$
 
 This contradicts the assumption that $N$ is the greatest integer.
 
@@ -190,29 +190,29 @@ Assume for contradiction that $\sqrt 2$ is rational.
 
 Then it can be written in lowest terms as
 
-$
+$$
 \sqrt2=\frac ab
-$
+$$
 
 where $a,b$ are integers, $b\neq0$, and $a,b$ have no common factor greater than 1.
 
 Squaring,
 
-$
+$$
 2=\frac{a^2}{b^2}
 \quad\Rightarrow\quad
 a^2=2b^2.
-$
+$$
 
 Thus $a^2$ is even, which implies $a$ is even. Write $a=2k$.
 
 Substitute:
 
-$
+$$
 4k^2=2b^2
 \quad\Rightarrow\quad
 b^2=2k^2.
-$
+$$
 
 Therefore $b$ is also even.
 
@@ -238,9 +238,9 @@ Every integer is either even or odd.
 
 Then $n=2k$, so
 
-$
+$$
 n(n+1)=2k(n+1),
-$
+$$
 
 which is even.
 
@@ -270,9 +270,9 @@ Therefore, the claim is false.
 
 For a claim of the form
 
-$
+$$
 \forall x\in D,\;P(x),
-$
+$$
 
 find one $c\in D$ such that $P(c)$ is false.
 
@@ -284,15 +284,15 @@ Then the original statement is disproved.
 
 A statement
 
-$
+$$
 P\leftrightarrow Q
-$
+$$
 
 means both directions are true:
 
-$
+$$
 (P\rightarrow Q)\land(Q\rightarrow P).
-$
+$$
 
 Therefore, to prove “$P$ if and only if $Q$”:
 
@@ -303,9 +303,9 @@ Therefore, to prove “$P$ if and only if $Q$”:
 
 **Forward direction:** If $n$ is even, write $n=2k$. Then
 
-$
+$$
 n^2=4k^2=2(2k^2),
-$
+$$
 
 so $n^2$ is even.
 
@@ -370,9 +370,9 @@ Prove that the product of two even integers is even.
 
 Let $a=2m$ and $b=2n$, where $m,n\in\mathbb Z$.
 
-$
+$$
 ab=(2m)(2n)=2(2mn).
-$
+$$
 
 Since $2mn$ is an integer, $ab$ is even.
 
@@ -390,9 +390,9 @@ Disprove: For all integers $n$, $n^2+n+41$ is prime.
 
 Take $n=41$:
 
-$
+$$
 41^2+41+41=41(41+1+1)=41\cdot43.
-$
+$$
 
 This is composite, so the universal claim is false.
 
