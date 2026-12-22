@@ -93,3 +93,13 @@
 | 36 | [Applications of Generating Functions](Unit-03-Elementary-Combinatorics/36-Applications-of-Generating-Functions.md) |
 | 37 | [Catalan Numbers](Unit-03-Elementary-Combinatorics/37-Catalan-Numbers.md) |
 | 38 | [Fibonacci Numbers and Their Properties](Unit-03-Elementary-Combinatorics/38-Fibonacci-Numbers-and-Their-Properties.md) |
+
+
+## Unit IV — Number Theory
+
+| Lesson | Topic |
+|---|---|
+| 39 | [Divisibility and Integer Properties](Unit-04-Number-Theory/39-Divisibility-and-Integer-Properties.md) |
+| 40 | [Modular Arithmetic](Unit-04-Number-Theory/40-Modular-Arithmetic.md) |
+| 41 | [Integer Representations and Algorithms](Unit-04-Number-Theory/41-Integer-Representations-and-Algorithms.md) |
+| 42 | [Prime Numbers and Factorisation](Unit-04-Number-Theory/42-Prime-Numbers-and-Factorisation.md) |
