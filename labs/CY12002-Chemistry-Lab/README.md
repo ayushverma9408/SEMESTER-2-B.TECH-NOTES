@@ -2,13 +2,26 @@
 
 **Semester:** II · **L-T-P-C:** 0-0-2-1
 
-This folder is reserved for the Semester II chemistry practical list, experiment write-ups, observation tables and viva preparation.
+## Experiments listed in the official syllabus
 
-- [ ] Transcribe the exact experiment list from the official syllabus
-- [ ] Experiment records
-- [ ] Observation tables and calculations
-- [ ] Viva questions
+1. Determine total hardness of pond/supplied water using standard EDTA solution.
+2. Estimate magnesium in the supplied solution using standard EDTA.
+3. Estimate calcium in the supplied solution using standard EDTA.
+4. Determine dissolved oxygen (DO) of lake water.
+5. Determine total alkalinity of the supplied aqueous solution.
+6. Determine the strength of KMnO₄ solution using standard oxalic acid.
+7. Determine Fe(II) in the supplied solution using standard KMnO₄.
+8. Determine Fe(III) in the supplied solution using standard K₂Cr₂O₇.
+9. Quantitatively determine copper(II) using standard sodium thiosulfate (hypo) solution.
+10. Estimate calcium in milk powder using standard EDTA.
+11. Detect special elements in supplied organic compounds.
+12. Determine functional groups in supplied organic compounds.
+13. Prepare copper(II) glycinato complex.
+14. Determine relative viscosity of the given organic compound using an Ostwald viscometer.
+15. Determine surface tension of the given organic compound using a stalagmometer.
 
-**Important:** Add experiments only after checking the CY12002 list in the official NIT Silchar PDF. Do not substitute a generic chemistry-lab list.
+## Lab record template
 
-**Official source:** [NIT Silchar NEP UG syllabus PDF](https://www.nits.ac.in/storage/files/ug-syllabus-1st-2nd-3rd-4th-final-nep-19-nov-26-uploaded-website.pdf), CSE department section, CY12002.
+For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reactions · Procedure · Observation table · Calculations · Result · Precautions · Viva questions**.
+
+**Official source:** NIT Silchar NEP UG syllabus, CSE department section, CY12002, Semester II.
