@@ -129,7 +129,7 @@ Form a PDE by eliminating the arbitrary constants or function:
 
 ### Answer check
 
-1. Since $p=a$, $q=b$, and $z=ax+by+c$, differentiating twice gives $z_{xx}=0$ and $z_{yy}=0$; one valid PDE consequence is $z_{xx}=0$ and $z_{yy}=0$. The full family with three arbitrary constants requires two independent differentiations to eliminate $a,b$ and a remaining relation involving $c$ cannot be removed by first derivatives alone; a second-order relation is needed.
+1. Since $p=a$ and $q=b$, the first derivatives are constants. Differentiate again to eliminate all three constants: $z_{xx}=0$, $z_{xy}=0$, and $z_{yy}=0$. These second-order PDE conditions describe the family of planes $z=ax+by+c$.
 2. $p=2(x+a)$, so $a=p/2-x$. Also $q=2y$. Eliminate $a$: $z=p^2/4+y^2$.
 3. $p=\\phi'(x-y)$ and $q=-\\phi'(x-y)$, so $p+q=0$.
 4. $p=y\\phi'(xy)$ and $q=x\\phi'(xy)$, so $xp-yq=0$.
