@@ -57,6 +57,12 @@
 | 31 | [Time and Frequency Shifting Properties](Unit-03-Laplace-and-Fourier-Transforms/31-Time-and-Frequency-Shifting-Properties-of-Fourier-Transforms.md) |
 | 32 | [Fourier Sine and Cosine Transforms](Unit-03-Laplace-and-Fourier-Transforms/32-Fourier-Sine-and-Cosine-Transforms.md) |
 
+## Unit IV — Numerical Analysis
+
+| Lesson | Topic |
+|---|---|
+| 36 | [Finite Differences and Difference Operators](Unit-04-Numerical-Analysis/36-Finite-Differences-and-Difference-Operators.md) |
+
 ## Study material
 
 - [ ] Unit 1 notes
