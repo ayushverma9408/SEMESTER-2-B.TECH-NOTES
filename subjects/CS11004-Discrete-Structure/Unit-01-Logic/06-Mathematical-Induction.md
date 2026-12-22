@@ -29,23 +29,23 @@ If:
 
 **Base case:**
 
-$
+$$
 P(n_0)\text{ is true}
-$
+$$
 
 and
 
 **Inductive step:**
 
-$
+$$
 P(k)\rightarrow P(k+1)
-$
+$$
 
 for an arbitrary integer $k\geq n_0$, then
 
-$
+$$
 P(n)\text{ is true for every integer }n\geq n_0.
-$
+$$
 
 The statement $P(k)$ assumed in the inductive step is called the **induction hypothesis**.
 
@@ -63,25 +63,25 @@ The statement $P(k)$ assumed in the inductive step is called the **induction hyp
 
 Prove that
 
-$
+$$
 1+2+\cdots+n=\frac{n(n+1)}2
-$
+$$
 
 for every positive integer $n$.
 
 ### Step 1: Define the statement
 
-$
+$$
 P(n):\quad 1+2+\cdots+n=\frac{n(n+1)}2.
-$
+$$
 
 ### Step 2: Base case
 
 For $n=1$:
 
-$
+$$
 LHS=1,\qquad RHS=\frac{1(1+1)}2=1.
-$
+$$
 
 Both sides are equal. So $P(1)$ is true.
 
@@ -89,22 +89,22 @@ Both sides are equal. So $P(1)$ is true.
 
 Assume $P(k)$ is true for some arbitrary positive integer $k$:
 
-$
+$$
 1+2+\cdots+k=\frac{k(k+1)}2.
-$
+$$
 
 ### Step 4: Prove $P(k+1)$
 
 We need to show:
 
-$
+$$
 1+2+\cdots+k+(k+1)
 =\frac{(k+1)(k+2)}2.
-$
+$$
 
 Using the induction hypothesis:
 
-$
+$$
 \begin{aligned}
 LHS
 &=\frac{k(k+1)}2+(k+1)\\
@@ -112,7 +112,7 @@ LHS
 &=\frac{(k+1)(k+2)}2\\
 &=RHS.
 \end{aligned}
-$
+$$
 
 Thus $P(k+1)$ is true.
 
@@ -120,9 +120,9 @@ Thus $P(k+1)$ is true.
 
 The base case and inductive step are established. Therefore,
 
-$
+$$
 \boxed{1+2+\cdots+n=\frac{n(n+1)}2}
-$
+$$
 
 for all positive integers $n$.
 
@@ -130,9 +130,9 @@ for all positive integers $n$.
 
 Prove that
 
-$
+$$
 1+3+5+\cdots+(2n-1)=n^2
-$
+$$
 
 for every positive integer $n$.
 
@@ -140,19 +140,19 @@ for every positive integer $n$.
 
 **Induction hypothesis:** Assume
 
-$
+$$
 1+3+\cdots+(2k-1)=k^2.
-$
+$$
 
 **Inductive step:** The next odd number is $2(k+1)-1=2k+1$.
 
-$
+$$
 \begin{aligned}
 1+3+\cdots+(2k-1)+(2k+1)
 &=k^2+2k+1\\
 &=(k+1)^2.
 \end{aligned}
-$
+$$
 
 This is the required formula for $k+1$.
 
@@ -162,31 +162,31 @@ Hence the identity holds for every positive integer $n$.
 
 Prove that
 
-$
+$$
 7^n-1
-$
+$$
 
 is divisible by 6 for every positive integer $n$.
 
 **Base case:** For $n=1$,
 
-$
+$$
 7^1-1=6,
-$
+$$
 
 which is divisible by 6.
 
 **Induction hypothesis:** Assume that for some $k\geq1$,
 
-$
+$$
 7^k-1=6m
-$
+$$
 
 for an integer $m$.
 
 **Inductive step:**
 
-$
+$$
 \begin{aligned}
 7^{k+1}-1
 &=7\cdot7^k-1\\
@@ -194,7 +194,7 @@ $
 &=7(6m)+6\\
 &=6(7m+1).
 \end{aligned}
-$
+$$
 
 Since $7m+1$ is an integer, $7^{k+1}-1$ is divisible by 6.
 
@@ -204,33 +204,33 @@ Therefore, the result holds for every positive integer $n$.
 
 Prove that
 
-$
+$$
 2^n\geq n+1
-$
+$$
 
 for every non-negative integer $n$.
 
 **Base case:** For $n=0$,
 
-$
+$$
 2^0=1\geq1=0+1.
-$
+$$
 
 **Induction hypothesis:** Assume $2^k\geq k+1$.
 
 **Inductive step:**
 
-$
+$$
 2^{k+1}=2\cdot2^k
 \geq2(k+1)
 =2k+2.
-$
+$$
 
 Since $2k+2\geq k+2$ for $k\geq0$,
 
-$
+$$
 2^{k+1}\geq k+2.
-$
+$$
 
 This is the desired statement for $k+1$.
 
@@ -280,9 +280,9 @@ We use strong induction.
 - If $k+1$ is prime, the result is already true.
 - If $k+1$ is composite, then by the definition of composite numbers,
 
-$
+$$
 k+1=ab
-$
+$$
 
 where $1<a<k+1$ and $1<b<k+1$.
 
@@ -323,15 +323,15 @@ Induction is particularly useful for proving properties of sequences defined rec
 
 Example: Let
 
-$
+$$
 a_1=1,\qquad a_{n+1}=a_n+2.
-$
+$$
 
 Claim:
 
-$
+$$
 a_n=2n-1.
-$
+$$
 
 **Base case:** $a_1=1=2(1)-1$.
 
@@ -339,7 +339,7 @@ $
 
 **Inductive step:**
 
-$
+$$
 \begin{aligned}
 a_{k+1}
 &=a_k+2\\
@@ -347,7 +347,7 @@ a_{k+1}
 &=2k+1\\
 &=2(k+1)-1.
 \end{aligned}
-$
+$$
 
 Thus the formula holds for all positive integers $n$.
 
@@ -421,38 +421,38 @@ Attempt these before checking the solutions.
 **B. Proof hints**
 
 6. Use the formula for $k$, then add $k+1$:
-$
+$$
 \frac{k(k+1)}2+(k+1)=\frac{(k+1)(k+2)}2.
-$
+$$
 
 7. Add the next odd number $2k+1$:
-$
+$$
 k^2+(2k+1)=(k+1)^2.
-$
+$$
 
 8. Base case $n=0$: $1\geq1$. If $3^k\geq2k+1$, then
-$
+$$
 3^{k+1}\geq3(2k+1)=6k+3\geq2k+3=2(k+1)+1.
-$
+$$
 
 9. Base case $n=0$: $5^0-1=0$. If $5^k-1=4m$, then
-$
+$$
 5^{k+1}-1=5(5^k-1)+4=4(5m+1).
-$
+$$
 
 10. Base case $n=1$: $1^3-1=0$. If $k^3-k$ is divisible by 3, then
-$
+$$
 (k+1)^3-(k+1)
 =(k^3-k)+3k(k+1),
-$
+$$
 which is divisible by 3.
 
 **C. Strong induction and reasoning**
 
 11. Base cases: $12=4\cdot3$, $13=4\cdot2+5$, $14=4+2\cdot5$, and $15=3\cdot5$. For $n\geq16$, assume the claim for all integers from 12 through $k$. Then $k-3\geq12$, so by the hypothesis $k-3=4a+5b$. Thus
-$
+$$
 k+1=(k-3)+4=4(a+1)+5b.
-$
+$$
 The result follows by strong induction.
 
 12. The base case establishes the first value. The inductive step carries truth from each value to its successor, so the result propagates to every later positive integer.
