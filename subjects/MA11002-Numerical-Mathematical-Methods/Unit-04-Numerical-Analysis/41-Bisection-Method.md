@@ -114,7 +114,7 @@ Keep \([1.5,1.625]\).
 | 2 | 1.5000 | 2.0000 | 1.7500 | Positive |
 | 3 | 1.5000 | 1.7500 | 1.6250 | Positive |
 | 4 | 1.5000 | 1.6250 | 1.5625 | Positive |
-| 5 | 1.5000 | 1.5625 | 1.53125 | Negative |
+| 5 | 1.5000 | 1.5625 | 1.53125 | Positive |
 
 The interval keeps shrinking around the root.
 
