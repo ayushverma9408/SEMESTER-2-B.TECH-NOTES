@@ -9,6 +9,15 @@
 3. **Elementary Combinatorics (10 hours):** Counting principles; permutations and combinations; binomial coefficients and identities; generalized permutations/combinations; Stirling numbers of the second kind; pigeonhole and inclusion-exclusion principles; recurrence relations; linear recurrence solutions; generating functions; Catalan and Fibonacci numbers.
 4. **Number Theory (10 hours):** Divisibility and modular arithmetic; integer representations and algorithms; primes; GCD and Euclid's algorithm; congruences and applications; Fermat's Little Theorem; Chinese Remainder Theorem; cryptography applications.
 
+## Unit I — Logic
+
+1. [01 — Propositions and Logical Connectives](Unit-01-Logic/01-Propositions-and-Logical-Connectives.md)
+2. Logical Equivalences and Laws of Logic — coming next
+3. Predicates and Quantifiers — planned
+4. Rules of Inference — planned
+5. Introduction to Proofs and Proof Methods — planned
+6. Mathematical Induction — planned
+
 ## Study material
 
 - [ ] Unit notes and proof templates
