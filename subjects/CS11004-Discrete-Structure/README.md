@@ -85,3 +85,7 @@
 | 28 | [Permutations and Combinations](Unit-03-Elementary-Combinatorics/28-Permutations-and-Combinations.md) |
 | 29 | [Binomial Coefficients and Identities](Unit-03-Elementary-Combinatorics/29-Binomial-Coefficients-and-Identities.md) |
 | 30 | [Generalized Permutations and Combinations](Unit-03-Elementary-Combinatorics/30-Generalized-Permutations-and-Combinations.md) |
+| 31 | [Stirling Numbers of the Second Kind](Unit-03-Elementary-Combinatorics/31-Stirling-Numbers-of-the-Second-Kind.md) |
+| 32 | [Pigeonhole and Inclusion–Exclusion Principles](Unit-03-Elementary-Combinatorics/32-Pigeonhole-and-Inclusion-Exclusion-Principles.md) |
+| 33 | [Recurrence Relations](Unit-03-Elementary-Combinatorics/33-Recurrence-Relations.md) |
+| 34 | [Solving Linear Recurrence Relations](Unit-03-Elementary-Combinatorics/34-Solving-Linear-Recurrence-Relations.md) |
