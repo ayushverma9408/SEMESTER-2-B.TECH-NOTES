@@ -20,7 +20,7 @@ Bioethanol is ethanol produced from biomass, commonly sugar- or starch-containin
 
 A simplified fermentation equation for glucose is:
 
-$$C_6H_{12}O_6 \\rightarrow 2C_2H_5OH+2CO_2$$
+$$C_6H_{12}O_6 \rightarrow 2C_2H_5OH+2CO_2$$
 
 Uses:
 - blended with petrol in suitable engines,
@@ -36,7 +36,7 @@ Biodiesel consists mainly of fatty-acid alkyl esters, commonly fatty-acid methyl
 
 A simplified reaction is **transesterification**:
 
-$$\\text{Triglyceride}+3\\text{Methanol}\\rightarrow3\\text{Fatty-acid methyl esters}+\\text{Glycerol}$$
+$$\text{Triglyceride}+3\text{Methanol}\rightarrow3\text{Fatty-acid methyl esters}+\text{Glycerol}$$
 
 A catalyst is commonly used.
 
@@ -123,7 +123,7 @@ The table gives broad uses, not fixed boiling-point boundaries.
 A biofuel is produced from biomass or biological material. Examples: bioethanol, biodiesel and biogas.
 
 **Q2. Write the fermentation equation for glucose. (2 marks)**  
-$$C_6H_{12}O_6\\rightarrow2C_2H_5OH+2CO_2$$
+$$C_6H_{12}O_6\rightarrow2C_2H_5OH+2CO_2$$
 
 **Q3. What is transesterification? (2 marks)**  
 It is the reaction of triglycerides with an alcohol, commonly methanol, to form fatty-acid esters (biodiesel) and glycerol.
