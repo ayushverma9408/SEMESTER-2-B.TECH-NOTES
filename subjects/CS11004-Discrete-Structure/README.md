@@ -103,3 +103,7 @@
 | 40 | [Modular Arithmetic](Unit-04-Number-Theory/40-Modular-Arithmetic.md) |
 | 41 | [Integer Representations and Algorithms](Unit-04-Number-Theory/41-Integer-Representations-and-Algorithms.md) |
 | 42 | [Prime Numbers and Factorisation](Unit-04-Number-Theory/42-Prime-Numbers-and-Factorisation.md) |
+| 43 | [GCD and Euclidean Algorithm](Unit-04-Number-Theory/43-GCD-and-Euclidean-Algorithm.md) |
+| 44 | [Extended Euclidean Algorithm and Bézout's Identity](Unit-04-Number-Theory/44-Extended-Euclidean-Algorithm-and-Bezouts-Identity.md) |
+| 45 | [Congruences and Their Applications](Unit-04-Number-Theory/45-Congruences-and-Their-Applications.md) |
+| 46 | [Fermat's Little Theorem](Unit-04-Number-Theory/46-Fermats-Little-Theorem.md) |
