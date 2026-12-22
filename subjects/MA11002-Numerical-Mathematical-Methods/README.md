@@ -31,6 +31,10 @@
 | 10 | [Charpit's Method](Unit-02-Partial-Differential-Equations/10-Charpits-Method.md) |
 | 11 | [Homogeneous Linear PDEs with Constant Coefficients](Unit-02-Partial-Differential-Equations/11-Homogeneous-Linear-PDEs-Constant-Coefficients.md) |
 | 12 | [Non-Homogeneous Linear PDEs with Constant Coefficients](Unit-02-Partial-Differential-Equations/12-Nonhomogeneous-Linear-PDEs-Constant-Coefficients.md) |
+| 13 | [Second-Order Linear PDEs with Constant Coefficients](Unit-02-Partial-Differential-Equations/13-Second-Order-Linear-PDEs-Constant-Coefficients.md) |
+| 14 | [Classification of Second-Order PDEs](Unit-02-Partial-Differential-Equations/14-Classification-of-Second-Order-PDEs.md) |
+| 15 | [Separation of Variables for PDEs](Unit-02-Partial-Differential-Equations/15-Separation-of-Variables-for-PDEs.md) |
+| 16 | [PDE Unit Revision and Solved Practice](Unit-02-Partial-Differential-Equations/16-PDE-Unit-Revision-and-Solved-Practice.md) |
 
 ## Study material
 
