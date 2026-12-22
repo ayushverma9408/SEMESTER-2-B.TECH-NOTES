@@ -27,6 +27,10 @@
 | 06 | [Formation of Partial Differential Equations](Unit-02-Partial-Differential-Equations/06-Formation-of-Partial-Differential-Equations.md) |
 | 07 | [Direct Integration of Partial Differential Equations](Unit-02-Partial-Differential-Equations/07-Direct-Integration-of-Partial-Differential-Equations.md) |
 | 08 | [Lagrange's Linear Partial Differential Equation](Unit-02-Partial-Differential-Equations/08-Lagranges-Linear-Partial-Differential-Equation.md) |
+| 09 | [First-Order Nonlinear Partial Differential Equations](Unit-02-Partial-Differential-Equations/09-First-Order-Nonlinear-Partial-Differential-Equations.md) |
+| 10 | [Charpit's Method](Unit-02-Partial-Differential-Equations/10-Charpits-Method.md) |
+| 11 | [Homogeneous Linear PDEs with Constant Coefficients](Unit-02-Partial-Differential-Equations/11-Homogeneous-Linear-PDEs-Constant-Coefficients.md) |
+| 12 | [Non-Homogeneous Linear PDEs with Constant Coefficients](Unit-02-Partial-Differential-Equations/12-Nonhomogeneous-Linear-PDEs-Constant-Coefficients.md) |
 
 ## Study material
 
