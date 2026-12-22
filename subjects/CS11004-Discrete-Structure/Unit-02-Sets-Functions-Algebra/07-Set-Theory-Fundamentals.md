@@ -24,9 +24,9 @@ We usually name sets using capital letters such as $A,B,S$, and write their elem
 
 Example:
 
-$
+$$
 A=\{2,4,6,8\}
-$
+$$
 
 Here, $2,4,6,8$ are elements of $A$.
 
@@ -45,9 +45,9 @@ For the set above, $4\in A$, but $5\notin A$.
 
 List every element between braces.
 
-$
+$$
 V=\{a,e,i,o,u\}
-$
+$$
 
 This is convenient when the set has a small number of elements.
 
@@ -55,17 +55,17 @@ This is convenient when the set has a small number of elements.
 
 Describe the property that every element must satisfy.
 
-$
+$$
 E=\{x\in\mathbb{N}\mid x\text{ is even and }x<10\}
-$
+$$
 
 Read the symbol $\mid$ as “such that”.
 
 The same set in roster form is:
 
-$
+$$
 E=\{2,4,6,8\}
-$
+$$
 
 The symbol $\mathbb{N}$ can have different conventions across textbooks. In these notes, we will state explicitly when zero is included. For this example, the result is unchanged either way.
 
@@ -87,9 +87,9 @@ Symbols: $\varnothing$ or $\{\}$.
 
 Example:
 
-$
+$$
 A=\{x\in\mathbb{N}\mid x<0\}=\varnothing
-$
+$$
 
 Do not confuse $\varnothing$ with $\{\varnothing\}$:
 - $\varnothing$ has zero elements.
@@ -99,39 +99,39 @@ Do not confuse $\varnothing$ with $\{\varnothing\}$:
 
 A set containing exactly one element is a singleton.
 
-$
+$$
 A=\{7\}
-$
+$$
 
 ### 4.3 Finite and infinite sets
 
 A set is **finite** if its elements can be counted and the count ends.
 
-$
+$$
 A=\{1,2,3,4\}
-$
+$$
 
 A set is **infinite** if it does not have a finite number of elements.
 
-$
+$$
 \mathbb{N}=\{1,2,3,\ldots\}
-$
+$$
 
 ### 4.4 Equal sets
 
 Two sets are equal if they contain exactly the same elements.
 
-$
+$$
 A=\{1,2,3\},\quad B=\{3,2,1\}
-$
+$$
 
 Therefore, $A=B$.
 
 The order of elements does not matter, and repeated listing does not create new elements:
 
-$
+$$
 \{1,1,2,3\}=\{1,2,3\}
-$
+$$
 
 ### 4.5 Universal set
 
@@ -139,9 +139,9 @@ The **universal set**, usually written $U$, is the complete collection of object
 
 For example, if we are discussing the numbers from 1 to 10, we may choose:
 
-$
+$$
 U=\{1,2,3,4,5,6,7,8,9,10\}
-$
+$$
 
 The universal set depends on the problem; there is no single universal set for every situation.
 
@@ -151,15 +151,15 @@ A set $A$ is a **subset** of $B$ if every element of $A$ is also an element of $
 
 Notation:
 
-$
+$$
 A\subseteq B
-$
+$$
 
 Example:
 
-$
+$$
 A=\{1,2\},\quad B=\{1,2,3,4\}
-$
+$$
 
 Since every element of $A$ occurs in $B$, $A\subseteq B$.
 
@@ -194,9 +194,9 @@ The **power set** of $A$, written $\mathcal{P}(A)$, is the set containing all su
 
 Example:
 
-$
+$$
 A=\{a,b\}
-$
+$$
 
 Its subsets are:
 - $\varnothing$
@@ -206,9 +206,9 @@ Its subsets are:
 
 Therefore,
 
-$
+$$
 \mathcal{P}(A)=\{\varnothing,\{a\},\{b\},\{a,b\}\}
-$
+$$
 
 Notice that the elements of a power set are themselves sets.
 
@@ -216,9 +216,9 @@ Notice that the elements of a power set are themselves sets.
 
 If a finite set has $n$ distinct elements, then:
 
-$
+$$
 \boxed{|\mathcal{P}(A)|=2^n}
-$
+$$
 
 Reason: for each element, there are two independent choices:
 - include it in a subset;
@@ -234,17 +234,17 @@ Example: If $A=\{1,2,3\}$, then it has $2^3=8$ subsets.
 
 Write the set
 
-$
+$$
 A=\{x\in\mathbb{Z}\mid -2\le x<3\}
-$
+$$
 
 in roster form.
 
 **Solution:** The integers satisfying the condition are $-2,-1,0,1,2$.
 
-$
+$$
 \boxed{A=\{-2,-1,0,1,2\}}
-$
+$$
 
 ### Example 2 — Check whether a set is a subset
 
@@ -252,9 +252,9 @@ Let $A=\{2,4\}$ and $B=\{2,4,6,8\}$. Is $A\subseteq B$?
 
 **Solution:** Both elements of $A$, namely 2 and 4, are present in $B$. Hence:
 
-$
+$$
 \boxed{A\subseteq B}
-$
+$$
 
 ### Example 3 — Find a power set
 
@@ -269,12 +269,12 @@ Find $\mathcal{P}(\{p,q,r\})$.
 
 Thus,
 
-$
+$$
 \begin{aligned}
 \mathcal{P}(A)=\{&\varnothing,\{p\},\{q\},\{r\},\\
 &\{p,q\},\{p,r\},\{q,r\},\{p,q,r\}\}
 \end{aligned}
-$
+$$
 
 There are $8=2^3$ subsets.
 
