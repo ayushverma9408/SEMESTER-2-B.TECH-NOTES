@@ -1,0 +1,21 @@
+# CY11002 — Engineering Chemistry
+
+**Semester:** II · **L-T-P-C:** 3-0-0-3
+
+## Unit-wise syllabus (6 hours each)
+
+1. **Polymer and Composite Materials:** Polymer classification and polymerization; thermoplastics and thermosets; conducting and biodegradable polymers; polyethylene and CPVC; composite classification, requirements and applications.
+2. **Fuel and Petroleum:** Fuel classification; HCV and LCV; bomb calorimetry; biofuels; petroleum; knocking; octane and cetane numbers; petrochemicals.
+3. **Nanomaterials and Green Chemistry:** Nanomaterial introduction, synthesis, characterization and applications; principles and applications of green chemistry.
+4. **Electrochemistry and Corrosion:** Electrode potentials; redox; electrodes; galvanic cells; EMF measurement and applications; reference electrodes; pH; dry, lead-acid and fuel cells; corrosion types, factors and control.
+5. **Water and its Treatment:** Water impurities and hardness; boiler scale and prevention; caustic embrittlement and boiler corrosion; industrial/domestic treatment; BOD and COD.
+6. **Spectroscopy:** Basics and electromagnetic spectrum; IR, UV-Visible and NMR principles and applications in structure elucidation and material characterization.
+
+## Study material
+
+- [ ] Unit notes
+- [ ] Reactions / definitions sheet
+- [ ] Numericals and solved examples
+- [ ] Important questions / PYQs
+
+**Official source:** NIT Silchar NEP UG syllabus, CSE department section, CY11002.
