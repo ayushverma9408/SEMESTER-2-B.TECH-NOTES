@@ -105,11 +105,11 @@ These are often called basic petrochemical building blocks.
 
 Ethylene can be polymerised to form polyethylene:
 
-$$n\\,CH_2=CH_2\\rightarrow[-CH_2-CH_2-]_n$$
+$$n\,CH_2=CH_2\rightarrow[-CH_2-CH_2-]_n$$
 
 Propylene can be polymerised to form polypropylene:
 
-$$n\\,CH_2=CHCH_3\\rightarrow[-CH_2-CH(CH_3)-]_n$$
+$$n\,CH_2=CHCH_3\rightarrow[-CH_2-CH(CH_3)-]_n$$
 
 Ethylene can also be converted into ethylene oxide, which is used to make ethylene glycol and other products.
 
