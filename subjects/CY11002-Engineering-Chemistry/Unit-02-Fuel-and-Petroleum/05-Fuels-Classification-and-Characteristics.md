@@ -40,15 +40,15 @@ Complete combustion occurs when a fuel receives sufficient oxygen and its combus
 
 For carbon:
 
-$$C + O_2 \\rightarrow CO_2$$
+$$C + O_2 \rightarrow CO_2$$
 
 For hydrogen:
 
-$$2H_2 + O_2 \\rightarrow 2H_2O$$
+$$2H_2 + O_2 \rightarrow 2H_2O$$
 
 For sulphur:
 
-$$S + O_2 \\rightarrow SO_2$$
+$$S + O_2 \rightarrow SO_2$$
 
 Incomplete combustion can produce carbon monoxide (CO), soot and other products. Carbon monoxide is poisonous, so proper ventilation and combustion control are essential.
 
@@ -83,7 +83,7 @@ It reports four quantities:
 
 On a common mass-percentage basis:
 
-$$\\%\\text{Fixed carbon}=100-(\\%M+\\%VM+\\%Ash)$$
+$$\%\text{Fixed carbon}=100-(\%M+\%VM+\%Ash)$$
 
 Here, \(M\) is moisture and \(VM\) is volatile matter.
 
@@ -121,7 +121,7 @@ Fixed carbon = 100 − (5 + 30 + 10) = **55%**.
 3. Write the complete combustion equation for carbon.
 4. Why is calorific value not the only criterion for choosing a fuel?
 
-**Answers:** 1. LPG or producer gas (depending on preparation/use). 2. Proximate analysis. 3. \(C+O_2\\rightarrow CO_2\). 4. Cost, emissions, safety, storage, availability and equipment compatibility also matter.
+**Answers:** 1. LPG or producer gas (depending on preparation/use). 2. Proximate analysis. 3. \(C+O_2\rightarrow CO_2\). 4. Cost, emissions, safety, storage, availability and equipment compatibility also matter.
 
 ## 9. One-minute revision
 
