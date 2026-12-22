@@ -28,6 +28,10 @@
 6. [12 — Properties of Relations](Unit-02-Sets-Functions-Algebra/12-Properties-of-Relations.md)
 7. [13 — Equivalence Relations and Partitions](Unit-02-Sets-Functions-Algebra/13-Equivalence-Relations-and-Partitions.md)
 8. [14 — Partial Orders, Posets and Hasse Diagrams](Unit-02-Sets-Functions-Algebra/14-Partial-Orders-Posets-and-Hasse-Diagrams.md)
+9. [15 — Mappings and Functions](Unit-02-Sets-Functions-Algebra/15-Mappings-and-Functions.md)
+10. [16 — Injective, Surjective and Bijective Functions](Unit-02-Sets-Functions-Algebra/16-Injective-Surjective-and-Bijective-Functions.md)
+11. [17 — Composition and Inverse Functions](Unit-02-Sets-Functions-Algebra/17-Composition-and-Inverse-Functions.md)
+12. [18 — Special and Recursive Functions](Unit-02-Sets-Functions-Algebra/18-Special-and-Recursive-Functions.md)
 
 ## Study material
 
