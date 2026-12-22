@@ -17,6 +17,16 @@
 | 02 | [First-Order Linear ODEs and Integrating Factors](Unit-01-Ordinary-Differential-Equations/02-First-Order-Linear-ODE-Integrating-Factor.md) |
 | 03 | [Higher-Order Linear ODEs with Constant Coefficients](Unit-01-Ordinary-Differential-Equations/03-Higher-Order-Linear-ODEs-Constant-Coefficients.md) |
 | 04 | [Cauchy–Euler Differential Equations](Unit-01-Ordinary-Differential-Equations/04-Cauchy-Euler-Equations.md) |
+| 05 | [Variation of Parameters](Unit-01-Ordinary-Differential-Equations/05-Variation-of-Parameters.md) |
+
+
+## Unit II — Partial Differential Equations
+
+| Lesson | Topic |
+|---|---|
+| 06 | [Formation of Partial Differential Equations](Unit-02-Partial-Differential-Equations/06-Formation-of-Partial-Differential-Equations.md) |
+| 07 | [Direct Integration of Partial Differential Equations](Unit-02-Partial-Differential-Equations/07-Direct-Integration-of-Partial-Differential-Equations.md) |
+| 08 | [Lagrange's Linear Partial Differential Equation](Unit-02-Partial-Differential-Equations/08-Lagranges-Linear-Partial-Differential-Equation.md) |
 
 ## Study material
 
