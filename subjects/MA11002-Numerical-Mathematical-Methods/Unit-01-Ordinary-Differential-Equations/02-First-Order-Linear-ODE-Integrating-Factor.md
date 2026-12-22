@@ -137,7 +137,7 @@ The particular solution is $y=e^{-x}+e^{-2x}$.
 
 1. $e^{3x}$.
 2. $y=1+Ce^{-x}$.
-3. I.F. $=x^{-2}$; solution $y=x^3/2+Cx^2$.
+3. I.F. $=x^{-2}$; solution $y=x^3+Cx^2$.
 4. $y=4e^{-2x}$.
 
 ## 8. Exam-style questions
