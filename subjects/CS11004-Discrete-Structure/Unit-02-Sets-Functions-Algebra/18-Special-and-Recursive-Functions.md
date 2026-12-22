@@ -265,12 +265,12 @@ A recursive algorithm:
 
 Example: factorial.
 
-\`\`\`text
+```text
 factorial(n):
     if n == 0:
         return 1
     return n * factorial(n - 1)
-\`\`\`
+```
 
 For $n=4$, the calls reduce as:
 
