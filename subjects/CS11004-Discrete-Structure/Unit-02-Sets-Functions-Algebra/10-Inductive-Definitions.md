@@ -229,7 +229,7 @@ $$
 Since $|w|\geq0$:
 
 $$
-|wx|\geq1\geq0
+|wx|=|w|+1\geq1>0
 $$
 
 Thus the property is preserved when a symbol is appended.
