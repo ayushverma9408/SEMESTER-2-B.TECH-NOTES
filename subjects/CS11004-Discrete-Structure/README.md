@@ -89,3 +89,7 @@
 | 32 | [Pigeonhole and Inclusion–Exclusion Principles](Unit-03-Elementary-Combinatorics/32-Pigeonhole-and-Inclusion-Exclusion-Principles.md) |
 | 33 | [Recurrence Relations](Unit-03-Elementary-Combinatorics/33-Recurrence-Relations.md) |
 | 34 | [Solving Linear Recurrence Relations](Unit-03-Elementary-Combinatorics/34-Solving-Linear-Recurrence-Relations.md) |
+| 35 | [Generating Functions](Unit-03-Elementary-Combinatorics/35-Generating-Functions.md) |
+| 36 | [Applications of Generating Functions](Unit-03-Elementary-Combinatorics/36-Applications-of-Generating-Functions.md) |
+| 37 | [Catalan Numbers](Unit-03-Elementary-Combinatorics/37-Catalan-Numbers.md) |
+| 38 | [Fibonacci Numbers and Their Properties](Unit-03-Elementary-Combinatorics/38-Fibonacci-Numbers-and-Their-Properties.md) |
