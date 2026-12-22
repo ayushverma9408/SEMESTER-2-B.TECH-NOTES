@@ -23,6 +23,7 @@
 1. [07 — Set Theory Fundamentals](Unit-02-Sets-Functions-Algebra/07-Set-Theory-Fundamentals.md)
 2. [08 — Set Operations and Laws](Unit-02-Sets-Functions-Algebra/08-Set-Operations-and-Laws.md)
 3. [09 — Cardinality and Countability](Unit-02-Sets-Functions-Algebra/09-Cardinality-and-Countability.md)
+4. [10 — Inductive Definitions](Unit-02-Sets-Functions-Algebra/10-Inductive-Definitions.md)
 
 ## Study material
 
