@@ -13,7 +13,22 @@
 
 ## Study material
 
-- [ ] Unit notes
+### Unit I — Polymer and Composite Materials
+
+| Lesson | Topic |
+|---|---|
+| 01 | [Introduction to Polymers and Their Classification](Unit-01-Polymer-and-Composite-Materials/01-Introduction-to-Polymers-and-Classification.md) |
+| 02 | [Thermoplastics, Thermosets and Polyethylene](Unit-01-Polymer-and-Composite-Materials/02-Thermoplastics-Thermosets-and-Polyethylene.md) |
+| 03 | [Conducting and Biodegradable Polymers](Unit-01-Polymer-and-Composite-Materials/03-Conducting-and-Biodegradable-Polymers.md) |
+| 04 | [Composite Materials: Classification, Properties and Uses](Unit-01-Polymer-and-Composite-Materials/04-Composite-Materials-Classification-Properties-and-Uses.md) |
+
+### Remaining resources
+
+- [ ] Fuel and petroleum notes
+- [ ] Nanomaterials and green chemistry notes
+- [ ] Electrochemistry and corrosion notes
+- [ ] Water treatment notes
+- [ ] Spectroscopy notes
 - [ ] Reactions / definitions sheet
 - [ ] Numericals and solved examples
 - [ ] Important questions / PYQs
