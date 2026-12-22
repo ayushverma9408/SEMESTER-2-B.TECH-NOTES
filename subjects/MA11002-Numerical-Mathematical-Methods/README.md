@@ -36,6 +36,15 @@
 | 15 | [Separation of Variables for PDEs](Unit-02-Partial-Differential-Equations/15-Separation-of-Variables-for-PDEs.md) |
 | 16 | [PDE Unit Revision and Solved Practice](Unit-02-Partial-Differential-Equations/16-PDE-Unit-Revision-and-Solved-Practice.md) |
 
+## Unit III — Laplace and Fourier Transforms
+
+| Lesson | Topic |
+|---|---|
+| 17 | [Introduction to Integral Transforms and the Laplace Transform](Unit-03-Laplace-and-Fourier-Transforms/17-Introduction-to-Integral-Transforms-and-Laplace-Transform.md) |
+| 18 | [Laplace Transforms of Standard Functions](Unit-03-Laplace-and-Fourier-Transforms/18-Laplace-Transforms-of-Standard-Functions.md) |
+| 19 | [Properties of Laplace Transforms](Unit-03-Laplace-and-Fourier-Transforms/19-Properties-of-Laplace-Transforms.md) |
+| 20 | [Inverse Laplace Transforms and Partial Fractions](Unit-03-Laplace-and-Fourier-Transforms/20-Inverse-Laplace-Transforms-and-Partial-Fractions.md) |
+
 ## Study material
 
 - [ ] Unit 1 notes
