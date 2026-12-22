@@ -21,6 +21,7 @@
 ## Unit II — Set Theory, Functions and Algebraic Structures
 
 1. [07 — Set Theory Fundamentals](Unit-02-Sets-Functions-Algebra/07-Set-Theory-Fundamentals.md)
+2. [08 — Set Operations and Laws](Unit-02-Sets-Functions-Algebra/08-Set-Operations-and-Laws.md)
 
 ## Study material
 
