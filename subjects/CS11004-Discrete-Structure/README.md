@@ -40,12 +40,6 @@
 18. [24 — Vector Spaces](Unit-02-Sets-Functions-Algebra/24-Vector-Spaces.md)
 19. [25 — Lattices](Unit-02-Sets-Functions-Algebra/25-Lattices.md)
 20. [26 — Boolean Algebra](Unit-02-Sets-Functions-Algebra/26-Boolean-Algebra.md)
-13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
-14. [20 — Semigroups and Monoids](Unit-02-Sets-Functions-Algebra/20-Semigroups-and-Monoids.md)
-15. [21 — Groups and Subgroups](Unit-02-Sets-Functions-Algebra/21-Groups-and-Subgroups.md)
-13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
-14. [20 — Semigroups and Monoids](Unit-02-Sets-Functions-Algebra/20-Semigroups-and-Monoids.md)
-13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
 
 ## Study material
 
@@ -61,3 +55,12 @@
 - J. P. Tremblay and R. Manohar, *Discrete Mathematical Structures with Applications to Computer Science*
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, CS11004.
+
+## Unit III — Elementary Combinatorics
+
+| Lesson | Topic |
+|---|---|
+| 27 | [Fundamental Counting Principles](Unit-03-Elementary-Combinatorics/27-Fundamental-Counting-Principles.md) |
+| 28 | [Permutations and Combinations](Unit-03-Elementary-Combinatorics/28-Permutations-and-Combinations.md) |
+| 29 | [Binomial Coefficients and Identities](Unit-03-Elementary-Combinatorics/29-Binomial-Coefficients-and-Identities.md) |
+| 30 | [Generalized Permutations and Combinations](Unit-03-Elementary-Combinatorics/30-Generalized-Permutations-and-Combinations.md) |
