@@ -30,9 +30,9 @@ Validity is about the logical structure, not whether the premises happen to be t
 
 Many inference rules use implication.
 
-$
+$$
 p\rightarrow q
-$
+$$
 
 Read this as “if $p$, then $q$.”
 
@@ -51,15 +51,15 @@ The fact that an implication is true when its antecedent is false is important w
 
 **Form:**
 
-$
+$$
 p\rightarrow q
-$
-$
+$$
+$$
 p
-$
-$
+$$
+$$
 \therefore q
-$
+$$
 
 Meaning: If $p$ implies $q$, and $p$ is true, then $q$ must be true.
 
@@ -75,15 +75,15 @@ Meaning: If $p$ implies $q$, and $p$ is true, then $q$ must be true.
 
 **Form:**
 
-$
+$$
 p\rightarrow q
-$
-$
+$$
+$$
 \neg q
-$
-$
+$$
+$$
 \therefore\neg p
-$
+$$
 
 Meaning: If $p$ would guarantee $q$, but $q$ is false, then $p$ must also be false.
 
@@ -99,15 +99,15 @@ Meaning: If $p$ would guarantee $q$, but $q$ is false, then $p$ must also be fal
 
 **Form:**
 
-$
+$$
 p\rightarrow q
-$
-$
+$$
+$$
 q\rightarrow r
-$
-$
+$$
+$$
 \therefore p\rightarrow r
-$
+$$
 
 Meaning: If $p$ leads to $q$, and $q$ leads to $r$, then $p$ leads to $r$.
 
@@ -123,27 +123,27 @@ This rule is also called a **chain rule** for implications.
 
 **Form (first alternative is false):**
 
-$
+$$
 p\lor q
-$
-$
+$$
+$$
 \neg p
-$
-$
+$$
+$$
 \therefore q
-$
+$$
 
 The other version is:
 
-$
+$$
 p\lor q
-$
-$
+$$
+$$
 \neg q
-$
-$
+$$
+$$
 \therefore p
-$
+$$
 
 Meaning: At least one alternative is true. If one is false, the other must be true.
 
@@ -159,12 +159,12 @@ Here the domain and the premise that every integer is either even or odd make th
 
 **Form:**
 
-$
+$$
 p
-$
-$
+$$
+$$
 \therefore p\lor q
-$
+$$
 
 If $p$ is true, then “$p$ or $q$” is true regardless of the truth value of $q$.
 
@@ -179,12 +179,12 @@ The second alternative need not be true.
 
 **Form:**
 
-$
+$$
 p\land q
-$
-$
+$$
+$$
 \therefore p
-$
+$$
 
 We may also conclude $q$.
 
@@ -199,15 +199,15 @@ If a conjunction is true, both parts must be true.
 
 **Form:**
 
-$
+$$
 p
-$
-$
+$$
+$$
 q
-$
-$
+$$
+$$
 \therefore p\land q
-$
+$$
 
 If both statements have been established, we may combine them with AND.
 
@@ -221,15 +221,15 @@ If both statements have been established, we may combine them with AND.
 
 **Form:**
 
-$
+$$
 p\lor q
-$
-$
+$$
+$$
 \neg p\lor r
-$
-$
+$$
+$$
 \therefore q\lor r
-$
+$$
 
 The complementary pair $p$ and $\neg p$ is eliminated, leaving the other alternatives.
 
@@ -258,11 +258,11 @@ Resolution is especially important in automated reasoning and propositional logi
 
 A biconditional means both implications hold:
 
-$
+$$
 p\leftrightarrow q
 \equiv
 (p\rightarrow q)\land(q\rightarrow p)
-$
+$$
 
 Therefore, from $p\leftrightarrow q$ and $p$, we may conclude $q$. Similarly, from $p\leftrightarrow q$ and $q$, we may conclude $p$.
 
@@ -276,12 +276,12 @@ Predicate logic has additional rules that let us reason about quantified stateme
 
 **Form:**
 
-$
+$$
 \forall x\,P(x)
-$
-$
+$$
+$$
 \therefore P(c)
-$
+$$
 
 If a property holds for every object in the domain, it holds for any particular object $c$ in that domain.
 
@@ -297,12 +297,12 @@ The chosen object must belong to the stated domain.
 
 **Idea:** If we prove $P(c)$ for an arbitrary object $c$, without using any special property of that object, we may conclude that $P(x)$ holds for every object in the domain.
 
-$
+$$
 P(c)\text{ for an arbitrary }c
-$
-$
+$$
+$$
 \therefore\forall x\,P(x)
-$
+$$
 
 **Important condition:** The object must genuinely be arbitrary. We cannot prove a statement for one specially selected number and then claim it holds for all numbers.
 
@@ -312,12 +312,12 @@ For example, checking $2^2\geq 0$ does not prove $x^2\geq 0$ for every real $x$.
 
 **Idea:** If at least one object satisfies a predicate, we may introduce a new symbol $c$ to stand for one such object.
 
-$
+$$
 \exists x\,P(x)
-$
-$
+$$
+$$
 \therefore P(c)
-$
+$$
 
 Here $c$ is a **new name** for a witness whose existence is guaranteed. It must not be treated as an arbitrary object or reused as though it were a known, previously specified value.
 
@@ -333,12 +333,12 @@ We do not know which integer $c$ is unless further information is given.
 
 **Form:**
 
-$
+$$
 P(c)
-$
-$
+$$
+$$
 \therefore\exists x\,P(x)
-$
+$$
 
 If a particular object satisfies a property, then at least one object satisfies it.
 
@@ -414,31 +414,31 @@ Let:
 
 Premises:
 
-$
+$$
 \forall x\,((S(x)\land A(x))\rightarrow F(x))
-$
+$$
 
-$
+$$
 S(Riya),\quad A(Riya)
-$
+$$
 
 From universal instantiation:
 
-$
+$$
 (S(Riya)\land A(Riya))\rightarrow F(Riya)
-$
+$$
 
 From conjunction:
 
-$
+$$
 S(Riya)\land A(Riya)
-$
+$$
 
 By modus ponens:
 
-$
+$$
 F(Riya)
-$
+$$
 
 Therefore, Riya gets feedback.
 
@@ -450,15 +450,15 @@ A convincing-looking argument can still be invalid. Learn to identify these two 
 
 Incorrect form:
 
-$
+$$
 p\rightarrow q
-$
-$
+$$
+$$
 q
-$
-$
+$$
+$$
 \therefore p
-$
+$$
 
 This is invalid. $q$ may be true for a reason other than $p$.
 
@@ -474,15 +474,15 @@ The conclusion is false, so the argument is invalid.
 
 Incorrect form:
 
-$
+$$
 p\rightarrow q
-$
-$
+$$
+$$
 \neg p
-$
-$
+$$
+$$
 \therefore\neg q
-$
+$$
 
 This is invalid. Even if $p$ is false, $q$ may still be true.
 
