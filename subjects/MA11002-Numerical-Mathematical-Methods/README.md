@@ -73,6 +73,10 @@
 | 42 | [Secant Method](Unit-04-Numerical-Analysis/42-Secant-Method.md) |
 | 43 | [Newton–Raphson Method](Unit-04-Numerical-Analysis/43-Newton-Raphson-Method.md) |
 | 44 | [Gauss–Jacobi Iteration](Unit-04-Numerical-Analysis/44-Gauss-Jacobi-Iteration.md) |
+| 45 | [Gauss–Seidel Iteration](Unit-04-Numerical-Analysis/45-Gauss-Seidel-Iteration.md) |
+| 46 | [Picard's Method for Numerical Solution of ODEs](Unit-04-Numerical-Analysis/46-Picards-Method-for-ODEs.md) |
+| 47 | [Taylor Series Method for Numerical Solution of ODEs](Unit-04-Numerical-Analysis/47-Taylor-Series-Method-for-ODEs.md) |
+| 48 | [Fourth-Order Runge–Kutta (RK4) Method](Unit-04-Numerical-Analysis/48-Fourth-Order-Runge-Kutta-Method.md) |
 
 ## Study material
 
