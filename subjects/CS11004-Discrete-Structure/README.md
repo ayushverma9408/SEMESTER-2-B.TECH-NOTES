@@ -1,0 +1,25 @@
+# CS11004 — Discrete Structure
+
+**Programme:** B.Tech CSE · **Semester:** II · **L-T-P-C:** 3-0-0-3
+
+## Unit-wise syllabus
+
+1. **Logic (8 hours):** Propositional logic and applications; equivalences; predicates and quantifiers; inference rules; introduction to proofs; proof methods; weak and strong mathematical induction.
+2. **Set Theory, Functions and Algebraic Structures (12 hours):** Sets and operations; cardinality; inductive definitions; relations, representations and properties; equivalence relations and partitions; partial orders, posets and well-ordered sets; mappings, injections, surjections, composition and inverses; special and recursive functions; groups, semigroups, monoids, rings, fields, vector spaces, lattices and Boolean algebra.
+3. **Elementary Combinatorics (10 hours):** Counting principles; permutations and combinations; binomial coefficients and identities; generalized permutations/combinations; Stirling numbers of the second kind; pigeonhole and inclusion-exclusion principles; recurrence relations; linear recurrence solutions; generating functions; Catalan and Fibonacci numbers.
+4. **Number Theory (10 hours):** Divisibility and modular arithmetic; integer representations and algorithms; primes; GCD and Euclid's algorithm; congruences and applications; Fermat's Little Theorem; Chinese Remainder Theorem; cryptography applications.
+
+## Study material
+
+- [ ] Unit notes and proof templates
+- [ ] Formula / theorem sheet
+- [ ] Worked problems
+- [ ] Important questions / PYQs
+
+## References listed in syllabus
+
+- K. H. Rosen, *Discrete Mathematics and Its Applications*
+- C. L. Liu and D. P. Mohapatra, *Elements of Discrete Mathematics*
+- J. P. Tremblay and R. Manohar, *Discrete Mathematical Structures with Applications to Computer Science*
+
+**Official source:** NIT Silchar NEP UG syllabus, CSE department section, CS11004.
