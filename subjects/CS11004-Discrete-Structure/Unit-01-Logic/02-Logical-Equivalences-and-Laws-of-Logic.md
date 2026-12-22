@@ -45,10 +45,10 @@ To establish equivalence, you can:
 2. transform one expression into the other using established logical laws.
 
 **Important distinction:**
-- (P \equiv Q) says the two expressions are logically equivalent.
-- (P \leftrightarrow Q) is a compound proposition (the biconditional) that is true when P and Q have the same truth value.
+- $(P \equiv Q)$ says the two expressions are logically equivalent.
+- $(P \leftrightarrow Q)$ is a compound proposition (the biconditional) that is true when P and Q have the same truth value.
 
-The biconditional (P \leftrightarrow Q) is a tautology exactly when P and Q are logically equivalent.
+The biconditional $(P \leftrightarrow Q)$ is a tautology exactly when P and Q are logically equivalent.
 
 ## 3. Standard laws of logic
 
@@ -216,7 +216,7 @@ Rewrite:
 
 $$p \to (q \land r)$$
 
-Using (a \to b \equiv \neg a \lor b):
+Using $a \to b \equiv \neg a \lor b$:
 
 $$\neg p \lor (q \land r)$$
 
@@ -337,25 +337,25 @@ Try these without looking at the answer check.
 
 ### A. State the law
 
-1. (p \land T \equiv p)
-2. (p \lor \neg p \equiv T)
-3. (\neg(p \lor q) \equiv \neg p \land \neg q)
-4. (p \lor (p \land q) \equiv p)
-5. (p \to q \equiv \neg p \lor q)
+1. $(p \land T \equiv p)$
+2. $(p \lor \neg p \equiv T)$
+3. $(\neg(p \lor q) \equiv \neg p \land \neg q)$
+4. $(p \lor (p \land q) \equiv p)$
+5. $(p \to q \equiv \neg p \lor q)$
 
 ### B. Rewrite using logical laws
 
-1. (\neg(p \land q))
-2. (\neg(p \lor q))
-3. (p \to (q \lor r))
-4. (\neg(p \to q))
-5. (p \leftrightarrow q)
+1. $(\neg(p \land q))$
+2. $(\neg(p \lor q))$
+3. $(p \to (q \lor r))$
+4. $(\neg(p \to q))$
+5. $(p \leftrightarrow q)$
 
 ### C. Simplify
 
-1. (p \land (p \lor q))
-2. (p \lor (p \land q))
-3. (\neg(\neg p))
+1. $(p \land (p \lor q))$
+2. $(p \lor (p \land q))$
+3. $(\neg(\neg p))$
 4. $\neg(p \lor F)$
 5. $\neg(p \land F)$
 
@@ -364,7 +364,7 @@ Try these without looking at the answer check.
 1. Write the converse and contrapositive of: "If a number is divisible by 6, then it is divisible by 3."
 2. Are an implication and its contrapositive logically equivalent?
 3. Are an implication and its converse logically equivalent in general?
-4. Use a truth table to verify (p \to q \equiv \neg p \lor q).
+4. Use a truth table to verify $(p \to q \equiv \neg p \lor q)$.
 
 ### Answer check
 
@@ -376,11 +376,11 @@ Try these without looking at the answer check.
 5. Implication law
 
 **B**
-1. (\neg p \lor \neg q)
-2. (\neg p \land \neg q)
-3. (\neg p \lor q \lor r)
-4. (p \land \neg q)
-5. ((p \land q) \lor (\neg p \land \neg q))
+1. $(\neg p \lor \neg q)$
+2. $(\neg p \land \neg q)$
+3. $(\neg p \lor q \lor r)$
+4. $(p \land \neg q)$
+5. $((p \land q) \lor (\neg p \land \neg q))$
 
 **C**
 1. p
@@ -399,16 +399,16 @@ Try these without looking at the answer check.
 
 | Law | Equivalence |
 |---|---|
-| Identity | (p \land T \equiv p; p \lor F \equiv p) |
-| Domination | (p \lor T \equiv T; p \land F \equiv F) |
-| Idempotent | (p \lor p \equiv p; p \land p \equiv p) |
-| Double negation | (\neg\neg p \equiv p) |
-| Complement | (p \lor \neg p \equiv T; p \land \neg p \equiv F) |
-| De Morgan | (\neg(p \land q) \equiv \neg p \lor \neg q) |
-| De Morgan | (\neg(p \lor q) \equiv \neg p \land \neg q) |
-| Implication | (p \to q \equiv \neg p \lor q) |
-| Contrapositive | (p \to q \equiv \neg q \to \neg p) |
-| Absorption | (p \lor (p \land q) \equiv p) |
+| Identity | $(p \land T \equiv p; p \lor F \equiv p)$ |
+| Domination | $(p \lor T \equiv T; p \land F \equiv F)$ |
+| Idempotent | $(p \lor p \equiv p; p \land p \equiv p)$ |
+| Double negation | $(\neg\neg p \equiv p)$ |
+| Complement | $(p \lor \neg p \equiv T; p \land \neg p \equiv F)$ |
+| De Morgan | $(\neg(p \land q) \equiv \neg p \lor \neg q)$ |
+| De Morgan | $(\neg(p \lor q) \equiv \neg p \land \neg q)$ |
+| Implication | $(p \to q \equiv \neg p \lor q)$ |
+| Contrapositive | $(p \to q \equiv \neg q \to \neg p)$ |
+| Absorption | $(p \lor (p \land q) \equiv p)$ |
 
 **Exam approach:** If asked to prove two expressions equivalent, either construct a complete truth table or transform one expression step by step, naming the law used.
 
