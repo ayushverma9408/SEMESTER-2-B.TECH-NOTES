@@ -113,7 +113,7 @@ So $-2\equiv5\pmod7$, and the inverse is 5.
 ### Answer check
 
 1. $35=12(2)+11$, $12=11+1$, so $1=3(12)-35$.
-2. $56=15(3)+11$, $15=11+4$, $11=4(2)+3$, $4=3+1$. Back-substitution gives $1=4(56)-15(15)$.
+2. $56=15(3)+11$, $15=11+4$, $11=4(2)+3$, $4=3+1$. Back-substitution gives $1=4(56)-13(15)$.
 3. No; GCD is 7 and $7\nmid10$.
 4. 7, because $4(7)=28\equiv1\pmod9$.
 5. For integers $a,b$ not both zero, some integers $x,y$ satisfy $ax+by=\gcd(a,b)$.
