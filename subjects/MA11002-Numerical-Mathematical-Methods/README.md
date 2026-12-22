@@ -69,6 +69,10 @@
 | 38 | [Newton's Backward Interpolation Formula](Unit-04-Numerical-Analysis/38-Newton-Backward-Interpolation.md) |
 | 39 | [Lagrange Interpolation](Unit-04-Numerical-Analysis/39-Lagrange-Interpolation.md) |
 | 40 | [Fixed-Point Iteration Method](Unit-04-Numerical-Analysis/40-Fixed-Point-Iteration-Method.md) |
+| 41 | [Bisection Method](Unit-04-Numerical-Analysis/41-Bisection-Method.md) |
+| 42 | [Secant Method](Unit-04-Numerical-Analysis/42-Secant-Method.md) |
+| 43 | [Newton–Raphson Method](Unit-04-Numerical-Analysis/43-Newton-Raphson-Method.md) |
+| 44 | [Gauss–Jacobi Iteration](Unit-04-Numerical-Analysis/44-Gauss-Jacobi-Iteration.md) |
 
 ## Study material
 
