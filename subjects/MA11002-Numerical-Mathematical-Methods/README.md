@@ -56,6 +56,9 @@
 | 30 | [Linearity and Scaling Properties of Fourier Transforms](Unit-03-Laplace-and-Fourier-Transforms/30-Linearity-and-Scaling-Properties-of-Fourier-Transforms.md) |
 | 31 | [Time and Frequency Shifting Properties](Unit-03-Laplace-and-Fourier-Transforms/31-Time-and-Frequency-Shifting-Properties-of-Fourier-Transforms.md) |
 | 32 | [Fourier Sine and Cosine Transforms](Unit-03-Laplace-and-Fourier-Transforms/32-Fourier-Sine-and-Cosine-Transforms.md) |
+| 33 | [Differentiation and Convolution Properties of Fourier Transforms](Unit-03-Laplace-and-Fourier-Transforms/33-Differentiation-and-Convolution-Properties-of-Fourier-Transforms.md) |
+| 34 | [Mixed Fourier Transform Problems](Unit-03-Laplace-and-Fourier-Transforms/34-Mixed-Fourier-Transform-Problems.md) |
+| 35 | [Unit III — Laplace and Fourier Transforms Revision](Unit-03-Laplace-and-Fourier-Transforms/35-Unit-III-Laplace-and-Fourier-Transforms-Revision.md) |
 
 ## Unit IV — Numerical Analysis
 
