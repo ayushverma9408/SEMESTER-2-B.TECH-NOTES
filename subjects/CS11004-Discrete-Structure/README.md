@@ -14,7 +14,7 @@
 1. [01 — Propositions and Logical Connectives](Unit-01-Logic/01-Propositions-and-Logical-Connectives.md)
 2. [02 — Logical Equivalences and Laws of Logic](Unit-01-Logic/02-Logical-Equivalences-and-Laws-of-Logic.md)
 3. [03 — Predicates and Quantifiers](Unit-01-Logic/03-Predicates-and-Quantifiers.md)
-4. Rules of Inference — planned
+4. [04 — Rules of Inference](Unit-01-Logic/04-Rules-of-Inference.md)
 5. Introduction to Proofs and Proof Methods — planned
 6. Mathematical Induction — planned
 
