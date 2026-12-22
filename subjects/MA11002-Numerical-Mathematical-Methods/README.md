@@ -65,6 +65,10 @@
 | Lesson | Topic |
 |---|---|
 | 36 | [Finite Differences and Difference Operators](Unit-04-Numerical-Analysis/36-Finite-Differences-and-Difference-Operators.md) |
+| 37 | [Newton's Forward Interpolation Formula](Unit-04-Numerical-Analysis/37-Newton-Forward-Interpolation.md) |
+| 38 | [Newton's Backward Interpolation Formula](Unit-04-Numerical-Analysis/38-Newton-Backward-Interpolation.md) |
+| 39 | [Lagrange Interpolation](Unit-04-Numerical-Analysis/39-Lagrange-Interpolation.md) |
+| 40 | [Fixed-Point Iteration Method](Unit-04-Numerical-Analysis/40-Fixed-Point-Iteration-Method.md) |
 
 ## Study material
 
