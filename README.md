@@ -26,9 +26,6 @@ A **junior-friendly, syllabus-aligned learning resource** for B.Tech Computer Sc
 | ME12002 | Workshop Practice | 0-0-3-1 | [Workshop Practice](subjects/ME12002-Workshop-Practice/) |
 | EE12002 | Electrical and Electronics Science Laboratory | 0-0-2-1 | [Electrical & Electronics Lab](labs/EE12002-Electrical-Electronics-Lab/) |
 | CY12002 | Chemistry Laboratory | 0-0-2-1 | [Chemistry Lab](labs/CY12002-Chemistry-Lab/) |
-| HS11001/11002 | English for Technical Communication | 2-0-2-3 | [Communication](subjects/HS11001-English-Technical-Communication/) |
-
-**English-course note:** The official syllabus lists HS11001/11002 for Semester I / II. Confirm the allocation followed by your CSE section.
 
 ## How each subject will be taught
 
