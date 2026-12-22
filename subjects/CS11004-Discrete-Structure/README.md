@@ -32,6 +32,16 @@
 10. [16 — Injective, Surjective and Bijective Functions](Unit-02-Sets-Functions-Algebra/16-Injective-Surjective-and-Bijective-Functions.md)
 11. [17 — Composition and Inverse Functions](Unit-02-Sets-Functions-Algebra/17-Composition-and-Inverse-Functions.md)
 12. [18 — Special and Recursive Functions](Unit-02-Sets-Functions-Algebra/18-Special-and-Recursive-Functions.md)
+13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
+14. [20 — Semigroups and Monoids](Unit-02-Sets-Functions-Algebra/20-Semigroups-and-Monoids.md)
+15. [21 — Groups and Subgroups](Unit-02-Sets-Functions-Algebra/21-Groups-and-Subgroups.md)
+16. [22 — Rings](Unit-02-Sets-Functions-Algebra/22-Rings.md)
+13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
+14. [20 — Semigroups and Monoids](Unit-02-Sets-Functions-Algebra/20-Semigroups-and-Monoids.md)
+15. [21 — Groups and Subgroups](Unit-02-Sets-Functions-Algebra/21-Groups-and-Subgroups.md)
+13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
+14. [20 — Semigroups and Monoids](Unit-02-Sets-Functions-Algebra/20-Semigroups-and-Monoids.md)
+13. [19 — Binary Operations and Their Properties](Unit-02-Sets-Functions-Algebra/19-Binary-Operations-and-Their-Properties.md)
 
 ## Study material
 
