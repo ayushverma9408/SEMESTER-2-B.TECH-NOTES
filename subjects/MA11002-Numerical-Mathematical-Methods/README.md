@@ -44,6 +44,10 @@
 | 18 | [Laplace Transforms of Standard Functions](Unit-03-Laplace-and-Fourier-Transforms/18-Laplace-Transforms-of-Standard-Functions.md) |
 | 19 | [Properties of Laplace Transforms](Unit-03-Laplace-and-Fourier-Transforms/19-Properties-of-Laplace-Transforms.md) |
 | 20 | [Inverse Laplace Transforms and Partial Fractions](Unit-03-Laplace-and-Fourier-Transforms/20-Inverse-Laplace-Transforms-and-Partial-Fractions.md) |
+| 21 | [Second Shifting Theorem and Unit-Step Functions](Unit-03-Laplace-and-Fourier-Transforms/21-Second-Shifting-Theorem-and-Unit-Step-Functions.md) |
+| 22 | [Dirac Delta Function and Its Laplace Transform](Unit-03-Laplace-and-Fourier-Transforms/22-Dirac-Delta-Function-and-Laplace-Transform.md) |
+| 23 | [Convolution Theorem for Laplace Transforms](Unit-03-Laplace-and-Fourier-Transforms/23-Convolution-Theorem-for-Laplace-Transforms.md) |
+| 24 | [Solving Initial-Value ODEs Using Laplace Transforms](Unit-03-Laplace-and-Fourier-Transforms/24-Solving-Initial-Value-ODEs-Using-Laplace-Transforms.md) |
 
 ## Study material
 
