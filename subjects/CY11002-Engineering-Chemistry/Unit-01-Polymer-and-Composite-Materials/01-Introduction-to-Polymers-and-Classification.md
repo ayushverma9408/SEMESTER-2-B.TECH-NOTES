@@ -13,7 +13,7 @@ A **polymer** is a very large molecule (macromolecule) made by joining many smal
 
 Example: ethene molecules join to form polyethylene.
 
-$$n\\,CH_2=CH_2 \\longrightarrow [-CH_2-CH_2-]_n$$
+$$n\,CH_2=CH_2 \longrightarrow [-CH_2-CH_2-]_n$$
 
 Here, \(n\) means a large number of repeating units. The double bond in ethene opens during addition polymerisation, allowing the molecules to link.
 
@@ -39,7 +39,6 @@ A polymer sample often contains chains of different lengths, so it is commonly d
 
 ### B. Based on structure
 
-<text></text>
 - **Linear:** long chains with little or no branching. Example: HDPE.
 - **Branched-chain:** a main chain with side branches. Example: LDPE.
 - **Cross-linked/network:** chains connected by covalent links to form a network. Example: Bakelite.
@@ -54,7 +53,7 @@ Unsaturated monomers, commonly containing C=C bonds, add to a growing chain. No 
 
 Example:
 
-$$n\\,CH_2=CHCl \\longrightarrow [-CH_2-CHCl-]_n$$
+$$n\,CH_2=CHCl \longrightarrow [-CH_2-CHCl-]_n$$
 
 The product is polyvinyl chloride (PVC).
 
@@ -64,7 +63,7 @@ Monomers with two or more functional groups react step by step. Many common cond
 
 Example: a diacid and a diamine can form a polyamide with elimination of water.
 
-$$\\text{diacid} + \\text{diamine} \\longrightarrow \\text{polyamide} + H_2O$$
+$$\text{diacid} + \text{diamine} \longrightarrow \text{polyamide} + H_2O$$
 
 ### D. Based on intermolecular forces / use
 
