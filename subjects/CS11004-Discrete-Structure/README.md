@@ -107,3 +107,7 @@
 | 44 | [Extended Euclidean Algorithm and Bézout's Identity](Unit-04-Number-Theory/44-Extended-Euclidean-Algorithm-and-Bezouts-Identity.md) |
 | 45 | [Congruences and Their Applications](Unit-04-Number-Theory/45-Congruences-and-Their-Applications.md) |
 | 46 | [Fermat's Little Theorem](Unit-04-Number-Theory/46-Fermats-Little-Theorem.md) |
+| 47 | [Chinese Remainder Theorem](Unit-04-Number-Theory/47-Chinese-Remainder-Theorem.md) |
+| 48 | [Applications of Number Theory in Cryptography](Unit-04-Number-Theory/48-Applications-of-Number-Theory-in-Cryptography.md) |
+| 49 | [Number Theory: Worked-Problem Workshop](Unit-04-Number-Theory/49-Number-Theory-Worked-Problem-Workshop.md) |
+| 50 | [Number Theory: Unit Revision and Practice](Unit-04-Number-Theory/50-Number-Theory-Unit-Revision-and-Practice.md) |
