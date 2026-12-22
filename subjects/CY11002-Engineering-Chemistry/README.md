@@ -22,9 +22,17 @@
 | 03 | [Conducting and Biodegradable Polymers](Unit-01-Polymer-and-Composite-Materials/03-Conducting-and-Biodegradable-Polymers.md) |
 | 04 | [Composite Materials: Classification, Properties and Uses](Unit-01-Polymer-and-Composite-Materials/04-Composite-Materials-Classification-Properties-and-Uses.md) |
 
+### Unit II — Fuel and Petroleum
+
+| Lesson | Topic |
+|---|---|
+| 05 | [Fuels: Classification and Characteristics](Unit-02-Fuel-and-Petroleum/05-Fuels-Classification-and-Characteristics.md) |
+| 06 | [Calorific Value, HCV, LCV and Bomb Calorimeter](Unit-02-Fuel-and-Petroleum/06-Calorific-Value-HCV-LCV-and-Bomb-Calorimeter.md) |
+| 07 | [Biofuels and Petroleum Processing](Unit-02-Fuel-and-Petroleum/07-Biofuels-and-Petroleum-Processing.md) |
+| 08 | [Knocking, Octane Number, Cetane Number and Petrochemicals](Unit-02-Fuel-and-Petroleum/08-Knocking-Octane-Cetane-and-Petrochemicals.md) |
+
 ### Remaining resources
 
-- [ ] Fuel and petroleum notes
 - [ ] Nanomaterials and green chemistry notes
 - [ ] Electrochemistry and corrosion notes
 - [ ] Water treatment notes
