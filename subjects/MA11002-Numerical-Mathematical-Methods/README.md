@@ -48,6 +48,10 @@
 | 22 | [Dirac Delta Function and Its Laplace Transform](Unit-03-Laplace-and-Fourier-Transforms/22-Dirac-Delta-Function-and-Laplace-Transform.md) |
 | 23 | [Convolution Theorem for Laplace Transforms](Unit-03-Laplace-and-Fourier-Transforms/23-Convolution-Theorem-for-Laplace-Transforms.md) |
 | 24 | [Solving Initial-Value ODEs Using Laplace Transforms](Unit-03-Laplace-and-Fourier-Transforms/24-Solving-Initial-Value-ODEs-Using-Laplace-Transforms.md) |
+| 25 | [Periodic Functions and the Basics of Fourier Series](Unit-03-Laplace-and-Fourier-Transforms/25-Periodic-Functions-and-Basics-of-Fourier-Series.md) |
+| 26 | [Fourier Coefficients and Dirichlet Conditions](Unit-03-Laplace-and-Fourier-Transforms/26-Fourier-Coefficients-and-Dirichlet-Conditions.md) |
+| 27 | [Even/Odd Functions and Half-Range Fourier Series](Unit-03-Laplace-and-Fourier-Transforms/27-Even-Odd-Functions-and-Half-Range-Fourier-Series.md) |
+| 28 | [Fourier Integral Theorem and Representation](Unit-03-Laplace-and-Fourier-Transforms/28-Fourier-Integral-Theorem-and-Representation.md) |
 
 ## Study material
 
