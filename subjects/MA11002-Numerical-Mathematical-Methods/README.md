@@ -9,6 +9,15 @@
 3. **Laplace and Fourier Transform (10 hours):** Integral transforms; Laplace and inverse Laplace transforms and properties; convolution theorem; solving ODEs using Laplace transforms; periodic functions; Fourier series and half-range series; Fourier integral formula; Fourier, sine and cosine transforms; linearity, scaling, frequency shifting and time shifting.
 4. **Numerical Analysis (9 hours):** Finite differences; Newton forward/backward and Lagrange interpolation; fixed-point iteration, bisection, secant and Newton-Raphson methods; Gauss-Jacobi and Gauss-Seidel methods; Picard, Taylor-series and fourth-order Runge-Kutta methods.
 
+## Unit I — Ordinary Differential Equations
+
+| Lesson | Topic |
+|---|---|
+| 01 | [Exact First-Order Differential Equations](Unit-01-Ordinary-Differential-Equations/01-Exact-First-Order-Differential-Equations.md) |
+| 02 | [First-Order Linear ODEs and Integrating Factors](Unit-01-Ordinary-Differential-Equations/02-First-Order-Linear-ODE-Integrating-Factor.md) |
+| 03 | [Higher-Order Linear ODEs with Constant Coefficients](Unit-01-Ordinary-Differential-Equations/03-Higher-Order-Linear-ODEs-Constant-Coefficients.md) |
+| 04 | [Cauchy–Euler Differential Equations](Unit-01-Ordinary-Differential-Equations/04-Cauchy-Euler-Equations.md) |
+
 ## Study material
 
 - [ ] Unit 1 notes
