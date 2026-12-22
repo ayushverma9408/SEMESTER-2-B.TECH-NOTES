@@ -52,6 +52,10 @@
 | 26 | [Fourier Coefficients and Dirichlet Conditions](Unit-03-Laplace-and-Fourier-Transforms/26-Fourier-Coefficients-and-Dirichlet-Conditions.md) |
 | 27 | [Even/Odd Functions and Half-Range Fourier Series](Unit-03-Laplace-and-Fourier-Transforms/27-Even-Odd-Functions-and-Half-Range-Fourier-Series.md) |
 | 28 | [Fourier Integral Theorem and Representation](Unit-03-Laplace-and-Fourier-Transforms/28-Fourier-Integral-Theorem-and-Representation.md) |
+| 29 | [Fourier Transform: Definition and Inversion](Unit-03-Laplace-and-Fourier-Transforms/29-Fourier-Transform-Definition-and-Inversion.md) |
+| 30 | [Linearity and Scaling Properties of Fourier Transforms](Unit-03-Laplace-and-Fourier-Transforms/30-Linearity-and-Scaling-Properties-of-Fourier-Transforms.md) |
+| 31 | [Time and Frequency Shifting Properties](Unit-03-Laplace-and-Fourier-Transforms/31-Time-and-Frequency-Shifting-Properties-of-Fourier-Transforms.md) |
+| 32 | [Fourier Sine and Cosine Transforms](Unit-03-Laplace-and-Fourier-Transforms/32-Fourier-Sine-and-Cosine-Transforms.md) |
 
 ## Study material
 
