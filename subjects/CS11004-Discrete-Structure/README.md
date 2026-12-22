@@ -2,6 +2,27 @@
 
 **Programme:** B.Tech CSE · **Semester:** II · **L-T-P-C:** 3-0-0-3
 
+## How to read the mathematical notation
+
+| Symbol | Read it as |
+|---|---|
+| $a\in A$ | $a$ belongs to set $A$ |
+| $A\subseteq B$ | Every element of $A$ is also in $B$ |
+| $|A|$ | Number of elements in finite set $A$ |
+| $A\times B$ | Cartesian product: ordered pairs $(a,b)$ |
+| $\forall$ | For every / for all |
+| $\exists$ | There exists at least one |
+| $\neg p$ | NOT $p$ |
+| $p\land q$ | $p$ AND $q$ |
+| $p\lor q$ | $p$ OR $q$ |
+| $p\to q$ | If $p$, then $q$ |
+| $p\leftrightarrow q$ | $p$ if and only if $q$ |
+| $\mathbb N,\mathbb Z,\mathbb Q,\mathbb R$ | Natural, integer, rational and real numbers |
+| $P(n,r)$ | Number of ordered selections of $r$ from $n$ |
+| $C(n,r)$ | Number of unordered selections of $r$ from $n$ |
+
+**Reading tip:** Every formula should be read together with the sentence immediately before or after it. A symbol is shorthand for a definition, not a replacement for understanding the words.
+
 ## Unit-wise syllabus
 
 1. **Logic (8 hours):** Propositional logic and applications; equivalences; predicates and quantifiers; inference rules; introduction to proofs; proof methods; weak and strong mathematical induction.
