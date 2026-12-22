@@ -25,7 +25,7 @@ $$LCV < HCV$$
 
 For a fuel containing \(H\)% hydrogen by mass, a commonly used engineering approximation is:
 
-$$LCV = HCV - 0.09H\\,L$$
+$$LCV = HCV - 0.09H\,L$$
 
 where:
 - \(H\) is the numerical percentage of hydrogen (for example, use 6 for 6%),
@@ -41,7 +41,6 @@ The factor 0.09 appears because 1 kg of fuel containing \(H\)% hydrogen forms ap
 
 A **bomb calorimeter** measures the heat released by burning a known mass of fuel in excess oxygen inside a strong sealed vessel (the bomb). The bomb is surrounded by a known quantity of water.
 
-<text></text>
 ### Main parts
 
 - Steel bomb with a sample cup.
@@ -76,7 +75,7 @@ Let:
 
 Then a common calculation form is:
 
-$$HCV=\\frac{(W+w)C_w\\Delta T+q_{cool}-q_c}{m}$$
+$$HCV=\frac{(W+w)C_w\Delta T+q_{cool}-q_c}{m}$$
 
 Here, \(q_{cool}\) is the cooling correction expressed as heat-equivalent energy. If the experiment sheet gives a corrected temperature rise instead, use that corrected rise and do not add the cooling correction a second time.
 
@@ -88,23 +87,23 @@ A bomb calorimeter contains 2.0 kg of water. The calorimeter water-equivalent is
 
 **Step 1: Heat absorbed**
 
-$$Q=(2.0+0.5)\\times4.2\\times2.5=26.25\\text{ kJ}$$
+$$Q=(2.0+0.5)\times4.2\times2.5=26.25\text{ kJ}$$
 
 **Step 2: Subtract the non-fuel corrections**
 
-$$Q_f=26.25-1.0=25.25\\text{ kJ}$$
+$$Q_f=26.25-1.0=25.25\text{ kJ}$$
 
 **Step 3: Divide by fuel mass**
 
-$$HCV=\\frac{25.25}{0.001}=25250\\text{ kJ/kg}$$
+$$HCV=\frac{25.25}{0.001}=25250\text{ kJ/kg}$$
 
-**Answer:** \(HCV=25,250\\text{ kJ/kg}\).
+**Answer:** \(HCV=25,250\text{ kJ/kg}\).
 
 ## 6. Dulong's formula (estimate from ultimate analysis)
 
 A commonly taught empirical estimate of HCV is:
 
-$$HCV\\;(\\text{kcal/kg})=\\frac{1}{100}[8080C+34500(H-\\frac{O}{8})+2240S]$$
+$$HCV\;(\text{kcal/kg})=\frac{1}{100}[8080C+34500(H-\frac{O}{8})+2240S]$$
 
 where \(C,H,O,S\) are the numerical mass percentages of carbon, hydrogen, oxygen and sulphur.
 
@@ -114,13 +113,13 @@ This is an approximate correlation, not a substitute for an actual calorimeter m
 
 For a fuel with \(C=80\%\), \(H=5\%\), \(O=8\%\), and \(S=2\%\):
 
-$$H-\\frac{O}{8}=5-1=4$$
+$$H-\frac{O}{8}=5-1=4$$
 
-$$HCV=\\frac{1}{100}[8080(80)+34500(4)+2240(2)]$$
+$$HCV=\frac{1}{100}[8080(80)+34500(4)+2240(2)]$$
 
-$$=\\frac{1}{100}[646400+138000+4480]$$
+$$=\frac{1}{100}[646400+138000+4480]$$
 
-$$=7888.8\\text{ kcal/kg}$$
+$$=7888.8\text{ kcal/kg}$$
 
 ## 7. Exam-ready questions
 
