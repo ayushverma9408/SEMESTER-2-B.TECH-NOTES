@@ -77,6 +77,10 @@
 | 46 | [Picard's Method for Numerical Solution of ODEs](Unit-04-Numerical-Analysis/46-Picards-Method-for-ODEs.md) |
 | 47 | [Taylor Series Method for Numerical Solution of ODEs](Unit-04-Numerical-Analysis/47-Taylor-Series-Method-for-ODEs.md) |
 | 48 | [Fourth-Order Runge–Kutta (RK4) Method](Unit-04-Numerical-Analysis/48-Fourth-Order-Runge-Kutta-Method.md) |
+| 49 | [Unit IV — Mixed Solved Numerical Problems](Unit-04-Numerical-Analysis/49-Unit-IV-Mixed-Solved-Numerical-Problems.md) |
+| 50 | [Unit IV — Complete Revision](Unit-04-Numerical-Analysis/50-Unit-IV-Complete-Revision.md) |
+| 51 | [Unit IV — Formula Sheet](Unit-04-Numerical-Analysis/51-Unit-IV-Formula-Sheet.md) |
+| 52 | [Unit IV — Mock Test with Solutions](Unit-04-Numerical-Analysis/52-Unit-IV-Mock-Test-with-Solutions.md) |
 
 ## Study material
 
