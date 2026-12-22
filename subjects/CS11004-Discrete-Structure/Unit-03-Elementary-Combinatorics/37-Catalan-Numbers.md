@@ -107,7 +107,7 @@ $n$ pairs of balanced parentheses are counted by $C_n$; $m$ ordered factors have
 2. How many balanced-parentheses strings have four pairs?
 3. How many full parenthesisations are possible for five ordered factors?
 4. State the Catalan recurrence.
-5. Is the string ()) ( balanced? Explain using the prefix test.
+5. Consider a string with opening, closing, closing, opening parentheses in that order. Is it balanced? Explain using the prefix test.
 
 ### Answers
 
