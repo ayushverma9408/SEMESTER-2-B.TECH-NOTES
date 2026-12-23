@@ -162,3 +162,15 @@ Each lesson starts with intuition and a clear physical picture, then develops th
 Use GitHub-compatible mathematics: inline `$...$` and display `$$...$$`. Explain every symbol when a formula is introduced.
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, ME11002. Check institute notices for any later course or syllabus changes.
+
+## Advanced Multi-Step Problem Set — Lessons 65–68
+
+| Lesson | Topic |
+|---|---|
+| 65 | [Compound-Pulley Constraint and Dynamics Challenge](All-Units-Revision-and-Mock/65-Compound-Pulley-Constraint-and-Dynamics-Challenge.md) |
+| 66 | [Multi-Panel Truss: Method of Sections Challenge](All-Units-Revision-and-Mock/66-Multi-Panel-Truss-Method-of-Sections-Challenge.md) |
+| 67 | [Composite Area with Circular and Triangular Cut-outs: Centroid and MOI](All-Units-Revision-and-Mock/67-Composite-Area-Circular-and-Triangular-Cutouts-MOI.md) |
+| 68 | [Rolling Disk with an Applied Couple: Plane Kinetics](All-Units-Revision-and-Mock/68-Rolling-Disk-Applied-Couple-Plane-Kinetics.md) |
+
+These original problems extend the challenge sequence through compound-pulley acceleration constraints, multi-panel truss section selection, signed-area centroid/MOI calculations and rolling-body kinetics with an applied couple. Each solution includes equation checks and exam traps.
+
