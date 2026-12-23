@@ -66,7 +66,7 @@ $$\delta y_L=0.20\delta\theta,\qquad
 
 The load and effort do work with opposite signs. Equating total virtual work to zero:
 
-$600(0.20\delta\theta)-P(0.80\delta\theta)=0$
+$$600(0.20\delta\theta)-P(0.80\delta\theta)=0$$
 
 Cancel the nonzero virtual rotation:
 
