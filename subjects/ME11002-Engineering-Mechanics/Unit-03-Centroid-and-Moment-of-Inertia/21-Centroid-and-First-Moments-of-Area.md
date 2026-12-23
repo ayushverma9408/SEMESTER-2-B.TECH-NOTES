@@ -46,7 +46,7 @@ Use symmetry before integration. It can eliminate half the work.
 |---|---|
 | Rectangle, width $b$, height $h$ | $b/2$ from either vertical side and $h/2$ from either horizontal side |
 | Triangle, base $b$, height $h$ | $h/3$ above the base; equivalently $2h/3$ from the opposite vertex |
-| Semicircle, radius $R | $4R/(3\pi)$ from its diameter along its symmetry axis |
+| Semicircle, radius $R$ | $4R/(3\pi)$ from its diameter along its symmetry axis |
 | Quarter-circle, radius $R | $4R/(3\pi)$ from each straight bounding radius |
 | Full circle | At its centre |
 
