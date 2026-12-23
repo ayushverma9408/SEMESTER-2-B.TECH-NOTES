@@ -6,7 +6,7 @@ A **nanomaterial** is a material that has at least one external dimension or int
 
 One nanometre is:
 
-$$1\\text{ nm}=10^{-9}\\text{ m}$$
+$$1\text{ nm}=10^{-9}\text{ m}$$
 
 For comparison, a human hair is typically tens of thousands of nanometres wide. A nanometre is therefore extremely small.
 
@@ -22,11 +22,11 @@ Imagine cutting a cube into many smaller cubes. The total exposed surface area i
 
 For a cube of side \(a\):
 
-$$\\text{Surface area}=6a^2$$
+$$\text{Surface area}=6a^2$$
 
-$$\\text{Volume}=a^3$$
+$$\text{Volume}=a^3$$
 
-$$\\frac{\\text{Surface area}}{\\text{Volume}}=\\frac{6}{a}$$
+$$\frac{\text{Surface area}}{\text{Volume}}=\frac{6}{a}$$
 
 As side length \(a\) becomes smaller, surface area per unit volume increases.
 
@@ -122,12 +122,12 @@ It is the restriction of electronic motion in very small dimensions, which can c
 3. Why can nanoparticles be useful as catalysts?
 4. Is every nanomaterial a quantum dot?
 
-**Answers:** 1. \(5\\times10^{-9}\\) m. 2. 1D. 3. They can offer high surface area per unit volume and many accessible surface sites. 4. No; quantum dots are one particular class of nanoscale semiconductor structures.
+**Answers:** 1. \(5\times10^{-9}\) m. 2. 1D. 3. They can offer high surface area per unit volume and many accessible surface sites. 4. No; quantum dots are one particular class of nanoscale semiconductor structures.
 
 ## 10. One-minute revision
 
 - Nanoscale commonly means about 1–100 nm.
-- \(1\\text{ nm}=10^{-9}\\text{ m}\).
+- \(1\text{ nm}=10^{-9}\text{ m}\).
 - Small size can increase surface area per unit volume.
 - Quantum confinement can change electronic and optical properties.
 - 0D: dots/particles; 1D: wires/tubes; 2D: sheets; 3D: nanoscale features in bulk.
