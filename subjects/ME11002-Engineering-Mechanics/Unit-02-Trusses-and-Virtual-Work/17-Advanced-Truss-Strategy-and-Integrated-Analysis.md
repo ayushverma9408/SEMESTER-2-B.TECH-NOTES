@@ -32,49 +32,42 @@ $$F_x=F\frac{a}{L},\qquad F_y=F\frac{b}{L}$$
 
 Use signs according to the direction of the force arrow in the FBD. This avoids angle-rounding errors.
 
-## 3. Worked problem — a cut chosen to isolate a diagonal
+## 3. The moment-centre strategy in a section
 
-A truss is supported at A and E. A section through three members isolates the left portion. On that portion:
-- The support reaction at A is 12 kN upward.
-- A 20 kN vertical downward load acts 2 m to the right of A.
-- The cut crosses a horizontal member whose line of action is 3 m above A.
-- The required diagonal member crosses the cut at a point 4 m to the right and 3 m above A.
-- The third cut member is vertical through the same point as the diagonal.
-- The horizontal cut member and vertical cut member intersect at the diagonal's cut point.
+Suppose a cut crosses three unknown member forces $F_1,F_2,F_3$. The lines of action of $F_1$ and $F_2$ intersect at point O, while the line of action of $F_3$ does not pass through O.
 
-Find the diagonal force, assuming its tension direction points away from the cut section.
+Taking moments about O:
 
-### Step 1: Check the geometry
+$$\sum M_O=0$$
 
-The diagonal from A to its cut point has horizontal projection 4 m and vertical projection 3 m:
+eliminates $F_1$ and $F_2$, because each has zero moment about O. The equation can then be used to find $F_3$, provided its perpendicular distance from O is nonzero.
 
-$$L=\sqrt{4^2+3^2}=5\text{ m}$$
+**Important:** If all three cut-member lines pass through O, the moment equation eliminates all three unknowns. It cannot determine any of them. Choose a different section or use force equilibrium and another joint.
 
-Its direction components are $4/5$ horizontally and $3/5$ vertically.
+## 4. Worked strategy example — choose the right moment centre
 
-### Step 2: Take moments about the intersection of the horizontal and vertical cut-member lines
+A section of a truss contains three unknown cut-member forces:
+- $F_1$ is horizontal.
+- $F_2$ is vertical.
+- $F_3$ is inclined.
 
-The horizontal and vertical cut forces pass through this point, so their moments are zero.
+The horizontal and vertical lines intersect at O. The inclined line does not pass through O. The known external forces on the isolated section produce a net moment of 24 kN m counterclockwise about O. The perpendicular distance from O to the line of action of $F_3$ is 2 m.
 
-The 12 kN reaction at A has a perpendicular horizontal distance of 4 m. Its moment is clockwise:
+Assume the positive direction of $F_3$ produces a clockwise moment about O.
 
-$$M_A=-12(4)=-48\text{ kN m}$$
+Taking counterclockwise moments as positive:
 
-The 20 kN downward load acts 2 m from A, while the moment centre is 4 m from A. Its horizontal separation is 2 m, and its moment is counterclockwise:
+$$24-2F_3=0$$
 
-$$M_W=20(2)=40\text{ kN m}$$
+$$\boxed{F_3=12\text{ kN}}$$
 
-The diagonal force passes through the moment centre too, so this chosen centre would eliminate it as well. Therefore this is **not** a useful moment centre for finding the diagonal.
+The positive answer confirms the assumed direction. If the assumed cut arrow was drawn away from the isolated section, the member is in tension.
 
-### Step 3: Choose a better moment centre
+The remaining two member forces can then be found from:
 
-Instead, take moments about the intersection of the horizontal cut-member line and the diagonal force line. The horizontal cut force and diagonal force now have zero moment. The vertical cut force remains.
+$$\sum F_x=0,\qquad \sum F_y=0$$
 
-This illustrates the key strategy: a moment centre must eliminate the other unknowns, not the member you are trying to find.
-
-**Exam lesson:** Before calculating a moment equation, mark every unknown line of action and check which ones pass through the chosen centre. A beautifully written equation about the wrong point may contain no information about the target force.
-
-## 4. Choosing between joints and sections
+## 5. Choosing between joints and sections
 
 | Situation | Efficient approach |
 |---|---|
@@ -85,7 +78,7 @@ This illustrates the key strategy: a moment centre must eliminate the other unkn
 | A joint has only one or two unknowns | Method of joints |
 | The cut would cross four unknown members | Choose another cut or solve some members first |
 
-## 5. A useful consistency check
+## 6. A useful consistency check
 
 At a joint where two solved members and one unknown member meet, resolve all forces and verify:
 
@@ -97,7 +90,7 @@ $$\sum F_x=0,\qquad \sum F_y=0,\qquad \sum M_O=0$$
 
 A member-force answer that satisfies one local equation but violates whole-truss equilibrium is not a valid solution.
 
-## 6. Conceptual exam traps
+## 7. Conceptual exam traps
 
 **Trap 1: A zero-force member is structurally unnecessary.**
 
@@ -105,7 +98,7 @@ False. It may be required for stability or for another load case.
 
 **Trap 2: Every section should cut exactly three members.**
 
-False. A cut may cross one, two or three unknown members. The aim is to isolate the required forces with enough independent equations.
+False. A cut may cross one, two or three unknown member forces. The aim is to isolate the required forces with enough independent equations.
 
 **Trap 3: A negative answer means the calculation failed.**
 
@@ -115,7 +108,7 @@ False. Under the tension-first convention, a negative result indicates compressi
 
 False. Choose the cut that gives the simplest free body and useful moment centres.
 
-## 7. Practice — choose the method
+## 8. Practice — choose the method
 
 ### Problem A
 
@@ -133,9 +126,9 @@ A truss has 24 members. Only the force in one central diagonal is required. A cu
 
 A cut crosses three unknown members. Two unknown lines of action intersect at O. Which force can be isolated by taking moments about O?
 
-**Answer:** The third member force, provided its moment arm about O is nonzero.
+**Answer:** The third member force, provided its line of action does not pass through O and its perpendicular distance is nonzero.
 
-## 8. Before moving to virtual work
+## 9. Before moving to virtual work
 
 You should now be able to:
 - Calculate support reactions.
