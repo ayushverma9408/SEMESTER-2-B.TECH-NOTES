@@ -182,7 +182,7 @@ This result assumes the same ideal arrangement and no additional applied forces.
 
 A 4 kg block is attached to the free end and a 14 kg block to the movable pulley. Find the acceleration and tension after release.
 
-**Answer check:** B moves downward; \(a_B=1.962\text{ m/s}^2\), \(a_A=3.924\text{ m/s}^2\), and \(T=55.90\text{ N}\) (approximately).
+**Answer check:** B moves downward; \(a_B=1.962\text{ m/s}^2\), \(a_A=3.924\text{ m/s}^2\), and \(T=54.94\text{ N}\) (approximately).
 
 ### Problem B
 
