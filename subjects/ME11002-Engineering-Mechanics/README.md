@@ -71,7 +71,11 @@
 | 29 | [Rectilinear Particle Kinematics](Unit-04-Kinematics-and-Kinetics/29-Rectilinear-Particle-Kinematics.md) |
 | 30 | [Curvilinear Motion in Cartesian Coordinates](Unit-04-Kinematics-and-Kinetics/30-Curvilinear-Motion-Cartesian-Coordinates.md) |
 | 31 | [Tangential and Normal Components of Acceleration](Unit-04-Kinematics-and-Kinetics/31-Tangential-and-Normal-Components-of-Acceleration.md) |
-| 32 | [Constrained Motion of Connected Particles](Unit-04-Kinematics-and-Kinetics/32-Constrained-Motion-of-Connected-Particles.md) |\n| 33 | [Rigid-Body Translation and Rotation](Unit-04-Kinematics-and-Kinetics/33-Rigid-Body-Translation-and-Rotation.md) |\n| 34 | [Fixed-Axis Rotation and Angular Kinematics](Unit-04-Kinematics-and-Kinetics/34-Fixed-Axis-Rotation-and-Angular-Kinematics.md) |\n| 35 | [Relative Velocity in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/35-Relative-Velocity-in-Rigid-Bodies.md) |\n| 36 | [Relative Acceleration in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/36-Relative-Acceleration-in-Rigid-Bodies.md) |
+| 32 | [Constrained Motion of Connected Particles](Unit-04-Kinematics-and-Kinetics/32-Constrained-Motion-of-Connected-Particles.md) |
+| 33 | [Rigid-Body Translation and Rotation](Unit-04-Kinematics-and-Kinetics/33-Rigid-Body-Translation-and-Rotation.md) |
+| 34 | [Fixed-Axis Rotation and Angular Kinematics](Unit-04-Kinematics-and-Kinetics/34-Fixed-Axis-Rotation-and-Angular-Kinematics.md) |
+| 35 | [Relative Velocity in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/35-Relative-Velocity-in-Rigid-Bodies.md) |
+| 36 | [Relative Acceleration in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/36-Relative-Acceleration-in-Rigid-Bodies.md) |
 | 37 | [Newton's Second Law and Particle Kinetics](Unit-04-Kinematics-and-Kinetics/37-Newton-Second-Law-and-Particle-Kinetics.md) |
 | 38 | [D'Alembert's Principle and Equations of Motion](Unit-04-Kinematics-and-Kinetics/38-Dalemberts-Principle-and-Equations-of-Motion.md) |
 | 39 | [Work-Energy Principle for Particles](Unit-04-Kinematics-and-Kinetics/39-Work-Energy-Principle-for-Particles.md) |
@@ -91,6 +95,20 @@
 
 **Progress:** Lessons 29–52 complete Unit IV, including particle and rigid-body kinematics, particle and rigid-body kinetics, work-energy, impulse-momentum, impact, rolling, advanced numerical practice, conceptual revision, a formula sheet and a full mock examination.
 
+
+## All-Units Revision and Full-Subject Examination
+
+The unit-wise lessons are followed by integrated practice that revisits the complete ME11002 syllabus.
+
+| Lesson | Topic |
+|---|---|
+| 53 | [Unit I Advanced Equilibrium and Friction Drill](All-Units-Revision-and-Mock/53-Unit-I-Advanced-Equilibrium-and-Friction-Drill.md) |
+| 54 | [Unit II Advanced Truss and Virtual-Work Drill](All-Units-Revision-and-Mock/54-Unit-II-Advanced-Truss-and-Virtual-Work-Drill.md) |
+| 55 | [Unit III Advanced Centroid and MOI Drill](All-Units-Revision-and-Mock/55-Unit-III-Advanced-Centroid-and-MOI-Drill.md) |
+| 56 | [ME11002 Full-Subject Mock Examination](All-Units-Revision-and-Mock/56-ME11002-Full-Subject-Mock-Examination.md) |
+
+**Revision coverage:** Lessons 53–55 revisit Units I–III with original worked problems; Lesson 56 is a 100-mark, three-hour practice examination covering all four units.
+
 ## Problem-solving standard
 
 Mechanics questions in this repository should train reasoning, not just formula substitution. Lessons use original, challenging problems inspired by classical engineering-mechanics problem-solving methods, with emphasis on:
@@ -108,8 +126,9 @@ The target difficulty will progress from concept checks to multi-step university
 
 ## Remaining units
 
-- [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
-- [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
+- [x] Unit I — Force Systems and Equilibrium (Lessons 01–12 published; integrated revision in Lesson 53)
+- [x] Unit II — Trusses and Virtual Work (Lessons 13–20 published; integrated revision in Lesson 54)
+- [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published; integrated revision in Lesson 55)
 - [x] Unit IV — Kinematics and Kinetics (Lessons 29–52 published; full learning sequence and mock examination complete)
 
 ## Learning approach
