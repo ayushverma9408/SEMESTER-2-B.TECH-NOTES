@@ -254,3 +254,15 @@ This set extends beam equilibrium to applied couples, derives unequal tensions i
 | 96 | [Integrated Engineering Mechanics Mock: Beam, Sliding Rod and Rolling Cylinder](All-Units-Revision-and-Mock/96-Integrated-Mechanics-Mock-Beam-Sliding-Rod-Rolling.md) |
 
 This batch develops discontinuities in shear and bending-moment diagrams, second-derivative constraints for a sliding rigid rod, and rolling-cylinder dynamics checked independently using work-energy. Lesson 96 combines the three themes in a 40-mark practice mock. All problems are original.
+
+
+## Advanced Multi-Step Problem Set — Lessons 97–100
+
+| Lesson | Topic |
+|---|---|
+| 97 | [Beam under a Trapezoidal Distributed Load](All-Units-Revision-and-Mock/97-Trapezoidal-Distributed-Load-Beam-Analysis.md) |
+| 98 | [Block, Spring and Friction on an Inclined Plane](All-Units-Revision-and-Mock/98-Spring-Block-Rough-Incline-Work-Energy.md) |
+| 99 | [Flywheel under Variable Torque: Rotational Work and Energy](All-Units-Revision-and-Mock/99-Flywheel-Variable-Torque-Rotational-Work-Energy.md) |
+| 100 | [Integrated Engineering Mechanics Mock: Beam, Spring-Incline and Flywheel](All-Units-Revision-and-Mock/100-Integrated-Mechanics-Mock-Beam-Spring-Flywheel.md) |
+
+This batch develops trapezoidal-load decomposition and internal beam-section analysis, spring-friction work-energy on an incline, and rotational work under a position-dependent torque. Lesson 100 combines the methods in a 40-mark practice mock. All questions and solutions are original.
