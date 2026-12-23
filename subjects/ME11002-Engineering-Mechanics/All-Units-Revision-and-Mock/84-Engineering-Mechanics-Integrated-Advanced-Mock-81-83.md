@@ -7,7 +7,7 @@ This is an original practice paper combining friction, truss analysis and centro
 - **Total:** 40 marks
 - **Suggested time:** 75 minutes
 - Show free-body diagrams and sign conventions.
-- Use $g=9.81\\text{ m/s}^2$ where needed.
+- Use $g=9.81\text{ m/s}^2$ where needed.
 
 Attempt the questions before reading the solutions.
 
@@ -24,14 +24,14 @@ For impending motion, the foot tends to move away from the wall and the top tend
 At limiting equilibrium:
 
 $$
-F_A=\\mu N_A,\\qquad F_B=\\mu N_B.
+F_A=\mu N_A,\qquad F_B=\mu N_B.
 $$
 
 Horizontal equilibrium:
 
 $$
 F_A=N_B
-\\quad\\Rightarrow\\quad N_B=\\mu N_A.
+\quad\Rightarrow\quad N_B=\mu N_A.
 $$
 
 Vertical equilibrium:
@@ -43,9 +43,9 @@ $$
 Therefore,
 
 $$
-N_A(1+\\mu^2)=900,
-\\qquad
-N_A=\\frac{900}{1+\\mu^2}.
+N_A(1+\mu^2)=900,
+\qquad
+N_A=\frac{900}{1+\mu^2}.
 $$
 
 Take moments about the foot. The ladder weight has horizontal lever arm 1.5 m, and the person has horizontal lever arm 2.4 m:
@@ -54,22 +54,22 @@ $$
 4N_B+3F_B=300(1.5)+600(2.4)=1890.
 $$
 
-Substitute $N_B=\\mu N_A$ and $F_B=\\mu N_B$:
+Substitute $N_B=\mu N_A$ and $F_B=\mu N_B$:
 
 $$
-\\frac{900\\mu(4+3\\mu)}{1+\\mu^2}=1890.
+\frac{900\mu(4+3\mu)}{1+\mu^2}=1890.
 $$
 
 This reduces to
 
 $$
-9\\mu^2+40\\mu-21=0.
+9\mu^2+40\mu-21=0.
 $$
 
 Taking the positive root:
 
 $$
-\\boxed{\\mu\\approx0.4744}.
+\boxed{\mu\approx0.4744}.
 $$
 
 ## 3. Question 2 — asymmetric four-joint truss (14 marks)
@@ -83,54 +83,54 @@ Find the support reactions and all member forces, identifying tension and compre
 Whole-truss equilibrium:
 
 $$
-A_x=0,\\qquad A_y+C_y=15.
+A_x=0,\qquad A_y+C_y=15.
 $$
 
 Taking moments about A:
 
 $$
 8C_y-15(3)=0
-\\quad\\Rightarrow\\quad C_y=5.625\\text{ kN}.
+\quad\Rightarrow\quad C_y=5.625\text{ kN}.
 $$
 
 Therefore,
 
 $$
-A_y=9.375\\text{ kN}.
+A_y=9.375\text{ kN}.
 $$
 
 At joint A, member AD has direction ratios 3/5 and 4/5:
 
 $$
-9.375+\\frac45F_{AD}=0
-\\quad\\Rightarrow\\quad
-F_{AD}=-11.719\\text{ kN}.
+9.375+\frac45F_{AD}=0
+\quad\Rightarrow\quad
+F_{AD}=-11.719\text{ kN}.
 $$
 
 Thus AD is in compression. Horizontal equilibrium gives
 
 $$
-F_{AB}+\\frac35F_{AD}=0
-\\quad\\Rightarrow\\quad
-F_{AB}=7.031\\text{ kN tension}.
+F_{AB}+\frac35F_{AD}=0
+\quad\Rightarrow\quad
+F_{AB}=7.031\text{ kN tension}.
 $$
 
-At C, member CD has direction ratios $-5/\\sqrt{41}$ and $4/\\sqrt{41}$:
+At C, member CD has direction ratios $-5/\sqrt{41}$ and $4/\sqrt{41}$:
 
 $$
-5.625+\\frac4{\\sqrt{41}}F_{CD}=0,
+5.625+\frac4{\sqrt{41}}F_{CD}=0,
 $$
 
 so
 
 $$
-F_{CD}=-9.004\\text{ kN},
+F_{CD}=-9.004\text{ kN},
 $$
 
 which is compression. Horizontal equilibrium at C gives
 
 $$
-F_{BC}=7.031\\text{ kN tension}.
+F_{BC}=7.031\text{ kN tension}.
 $$
 
 At B, AB and BC are collinear and no external force acts there, so
@@ -153,46 +153,46 @@ A uniform semicircular lamina has radius 75 mm. Find the centroid and centroidal
 
 ### Solution
 
-By symmetry, $\\bar x=0$. The centroid distance above the diameter is
+By symmetry, $\bar x=0$. The centroid distance above the diameter is
 
 $$
-\\bar y=\\frac{4R}{3\\pi}
-=\\frac{4(75)}{3\\pi}.
+\bar y=\frac{4R}{3\pi}
+=\frac{4(75)}{3\pi}.
 $$
 
 Thus,
 
 $$
-\\boxed{\\bar y=31.831\\text{ mm}}.
+\boxed{\bar y=31.831\text{ mm}}.
 $$
 
 The centroidal horizontal moment is
 
 $$
-I_{x,G}=R^4\\left(\\frac\\pi8-\\frac{8}{9\\pi}\\right)
+I_{x,G}=R^4\left(\frac\pi8-\frac{8}{9\pi}\right)
 $$
 
 and the centroidal vertical moment is
 
 $$
-I_{y,G}=\\frac{\\pi R^4}{8}.
+I_{y,G}=\frac{\pi R^4}{8}.
 $$
 
 For $R=75$ mm:
 
 $$
-\\boxed{I_{x,G}\\approx3.473\\times10^6\\text{ mm}^4}
+\boxed{I_{x,G}\approx3.473\times10^6\text{ mm}^4}
 $$
 
 $$
-\\boxed{I_{y,G}\\approx1.243\\times10^7\\text{ mm}^4}.
+\boxed{I_{y,G}\approx1.243\times10^7\text{ mm}^4}.
 $$
 
 ## 5. Question 4 — short conceptual analysis (4 marks)
 
 **(a)** Why are the friction forces at the ladder's two contacts not necessarily equal?
 
-**Answer:** Their limiting values are $\\mu N_A$ and $\\mu N_B$. The normal reactions differ, so the friction magnitudes differ even though the coefficient is the same.
+**Answer:** Their limiting values are $\mu N_A$ and $\mu N_B$. The normal reactions differ, so the friction magnitudes differ even though the coefficient is the same.
 
 **(b)** Why is member BD a zero-force member in the stated truss?
 
