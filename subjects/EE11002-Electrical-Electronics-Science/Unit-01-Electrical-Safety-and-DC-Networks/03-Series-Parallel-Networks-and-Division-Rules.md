@@ -170,7 +170,7 @@ The lower-resistance branch carries the larger current. Check: $4+2=6$ A.
 
 1. Find the equivalent resistance of 5 $\Omega$, 7 $\Omega and 8 $\Omega in series.
 2. Find the equivalent resistance of 4 $\Omega and 12 $\Omega in parallel.
-3. A 30 V source is connected to 5 $\Omega in series with a parallel pair of 10 $\Omega and 15 $\Omega. Find equivalent resistance and source current.
+3. A 30 V source is connected to 5 $\Omega$ in series with a parallel pair of 10 $\Omega$ and 15 $\Omega$. Find equivalent resistance and source current.
 4. A 24 V source is connected to 4 $\Omega and 8 $\Omega in series. Find each voltage drop.
 5. A 9 A current enters parallel branches of 2 $\Omega and 4 $\Omega. Find branch currents.
 
