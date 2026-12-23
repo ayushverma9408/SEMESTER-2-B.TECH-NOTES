@@ -65,7 +65,7 @@ A 150 N block A rests on a horizontal rough table and is connected over a smooth
 
 ### Q11. Wedge with friction
 
-A wedge with a top surface inclined at $12^\circ$ to the horizontal is driven horizontally beneath a guided vertical load of 4 kN. The floor under the wedge is smooth. The coefficient of friction between wedge and load is 0.20. Neglect wedge weight.
+A wedge with a top surface inclined at $12^\circ$ to the horizontal and descending toward the right is driven to the right beneath a guided vertical load of 4 kN. The floor under the wedge is smooth. The coefficient of friction between wedge and load is 0.20. Neglect wedge weight.
 
 1. Identify the direction of friction on the load.
 2. Derive the horizontal driving force.
