@@ -72,8 +72,12 @@
 | 30 | [Curvilinear Motion in Cartesian Coordinates](Unit-04-Kinematics-and-Kinetics/30-Curvilinear-Motion-Cartesian-Coordinates.md) |
 | 31 | [Tangential and Normal Components of Acceleration](Unit-04-Kinematics-and-Kinetics/31-Tangential-and-Normal-Components-of-Acceleration.md) |
 | 32 | [Constrained Motion of Connected Particles](Unit-04-Kinematics-and-Kinetics/32-Constrained-Motion-of-Connected-Particles.md) |\n| 33 | [Rigid-Body Translation and Rotation](Unit-04-Kinematics-and-Kinetics/33-Rigid-Body-Translation-and-Rotation.md) |\n| 34 | [Fixed-Axis Rotation and Angular Kinematics](Unit-04-Kinematics-and-Kinetics/34-Fixed-Axis-Rotation-and-Angular-Kinematics.md) |\n| 35 | [Relative Velocity in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/35-Relative-Velocity-in-Rigid-Bodies.md) |\n| 36 | [Relative Acceleration in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/36-Relative-Acceleration-in-Rigid-Bodies.md) |
+| 37 | [Newton's Second Law and Particle Kinetics](Unit-04-Kinematics-and-Kinetics/37-Newton-Second-Law-and-Particle-Kinetics.md) |
+| 38 | [D'Alembert's Principle and Equations of Motion](Unit-04-Kinematics-and-Kinetics/38-Dalemberts-Principle-and-Equations-of-Motion.md) |
+| 39 | [Work-Energy Principle for Particles](Unit-04-Kinematics-and-Kinetics/39-Work-Energy-Principle-for-Particles.md) |
+| 40 | [Power, Efficiency and Spring Work-Energy](Unit-04-Kinematics-and-Kinetics/40-Power-Efficiency-and-Spring-Work-Energy.md) |
 
-**Progress:** Lessons 29–36 cover particle kinematics, rope-length constraints, rigid-body translation and rotation, fixed-axis angular motion, and relative velocity and acceleration. Particle kinetics and rigid-body kinetics remain.
+**Progress:** Lessons 29–40 cover particle and rigid-body kinematics, Newton's second law, D'Alembert's principle, particle work-energy, power, efficiency and spring energy. Impulse-momentum, impact and rigid-body kinetics remain.
 
 ## Problem-solving standard
 
@@ -94,7 +98,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
-- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–36 published; kinetics and remaining applications in progress)
+- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–40 published; impulse-momentum, impact and rigid-body kinetics remain)
 
 ## Learning approach
 
