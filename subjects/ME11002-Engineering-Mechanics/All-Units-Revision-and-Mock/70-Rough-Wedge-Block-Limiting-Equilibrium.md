@@ -179,7 +179,7 @@ with the same normal-reaction relation for a horizontal push into the plane. Do 
 
 For the same 500 N block and \(20^\circ\) plane, find the horizontal force required for impending downward motion, with \(\mu_s=0.25\).
 
-**Answer check:** \(P\approx91.4\) N. Friction acts up the plane.
+**Answer check:** \(P\approx52.23\) N. Friction acts up the plane.
 
 ### Problem B
 
