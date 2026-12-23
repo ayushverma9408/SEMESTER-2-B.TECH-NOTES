@@ -38,49 +38,57 @@ Use signed normal components and make sure the chosen positive normal direction 
 
 A 2 kg smooth sphere A moves at 5 m/s horizontally and strikes a stationary 3 kg smooth sphere B. The line of impact makes an angle of 30° above the horizontal. The coefficient of restitution is 0.5. Find the velocities after impact.
 
-Choose:
+Choose the unit normal along the line of impact:
 
 $$\mathbf n=(\cos30^\circ)\mathbf i+(\sin30^\circ)\mathbf j$$
 
+and the perpendicular unit tangent:
+
 $$\mathbf t=-(\sin30^\circ)\mathbf i+(\cos30^\circ)\mathbf j$$
 
-Initial velocity of A is $\mathbf u_A=5\mathbf i$.
+Initially, $\mathbf u_A=5\mathbf i$ and $\mathbf u_B=0$.
 
-Its normal and tangential components are:
+Resolve A's initial velocity:
 
 $$u_{An}=5\cos30^\circ=4.330\text{ m/s}$$
 
 $$u_{At}=-5\sin30^\circ=-2.5\text{ m/s}$$
 
-Sphere B is initially at rest, so both its components are zero.
+B's initial normal and tangential components are both zero.
 
-**Step 1: Solve the normal impact**
+### Step 1: Solve along the normal
 
-The one-dimensional normal-impact equations give:
+Momentum along the line of impact:
 
-$$v_{An}=\frac{m_A-em_B}{m_A+m_B}u_{An}$$
+$$2(4.330)=2v_{An}+3v_{Bn}$$
 
-$$v_{An}=\frac{2-0.5(3)}{5}(4.330)=0.433\text{ m/s}$$
+Restitution:
 
-$$v_{Bn}=\frac{m_B+em_A}{m_A+m_B}u_{An}$$
+$$v_{Bn}-v_{An}=0.5(4.330)=2.165$$
 
-$$v_{Bn}=\frac{3+0.5(2)}{5}(4.330)=3.464\text{ m/s}$$
+Solving these two equations:
 
-**Step 2: Preserve tangential components**
+$$\boxed{v_{An}=0.433\text{ m/s}}$$
+
+$$\boxed{v_{Bn}=2.598\text{ m/s}}$$
+
+### Step 2: Tangential components
+
+For smooth spheres, tangential impulse is zero:
 
 $$v_{At}=u_{At}=-2.5\text{ m/s}$$
 
 $$v_{Bt}=u_{Bt}=0$$
 
-**Step 3: Reconstruct Cartesian velocities**
+### Step 3: Reconstruct Cartesian velocities
 
 For A:
 
 $$\mathbf v_A=v_{An}\mathbf n+v_{At}\mathbf t$$
 
-$$v_{Ax}=0.433\cos30^\circ+(-2.5)(-\sin30^\circ)$$
+$$v_{Ax}=0.433\cos30^\circ+(-2.5)(-\sin30^\circ)=1.625$$
 
-$$v_{Ay}=0.433\sin30^\circ+(-2.5)\cos30^\circ$$
+$$v_{Ay}=0.433\sin30^\circ+(-2.5)\cos30^\circ=-1.949$$
 
 Therefore:
 
@@ -88,57 +96,25 @@ $$\boxed{\mathbf v_A=1.625\mathbf i-1.949\mathbf j\text{ m/s}}$$
 
 For B:
 
-$$\mathbf v_B=3.464\mathbf n$$
+$$\mathbf v_B=v_{Bn}\mathbf n$$
 
-$$\boxed{\mathbf v_B=3.000\mathbf i+1.732\mathbf j\text{ m/s}}$$
+$$\boxed{\mathbf v_B=2.250\mathbf i+1.299\mathbf j\text{ m/s}}$$
 
-The tangential component of A is unchanged, while its normal component changes substantially.
+### Step 4: Check momentum
 
-## 4. Check momentum components
-
-Initial total momentum:
+Initial momentum is:
 
 $$\mathbf P_1=2(5\mathbf i)=10\mathbf i$$
 
 Final x-momentum:
 
-$$P_{2x}=2(1.625)+3(3.000)=12.25\text{ kg·m/s}$$
+$$P_{2x}=2(1.625)+3(2.250)=10.000$$
 
-This does not equal 10, so check the arithmetic: the reconstructed A x-component should be:
+Final y-momentum:
 
-$$v_{Ax}=0.433(0.866)+(-2.5)(-0.5)=0.375+1.25=1.625$$
+$$P_{2y}=2(-1.949)+3(1.299)\approx0$$
 
-and B x-component is $3.464(0.866)=3.000$. The normal impulse on A is opposite the positive normal direction, while the formula used above assigned the normal post-impact velocities as if both bodies' normal components shared the same positive direction. For the stated geometry and approach, the line-of-centres normal must be oriented from A toward B, and the initial A normal component toward B is positive; the normal component of A after impact is $0.433$ and B's is $3.464$. The total normal momentum is:
-
-$$2(0.433)+3(3.464)=11.258\text{ kg·m/s}$$
-
-Initial normal momentum is $2(4.330)=8.660$ kg·m/s. This inconsistency reveals a coefficient error in the normal-velocity formula application: the correct direct-impact result for A is:
-
-$$v_{An}=\frac{m_A-em_B}{m_A+m_B}u_{An}=\frac{2-1.5}{5}(4.330)=0.433$$
-
-For B:
-
-$$v_{Bn}=\frac{m_B(1+e)}{m_A+m_B}u_{An}=\frac{3(1.5)}{5}(4.330)=3.897$$
-
-Now normal momentum is $2(0.433)+3(3.897)=12.458$, still not conserved. The correct formula is:
-
-$$v_{Bn}=\frac{m_A(1+e)}{m_A+m_B}u_{An}=\frac{2(1.5)}{5}(4.330)=2.598$$
-
-Then:
-
-$$2(0.433)+3(2.598)=8.660$$
-
-which matches the initial normal momentum.
-
-Thus the corrected Cartesian velocity of B is:
-
-$$\boxed{\mathbf v_B=2.250\mathbf i+1.299\mathbf j\text{ m/s}}$$
-
-The normal formulae to remember are:
-
-$$v_{1n}=\frac{m_1-em_2}{m_1+m_2}u_{1n}+\frac{m_2(1+e)}{m_1+m_2}u_{2n}$$
-
-$$v_{2n}=\frac{m_1(1+e)}{m_1+m_2}u_{1n}+\frac{m_2-em_1}{m_1+m_2}u_{2n}$$
+Both components agree with initial momentum (allowing for rounding).
 
 ## 5. A robust method for any smooth oblique impact
 
