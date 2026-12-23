@@ -15,7 +15,7 @@ The metal is lost at the anodic region.
 
 Iron atoms lose electrons and enter the solution as ferrous ions:
 
-$$Fe\\rightarrow Fe^{2+}+2e^-$$
+$$Fe\rightarrow Fe^{2+}+2e^-$$
 
 This is oxidation. The anodic region is therefore where iron dissolves.
 
@@ -25,15 +25,15 @@ This mechanism commonly occurs in acidic solutions.
 
 At the anode:
 
-$$Fe\\rightarrow Fe^{2+}+2e^-$$
+$$Fe\rightarrow Fe^{2+}+2e^-$$
 
 At the cathode:
 
-$$2H^++2e^-\\rightarrow H_2(g)$$
+$$2H^++2e^-\rightarrow H_2(g)$$
 
 Overall:
 
-$$Fe+2H^+\\rightarrow Fe^{2+}+H_2(g)$$
+$$Fe+2H^+\rightarrow Fe^{2+}+H_2(g)$$
 
 The hydrogen ions accept the electrons released by iron.
 
@@ -43,19 +43,19 @@ This mechanism is common in neutral or alkaline water containing dissolved oxyge
 
 At the anode:
 
-$$Fe\\rightarrow Fe^{2+}+2e^-$$
+$$Fe\rightarrow Fe^{2+}+2e^-$$
 
 At the cathode (neutral or alkaline medium):
 
-$$O_2+2H_2O+4e^-\\rightarrow4OH^-$$
+$$O_2+2H_2O+4e^-\rightarrow4OH^-$$
 
 The ferrous ions can react with hydroxide ions:
 
-$$Fe^{2+}+2OH^-\\rightarrow Fe(OH)_2$$
+$$Fe^{2+}+2OH^-\rightarrow Fe(OH)_2$$
 
 Further oxidation and hydration produce iron(III) compounds and rust. A simplified overall representation is:
 
-$$4Fe+3O_2+2xH_2O\\rightarrow2Fe_2O_3\\cdot xH_2O$$
+$$4Fe+3O_2+2xH_2O\rightarrow2Fe_2O_3\cdot xH_2O$$
 
 This is a simplified net equation; actual rust formation proceeds through several intermediate compounds.
 
@@ -114,11 +114,11 @@ A higher salt concentration often increases conductivity, but the exact corrosio
 
 **Q1. Write the anodic reaction in iron corrosion. (1 mark)**
 
-$$Fe\\rightarrow Fe^{2+}+2e^-$$
+$$Fe\rightarrow Fe^{2+}+2e^-$$
 
 **Q2. Write the cathodic reaction for oxygen absorption in neutral water. (2 marks)**
 
-$$O_2+2H_2O+4e^-\\rightarrow4OH^-$$
+$$O_2+2H_2O+4e^-\rightarrow4OH^-$$
 
 **Q3. What is differential aeration corrosion? (2 marks)**  
 It is corrosion caused by differences in oxygen concentration at different parts of a metal surface exposed to an electrolyte.
@@ -134,7 +134,7 @@ Oxygen concentration can differ between the centre and edge of the droplet. This
 4. Which cathodic reaction is common in neutral aerated water?
 5. What is the likely anodic region in differential aeration corrosion?
 
-**Answers:** 1. Oxidation. 2. \(Fe\\rightarrow Fe^{2+}+2e^-\). 3. \(2H^++2e^-\\rightarrow H_2\). 4. \(O_2+2H_2O+4e^-\\rightarrow4OH^-\). 5. The lower-oxygen region.
+**Answers:** 1. Oxidation. 2. \(Fe\rightarrow Fe^{2+}+2e^-\). 3. \(2H^++2e^-\rightarrow H_2\). 4. \(O_2+2H_2O+4e^-\rightarrow4OH^-\). 5. The lower-oxygen region.
 
 ## 11. One-minute revision
 
