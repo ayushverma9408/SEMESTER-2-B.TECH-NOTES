@@ -80,8 +80,12 @@
 | 42 | [Conservation of Momentum and System Impulse](Unit-04-Kinematics-and-Kinetics/42-Conservation-of-Momentum-and-Impulse.md) |
 | 43 | [Direct Central Impact and Coefficient of Restitution](Unit-04-Kinematics-and-Kinetics/43-Direct-Central-Impact-and-Restitution.md) |
 | 44 | [Oblique Impact and Collision Problems](Unit-04-Kinematics-and-Kinetics/44-Oblique-Impact-and-Collision-Problems.md) |
+| 45 | [Rigid-Body Kinetics: Equations of Motion](Unit-04-Kinematics-and-Kinetics/45-Rigid-Body-Kinetics-Equations-of-Motion.md) |
+| 46 | [General Plane Motion and Rolling](Unit-04-Kinematics-and-Kinetics/46-General-Plane-Motion-and-Rolling.md) |
+| 47 | [Rigid-Body Work-Energy and Impulse-Momentum](Unit-04-Kinematics-and-Kinetics/47-Rigid-Body-Work-Energy-and-Impulse.md) |
+| 48 | [Advanced Rigid-Body Kinetics Problems](Unit-04-Kinematics-and-Kinetics/48-Advanced-Rigid-Body-Kinetics-Problems.md) |
 
-**Progress:** Lessons 29–44 cover particle and rigid-body kinematics, Newton's second law, D'Alembert's principle, work-energy, power, impulse-momentum, direct central impact and oblique impact. Rigid-body kinetics and final unit revision remain.
+**Progress:** Lessons 29–48 cover particle and rigid-body kinematics, particle kinetics, work-energy, impulse-momentum, direct and oblique impact, rigid-body equations of motion, rolling and rigid-body energy. Final unit revision and a full mock examination remain.
 
 ## Problem-solving standard
 
@@ -102,7 +106,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
-- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–44 published; rigid-body kinetics and final revision remain)
+- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–48 published; final revision and mock examination remain)
 
 ## Learning approach
 
