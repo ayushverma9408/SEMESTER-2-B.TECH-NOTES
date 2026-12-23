@@ -20,17 +20,17 @@ A vibration is IR-active if it produces a change in the dipole moment of the mol
 
 The approximate vibrational frequency for a diatomic bond is described by:
 
-$$\\bar{\\nu}=\\frac{1}{2\\pi c}\\sqrt{\\frac{k}{\\mu}}$$
+$$\bar{\nu}=\frac{1}{2\pi c}\sqrt{\frac{k}{\mu}}$$
 
 where:
-- \(\\bar{\\nu}\) = wavenumber,
+- \(\bar{\nu}\) = wavenumber,
 - \(c\) = speed of light,
 - \(k\) = bond force constant,
-- \(\\mu\) = reduced mass.
+- \(\mu\) = reduced mass.
 
 Reduced mass is:
 
-$$\\mu=\\frac{m_1m_2}{m_1+m_2}$$
+$$\mu=\frac{m_1m_2}{m_1+m_2}$$
 
 Here \(m_1\) and \(m_2\) are the masses of the two bonded atoms.
 
@@ -63,19 +63,19 @@ Common bending modes include:
 
 The mid-IR region commonly used for organic structural analysis is approximately:
 
-$$4000\\text{ to }400\\text{ cm}^{-1}$$
+$$4000\text{ to }400\text{ cm}^{-1}$$
 
 Two useful regions are:
 
 ### A. Functional-group region
 
-Approximately \(4000\\)–\(1500\\text{ cm}^{-1}\).
+Approximately \(4000\)–\(1500\text{ cm}^{-1}\).
 
 Many characteristic stretching vibrations occur here.
 
 ### B. Fingerprint region
 
-Approximately \(1500\\)–\(400\\text{ cm}^{-1}\).
+Approximately \(1500\)–\(400\text{ cm}^{-1}\).
 
 This region contains many complex vibrations. Its overall pattern is often distinctive for a molecule, making it useful for comparison with reference spectra.
 
@@ -100,7 +100,7 @@ Do not identify a functional group from one peak alone. Consider the full spectr
 
 ## 6. Example: identifying a carbonyl group
 
-Suppose an unknown sample shows a strong absorption band near \(1700\\text{ cm}^{-1}\).
+Suppose an unknown sample shows a strong absorption band near \(1700\text{ cm}^{-1}\).
 
 This may indicate a carbonyl (\(C=O\)) group.
 
