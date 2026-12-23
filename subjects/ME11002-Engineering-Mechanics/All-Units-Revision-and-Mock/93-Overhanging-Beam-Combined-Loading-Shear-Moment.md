@@ -24,15 +24,15 @@ Find the support reactions, and the shear force and bending moment at x = 4 m an
 
 The triangular load has resultant
 
-$$W=\\frac12(6)(4)=12\\text{ kN}.$$
+$$W=\frac12(6)(4)=12\text{ kN}.$$
 
 Its line of action is two-thirds of the base from the zero-intensity end:
 
-$$x_W=\\frac23(6)=4\\text{ m from A}.$$
+$$x_W=\frac23(6)=4\text{ m from A}.$$
 
 Vertical equilibrium gives
 
-$$A_y+B_y=10+12=22\\text{ kN}. \\tag{1}$$
+$$A_y+B_y=10+12=22\text{ kN}. \tag{1}$$
 
 Taking moments about A, with the applied couple anticlockwise:
 
@@ -40,9 +40,9 @@ $$6B_y-10(2)-12(4)+5=0.$$
 
 Therefore,
 
-$$B_y=\\frac{63}{6}=10.5\\text{ kN},$$
+$$B_y=\frac{63}{6}=10.5\text{ kN},$$
 
-$$A_y=22-10.5=11.5\\text{ kN}.$$
+$$A_y=22-10.5=11.5\text{ kN}.$$
 
 Both reactions are upward.
 
@@ -50,17 +50,17 @@ Both reactions are upward.
 
 At x = 4 m, the triangular-load intensity is
 
-$$w(4)=\\frac{4}{6}(4)=\\frac83\\text{ kN/m}.$$
+$$w(4)=\frac{4}{6}(4)=\frac83\text{ kN/m}.$$
 
 The load between A and x = 4 is triangular, so its resultant is
 
-$$W_4=\\frac12(4)\\left(\\frac83\\right)=\\frac{16}{3}\\text{ kN}.$$
+$$W_4=\frac12(4)\left(\frac83\right)=\frac{16}{3}\text{ kN}.$$
 
 Using the left portion,
 
 $$V(4)=A_y-10-W_4$$
 
-$$=11.5-10-\\frac{16}{3}=-3.833\\text{ kN}.$$
+$$=11.5-10-\frac{16}{3}=-3.833\text{ kN}.$$
 
 The negative sign means the internal shear is opposite to the positive face convention used here.
 
@@ -70,9 +70,9 @@ The partial triangular-load resultant acts two-thirds of 4 m from A, i.e. 8/3 m 
 
 Taking moments of the left portion about the cut,
 
-$$M(4)=11.5(4)-10(2)-\\frac{16}{3}\\left(\\frac43\\right).$$
+$$M(4)=11.5(4)-10(2)-\frac{16}{3}\left(\frac43\right).$$
 
-$$\\boxed{M(4)=18.889\\text{ kN m}}.$$
+$$\boxed{M(4)=18.889\text{ kN m}}.$$
 
 This is a positive sagging moment under the adopted convention.
 
@@ -82,7 +82,7 @@ The left segment includes the full triangular load, the 10 kN point load, and bo
 
 The shear is
 
-$$V(7)=A_y+B_y-10-12=11.5+10.5-10-12=0\\text{ kN}.$$
+$$V(7)=A_y+B_y-10-12=11.5+10.5-10-12=0\text{ kN}.$$
 
 The applied couple does not create a jump in shear.
 
@@ -90,7 +90,7 @@ Immediately to the left of x = 7 m, the bending moment from the vertical forces 
 
 $$M(7^-)=11.5(7)+10.5(1)-10(5)-12(3).$$
 
-$$\\boxed{M(7^-)=5\\text{ kN m}.}$$
+$$\boxed{M(7^-)=5\text{ kN m}.}$$
 
 The 5 kN m anticlockwise couple causes a downward jump of 5 kN m in the sagging-positive bending-moment diagram:
 
@@ -117,6 +117,6 @@ The triangular resultant is 7.5 kN at 10/3 m from A. Thus
 
 $$A_y+B_y=11.5,$$
 
-$$5B_y-7.5\\left(\\frac{10}{3}\\right)-4(2)=0.$$
+$$5B_y-7.5\left(\frac{10}{3}\right)-4(2)=0.$$
 
-$$\\boxed{B_y=6.6\\text{ kN},\\quad A_y=4.9\\text{ kN}.}$$
+$$\boxed{B_y=6.6\text{ kN},\quad A_y=4.9\text{ kN}.}$$
