@@ -57,16 +57,16 @@ A useful section:
 
 ## 4. Worked problem — virtual work with a lever
 
-A rigid lever is pivoted at O. A downward load of 600 N acts 0.20 m to the left of O. An upward effort P acts 0.80 m to the right. Neglect lever weight and friction. Find P using virtual work.
+A rigid lever is pivoted at O. A downward load of 600 N acts 0.20 m to the left of O. A downward effort P acts 0.80 m to the right. Neglect lever weight and friction. Find P using virtual work.
 
-For a small rotation $\delta\theta$, the vertical displacement magnitudes are proportional to distance from O:
+For a small counterclockwise rotation $\delta\theta$, the left point moves downward and the right point moves upward; the vertical displacement magnitudes are proportional to distance from O:
 
 $$\delta y_L=0.20\delta\theta,\qquad
 \delta y_P=0.80\delta\theta$$
 
 The load and effort do work with opposite signs. Equating total virtual work to zero:
 
-$$P(0.80\delta\theta)-600(0.20\delta\theta)=0$$
+$600(0.20\delta\theta)-P(0.80\delta\theta)=0$
 
 Cancel the nonzero virtual rotation:
 
