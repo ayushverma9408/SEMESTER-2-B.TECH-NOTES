@@ -102,11 +102,11 @@ The positive value means the assumed direction is correct. The member is in tens
 
 ### Question 7 — Virtual work on a lever (4 marks)
 
-A 450 N downward load acts 0.2 m from a pivot. An upward effort $P$ acts 0.9 m from the pivot. Find $P$ using virtual work.
+A 450 N downward load acts 0.2 m to the right of pivot O. An upward effort $P$ acts 0.9 m to the right of O. Find $P$ using virtual work.
 
 **Solution:**
 
-For a small rotation $\delta\theta$, the two vertical displacement magnitudes are $0.2\delta\theta$ and $0.9\delta\theta$.
+For a small clockwise rotation $\delta\theta$, both points move downward; the vertical displacement magnitudes are $0.2\delta\theta$ and $0.9\delta\theta$.
 
 $$450(0.2\delta\theta)-P(0.9\delta\theta)=0$$
 
