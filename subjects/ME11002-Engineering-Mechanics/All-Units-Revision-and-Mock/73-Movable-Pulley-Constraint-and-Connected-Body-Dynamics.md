@@ -112,7 +112,7 @@ $$
 
 If block A has mass 8 kg and B has mass 6 kg, with the same ideal arrangement, determine both accelerations and T.
 
-**Answer check:** \(a_B=1.552\text{ m/s}^2\) downward, \(a_A=3.103\text{ m/s}^2\), \(T=24.83\text{ N}\).
+**Answer check:** \(a_B=1.549\text{ m/s}^2\) downward, \(a_A=3.098\text{ m/s}^2\), \(T=24.78\text{ N}\).
 
 ### Problem B
 
