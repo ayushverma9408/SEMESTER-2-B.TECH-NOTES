@@ -164,7 +164,7 @@ a=1.67\text{ m/s}^2\text{ right},\qquad
 f\approx-9.96\text{ N}.
 \]
 
-The friction acts left. The minimum coefficient is approximately \(0.0846\).
+The friction acts left. The minimum coefficient is approximately \(0.00749\).
 
 ## 10. Exam workflow
 
