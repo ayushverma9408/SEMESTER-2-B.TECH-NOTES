@@ -137,7 +137,7 @@ This formula represents the net work transfer per second due to the difference i
 
 For the previous example, if belt speed is 2 m/s:
 
-$$P=(175.1-80)(2)=190.2\text{ W}$$
+$P=(175.5-80)(2)=191.0\text{ W}$
 
 ## 9. Common mistakes
 
