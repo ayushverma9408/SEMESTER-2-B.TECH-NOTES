@@ -7,8 +7,8 @@
 It is especially useful for determining the structures of organic molecules.
 
 Commonly studied nuclei include:
-- hydrogen-1 (\(^1H\)),
-- carbon-13 (\(^{13}C\).
+- hydrogen-1 ($^1H$),
+- carbon-13 ($^{13}C$.
 
 NMR provides information about the number and types of chemically distinct nuclei and their surroundings.
 
@@ -49,18 +49,18 @@ It is commonly reported in parts per million (ppm).
 $$\delta=\frac{\nu_{sample}-\nu_{reference}}{\nu_{spectrometer}}\times10^6$$
 
 where:
-- \(\delta\) = chemical shift in ppm,
-- \(\nu_{sample}\) = sample resonance frequency,
-- \(\nu_{reference}\) = reference resonance frequency,
-- \(\nu_{spectrometer}\) = operating frequency of the instrument.
+- $\delta$ = chemical shift in ppm,
+- $\nu_{sample}$ = sample resonance frequency,
+- $\nu_{reference}$ = reference resonance frequency,
+- $\nu_{spectrometer}$ = operating frequency of the instrument.
 
-Tetramethylsilane (TMS) is commonly used as a reference for many \(^1H\) and \(^{13}C\) NMR measurements and is assigned 0 ppm.
+Tetramethylsilane (TMS) is commonly used as a reference for many $^1H$ and $^{13}C$ NMR measurements and is assigned 0 ppm.
 
 ## 5. Approximate proton chemical-shift regions
 
 These ranges are guides, not fixed rules. Actual values depend on structure, solvent, concentration and other conditions.
 
-| Proton environment | Approximate \(^1H\) shift (ppm) |
+| Proton environment | Approximate $^1H$ shift (ppm) |
 |---|---:|
 | Alkyl (C–H) | 0.5–2 |
 | Near C=O or other electron-withdrawing group | 2–3 |
@@ -74,28 +74,28 @@ Alcohol O–H and amine N–H positions can vary significantly and may appear as
 
 ## 6. Number of NMR signals
 
-In a simple \(^1H\) NMR spectrum, chemically equivalent hydrogen atoms generally produce the same signal.
+In a simple $^1H$ NMR spectrum, chemically equivalent hydrogen atoms generally produce the same signal.
 
 The number of signals therefore gives information about the number of distinct proton environments.
 
-### Example: ethanol, \(CH_3CH_2OH\)
+### Example: ethanol, $CH_3CH_2OH$
 
 Ethanol commonly gives three different proton environments:
-1. \(CH_3\): three equivalent protons.
-2. \(CH_2\): two equivalent protons in the usual introductory treatment.
-3. \(OH\): one exchangeable proton.
+1. $CH_3$: three equivalent protons.
+2. $CH_2$: two equivalent protons in the usual introductory treatment.
+3. $OH$: one exchangeable proton.
 
 Thus, a simple introductory interpretation predicts three main proton signals. The OH signal position and shape can vary.
 
 ## 7. Integration
 
-The area under a \(^1H\) NMR signal is related to the relative number of contributing hydrogen atoms.
+The area under a $^1H$ NMR signal is related to the relative number of contributing hydrogen atoms.
 
 For ethanol, the ideal relative integration is:
 
 $$3:2:1$$
 
-This corresponds to three \(CH_3\) hydrogens, two \(CH_2\) hydrogens and one OH hydrogen.
+This corresponds to three $CH_3$ hydrogens, two $CH_2$ hydrogens and one OH hydrogen.
 
 Integration gives relative proton counts, not usually the absolute number of hydrogen atoms by itself.
 
@@ -103,7 +103,7 @@ Integration gives relative proton counts, not usually the absolute number of hyd
 
 A proton signal can be split into multiple peaks by coupling with nearby nonequivalent protons.
 
-For a simple case involving \(n\) equivalent neighbouring protons, the signal is often split into:
+For a simple case involving $n$ equivalent neighbouring protons, the signal is often split into:
 
 $$n+1\text{ peaks}$$
 
@@ -119,8 +119,8 @@ This introductory rule works best for simple first-order spectra. More complex m
 
 ### Ethanol example
 
-- The \(CH_3\) group is adjacent to \(CH_2\), which has two hydrogens: it commonly appears as a triplet.
-- The \(CH_2\) group is adjacent to \(CH_3\), which has three hydrogens: it commonly appears as a quartet.
+- The $CH_3$ group is adjacent to $CH_2$, which has two hydrogens: it commonly appears as a triplet.
+- The $CH_2$ group is adjacent to $CH_3$, which has three hydrogens: it commonly appears as a quartet.
 - The OH signal may appear as a broad singlet, depending on exchange conditions.
 
 ## 9. Instrumentation of an NMR spectrometer
@@ -158,7 +158,7 @@ Tetramethylsilane (TMS).
 It is a proton experiencing less electron shielding and generally appearing at a higher chemical shift.
 
 **Q5. State the n + 1 rule. (2 marks)**  
-For a simple first-order case, a signal is split into \(n+1\) peaks by \(n\) equivalent neighbouring protons.
+For a simple first-order case, a signal is split into $n+1$ peaks by $n$ equivalent neighbouring protons.
 
 ## 12. Practice
 
@@ -166,7 +166,7 @@ For a simple first-order case, a signal is split into \(n+1\) peaks by \(n\) equ
 2. Which type of radiation is used in NMR?
 3. What chemical shift is assigned to TMS?
 4. How many peaks are expected for a proton with two equivalent neighbouring protons in a simple first-order case?
-5. What does integration indicate in \(^1H\) NMR?
+5. What does integration indicate in $^1H$ NMR?
 
 **Answers:** 1. Nuclear Magnetic Resonance. 2. Radiofrequency. 3. 0 ppm. 4. Three peaks (triplet). 5. Relative number of contributing hydrogen atoms.
 
