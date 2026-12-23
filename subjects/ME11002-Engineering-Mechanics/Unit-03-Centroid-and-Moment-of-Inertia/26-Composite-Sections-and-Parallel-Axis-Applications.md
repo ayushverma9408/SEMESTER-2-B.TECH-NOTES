@@ -61,9 +61,9 @@ Shifted contribution:
 
 $$I_w=I_{Gw}+A_wd_w^2$$
 
-$$I_w\approx1,666,666.67+2000(32.727)^2$$
+$$I_w\approx1,666,666.67+2000(32.7273)^2$$
 
-$$I_w\approx3,809,917\text{ mm}^4$$
+$$I_w\approx3,808,815\text{ mm}^4$$
 
 ### Step 2: Flange contribution
 
@@ -81,14 +81,14 @@ $$I_{Gf}=\frac{120(20)^3}{12}=80,000\text{ mm}^4$$
 
 Shifted contribution:
 
-$$I_f=80,000+2400(27.273)^2
-\approx1,865,785\text{ mm}^4$$
+$$I_f=80,000+2400(27.2727)^2
+\approx1,865,124\text{ mm}^4$$
 
 ### Step 3: Add
 
 $$I_x=I_w+I_f$$
 
-$$\boxed{I_x\approx5.676\times10^6\text{ mm}^4}$$
+$$\boxed{I_x\approx5.674\times10^6\text{ mm}^4}$$
 
 Small differences may arise from rounding the centroid coordinate.
 
