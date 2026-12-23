@@ -23,7 +23,10 @@
 | 06 | [Friction on Horizontal and Inclined Planes](Unit-01-Force-Systems-and-Equilibrium/06-Friction-on-Horizontal-and-Inclined-Planes.md) |
 | 07 | [Wedges and Connected-Body Friction](Unit-01-Force-Systems-and-Equilibrium/07-Wedges-and-Connected-Body-Friction.md) |
 | 08 | [Belt Friction and Capstan Relation](Unit-01-Force-Systems-and-Equilibrium/08-Belt-Friction-and-Capstan-Relation.md) |
-| 09 | Unit I mixed problems, conceptual traps, revision and challenging mock test |
+| 09 | [Ladder Friction and Advanced Equilibrium](Unit-01-Force-Systems-and-Equilibrium/09-Ladder-Friction-and-Advanced-Equilibrium.md) |
+| 10 | [Multi-Body Friction and Contact Analysis](Unit-01-Force-Systems-and-Equilibrium/10-Multi-Body-Friction-and-Contact-Analysis.md) |
+| 11 | [Unit I Advanced Solved Problems](Unit-01-Force-Systems-and-Equilibrium/11-Unit-I-Advanced-Solved-Problems.md) |
+| 12 | [Unit I Challenging Mock Test and Worked Solutions](Unit-01-Force-Systems-and-Equilibrium/12-Unit-I-Challenging-Mock-Test-and-Solutions.md) |
 
 ## Problem-solving standard
 
