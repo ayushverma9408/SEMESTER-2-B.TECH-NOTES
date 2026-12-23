@@ -194,7 +194,7 @@ I_{xy,G}
 =R^4\left(\frac18-\frac{4}{9\pi}\right).
 $$
 
-This is positive for the chosen x-y axes. The principal axes are rotated relative to these axes; the symmetry line $y=x$ is one principal direction.
+This is **negative** for the chosen x-y axes because $4/(9\pi)>1/8$. The principal axes are rotated relative to these axes; the symmetry line $y=x$ is one principal direction.
 
 ## 8. Common exam traps
 
