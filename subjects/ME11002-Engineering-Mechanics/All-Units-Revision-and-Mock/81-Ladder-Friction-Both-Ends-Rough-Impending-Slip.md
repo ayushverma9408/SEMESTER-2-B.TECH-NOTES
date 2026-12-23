@@ -173,7 +173,7 @@ Here $N_A\\ne N_B$, so $F_A\\ne F_B$.
 
 The person moves to 3 m along the ladder. Keep all other data unchanged. Derive the new equation for $\mu$ and calculate its positive root.
 
-**Answer check:** The moment equation becomes $4N_B+3F_B=300(1.5)+600(1.8)=1530$ N m. The positive root is approximately $\mu=0.389$.
+**Answer check:** The moment equation becomes $4N_B+3F_B=300(1.5)+600(1.8)=1530$ N m. The positive root is approximately $\mu=0.3785$.
 
 ### Problem B
 
