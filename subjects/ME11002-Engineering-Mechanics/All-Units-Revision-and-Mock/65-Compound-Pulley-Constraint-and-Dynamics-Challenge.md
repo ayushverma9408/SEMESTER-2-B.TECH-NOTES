@@ -18,7 +18,7 @@ Assume massless, inextensible ropes and frictionless, massless pulleys unless st
 
 Consider one movable pulley carrying block B. One end of the rope is fixed to the ceiling. The rope passes around the movable pulley, then over a fixed pulley, and its free end carries block A.
 
-Let downward displacement of B be \(y_B\), and upward displacement of A be \(y_A\). The two rope segments supporting the movable pulley each lengthen by \(y_B\), while the free-end segment shortens by \(y_A\).
+Let downward displacement of B be $y_B$, and upward displacement of A be $y_A$. The two rope segments supporting the movable pulley each lengthen by $y_B$, while the free-end segment shortens by $y_A$.
 
 Ignoring constant portions of the rope,
 
@@ -56,7 +56,7 @@ A 5 kg block A hangs from the free end of the rope. A 16 kg block B is attached 
 - the acceleration of each block;
 - the rope tension.
 
-Take \(g=9.81\text{ m/s}^2\). Assume ideal pulleys and rope.
+Take $g=9.81\text{ m/s}^2$. Assume ideal pulleys and rope.
 
 ### Step 1: Choose positive directions
 
@@ -66,7 +66,7 @@ $$
 a_A=2a_B.
 $$
 
-Let \(a_B=a\). Then \(a_A=2a\).
+Let $a_B=a$. Then $a_A=2a$.
 
 ### Step 2: FBD of block A
 
@@ -76,7 +76,7 @@ $$
 T-m_Ag=m_Aa_A.
 $$
 
-Substitute \(m_A=5\) kg:
+Substitute $m_A=5$ kg:
 
 $$
 T-49.05=5(2a),
@@ -90,13 +90,13 @@ $$
 
 ### Step 3: FBD of block B and its movable pulley
 
-Two rope segments pull upward, so the total upward rope force is \(2T\). Weight acts downward:
+Two rope segments pull upward, so the total upward rope force is $2T$. Weight acts downward:
 
 $$
 m_Bg-2T=m_Ba_B.
 $$
 
-Substitute \(m_B=16\) kg:
+Substitute $m_B=16$ kg:
 
 $$
 156.96-2T=16a. \tag{2}
@@ -154,7 +154,7 @@ Both equations balance.
 
 ## 4. General result for this arrangement
 
-For a free-end mass \(m_A\) and a movable-pulley load \(m_B\), with A moving opposite to B and \(a_A=2a_B\), the signed acceleration of B (downward positive) is
+For a free-end mass $m_A$ and a movable-pulley load $m_B$, with A moving opposite to B and $a_A=2a_B$, the signed acceleration of B (downward positive) is
 
 $$
 \boxed{a_B=\frac{(m_B-2m_A)g}{m_B+4m_A}}.
@@ -162,18 +162,18 @@ $$
 
 Interpretation:
 
-- If \(m_B>2m_A\), B accelerates downward.
-- If \(m_B<2m_A\), B accelerates upward.
-- If \(m_B=2m_A\), the system has zero acceleration when released from rest.
+- If $m_B>2m_A$, B accelerates downward.
+- If $m_B<2m_A$, B accelerates upward.
+- If $m_B=2m_A$, the system has zero acceleration when released from rest.
 
 This result assumes the same ideal arrangement and no additional applied forces.
 
 ## 5. Common traps
 
-1. **Using \(a_A=a_B\):** wrong for this rope geometry. The correct ratio comes from rope length.
-2. **Putting only \(T\) on the movable pulley:** two rope segments support it, so the upward force is \(2T\).
+1. **Using $a_A=a_B$:** wrong for this rope geometry. The correct ratio comes from rope length.
+2. **Putting only $T$ on the movable pulley:** two rope segments support it, so the upward force is $2T$.
 3. **Giving the two blocks the same positive direction:** choose directions that reflect the constraint, or retain signs consistently.
-4. **Assuming the heavier block must descend:** pulley mechanical advantage changes the comparison. Here the relevant threshold is \(m_B=2m_A\).
+4. **Assuming the heavier block must descend:** pulley mechanical advantage changes the comparison. Here the relevant threshold is $m_B=2m_A$.
 5. **Using one FBD for the entire system too early:** separate FBDs make the tension and acceleration relation clear.
 
 ## 6. Challenge practice
@@ -182,13 +182,13 @@ This result assumes the same ideal arrangement and no additional applied forces.
 
 A 4 kg block is attached to the free end and a 14 kg block to the movable pulley. Find the acceleration and tension after release.
 
-**Answer check:** B moves downward; \(a_B=1.962\text{ m/s}^2\), \(a_A=3.924\text{ m/s}^2\), and \(T=54.94\text{ N}\) (approximately).
+**Answer check:** B moves downward; $a_B=1.962\text{ m/s}^2$, $a_A=3.924\text{ m/s}^2$, and $T=54.94\text{ N}$ (approximately).
 
 ### Problem B
 
-For the same arrangement, what mass \(m_B\) makes the system remain in equilibrium when released from rest if \(m_A=7\) kg?
+For the same arrangement, what mass $m_B$ makes the system remain in equilibrium when released from rest if $m_A=7$ kg?
 
-**Answer:** \(m_B=2m_A=14\) kg.
+**Answer:** $m_B=2m_A=14$ kg.
 
 ### Problem C — reasoning
 
