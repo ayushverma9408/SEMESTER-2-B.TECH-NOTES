@@ -208,3 +208,15 @@ This set develops rope-length constraints for movable pulleys, beam reactions an
 | 80 | [Integrated Engineering Mechanics Challenge Set](All-Units-Revision-and-Mock/80-Integrated-Mechanics-Challenge-Set-and-Solutions.md) |
 
 This batch adds original problems on unequal pulley tensions and rotational inertia, non-uniform beam loading and shear/moment functions, quarter-circle centroid and centroidal moments, and a 40-mark integrated practice set with worked solutions.
+
+
+## Advanced Multi-Step Problem Set — Lessons 81–84
+
+| Lesson | Topic |
+|---|---|
+| 81 | [Ladder with Friction at Both Ends: Impending Slip](All-Units-Revision-and-Mock/81-Ladder-Friction-Both-Ends-Rough-Impending-Slip.md) |
+| 82 | [Asymmetric Four-Joint Truss: Complete Analysis](All-Units-Revision-and-Mock/82-Asymmetric-Four-Joint-Truss-Complete-Analysis.md) |
+| 83 | [Semicircular Lamina: Centroidal MOI and Polar Moment](All-Units-Revision-and-Mock/83-Semicircular-Lamina-Centroidal-MOI-and-Polar-Moment.md) |
+| 84 | [Engineering Mechanics Integrated Advanced Mock](All-Units-Revision-and-Mock/84-Engineering-Mechanics-Integrated-Advanced-Mock-81-83.md) |
+
+This batch develops two-contact limiting friction, a non-symmetric four-joint truss solved by joints, semicircular centroid/MOI derivations, and a 40-mark integrated mock with worked solutions. All numerical problems are original practice questions.
