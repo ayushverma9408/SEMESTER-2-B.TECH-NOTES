@@ -16,8 +16,8 @@ A cut through three unknown members is not automatically easy. The geometry of t
 
 Consider a pin-jointed plane truss with five joints:
 
-- \(A=(0,0)\), \(B=(3,0)\), \(D=(6,0)\);
-- \(C=(1.5,2)\), \(E=(4.5,2)\).
+- $A=(0,0)$, $B=(3,0)$, $D=(6,0)$;
+- $C=(1.5,2)$, $E=(4.5,2)$.
 
 The members are AB, BD, AC, BC, BE, CE and DE. A is a pin support and D is a roller support. A 12 kN downward load acts at C and an 8 kN downward load acts at E.
 
@@ -74,7 +74,7 @@ Assume every cut-member force is tensile initially. On the left section, the ass
 
 Take moments about E for the left section.
 
-- \(A_y=11\) kN acts 4.5 m to the left of E.
+- $A_y=11$ kN acts 4.5 m to the left of E.
 - The 12 kN load at C acts 3 m to the left of E.
 - The force in BD acts horizontally through B, which is 2 m below E.
 
@@ -99,7 +99,7 @@ A positive answer confirms the assumed tensile direction.
 
 ## 6. Step 4 — calculate the remaining cut-member forces
 
-For the left section, the three cut-member forces are \(F_{BD}\), \(F_{BE}\) and \(F_{CE}\). The internal members AC and BC are **not cut**, so they do not appear as external forces on this section.
+For the left section, the three cut-member forces are $F_{BD}$, $F_{BE}$ and $F_{CE}$. The internal members AC and BC are **not cut**, so they do not appear as external forces on this section.
 
 The direction ratios of BE are:
 
@@ -129,7 +129,7 @@ $$
 \quad F_{BD}+0.6F_{BE}+F_{CE}=0.
 $$
 
-Substitute \(F_{BD}=6.75\) kN and \(F_{BE}=1.25\) kN:
+Substitute $F_{BD}=6.75$ kN and $F_{BE}=1.25$ kN:
 
 $$
 6.75+0.6(1.25)+F_{CE}=0,
@@ -173,7 +173,7 @@ If a result from a section equation conflicts with a joint equation, stop and in
 
 For the same truss, verify the force in CE using the right-hand section and moments about B.
 
-**Answer check:** \(F_{CE}=7.50\) kN compression.
+**Answer check:** $F_{CE}=7.50$ kN compression.
 
 ### Problem B
 
