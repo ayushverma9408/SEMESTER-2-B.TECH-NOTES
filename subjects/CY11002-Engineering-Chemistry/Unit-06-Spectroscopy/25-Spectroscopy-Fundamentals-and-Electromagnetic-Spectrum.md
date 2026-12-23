@@ -20,19 +20,19 @@ Electromagnetic radiation consists of oscillating electric and magnetic fields t
 
 Important quantities:
 
-- Wavelength (\(\lambda\)): distance between two successive wave peaks.
-- Frequency (\(\nu\)): number of wave cycles passing a point per second.
+- Wavelength ($\lambda$): distance between two successive wave peaks.
+- Frequency ($\nu$): number of wave cycles passing a point per second.
 - Amplitude: related to the intensity of the wave.
-- Wavenumber (\(\bar{\nu}\)): number of waves per unit distance, commonly expressed in cm\(^{-1}\).
+- Wavenumber ($\bar{\nu}$): number of waves per unit distance, commonly expressed in cm$^{-1}$.
 
 The speed of light, wavelength and frequency are related by:
 
 $$c=\lambda\nu$$
 
 where:
-- \(c\) = speed of light,
-- \(\lambda\) = wavelength,
-- \(\nu\) = frequency.
+- $c$ = speed of light,
+- $\lambda$ = wavelength,
+- $\nu$ = frequency.
 
 Therefore, wavelength and frequency are inversely proportional: higher frequency means shorter wavelength.
 
@@ -45,11 +45,11 @@ The energy of one photon is:
 $$E=h\nu=\frac{hc}{\lambda}$$
 
 where:
-- \(E\) = photon energy,
-- \(h\) = Planck's constant,
-- \(\nu\) = frequency,
-- \(c\) = speed of light,
-- \(\lambda\) = wavelength.
+- $E$ = photon energy,
+- $h$ = Planck's constant,
+- $\nu$ = frequency,
+- $c$ = speed of light,
+- $\lambda$ = wavelength.
 
 **Key conclusion:** higher-frequency radiation has higher photon energy.
 
@@ -141,13 +141,13 @@ The position and intensity of spectral features help identify chemical groups or
 
 ### Example 1: Calculate frequency
 
-A radiation wave has wavelength \(600\text{ nm}\). Calculate its frequency. Take \(c=3.0\times10^8\text{ m/s}\).
+A radiation wave has wavelength $600\text{ nm}$. Calculate its frequency. Take $c=3.0\times10^8\text{ m/s}$.
 
 Convert wavelength:
 
 $$600\text{ nm}=600\times10^{-9}\text{ m}=6.0\times10^{-7}\text{ m}$$
 
-Using \(c=\lambda\nu\):
+Using $c=\lambda\nu$:
 
 $$\nu=\frac{c}{\lambda}=\frac{3.0\times10^8}{6.0\times10^{-7}}$$
 
@@ -157,7 +157,7 @@ $$\boxed{\nu=5.0\times10^{14}\text{ Hz}}$$
 
 Which has higher photon energy: red light or blue light?
 
-Blue light has a shorter wavelength and therefore a higher frequency. Since \(E=h\nu\), blue light has higher photon energy.
+Blue light has a shorter wavelength and therefore a higher frequency. Since $E=h\nu$, blue light has higher photon energy.
 
 ## 10. Exam-ready questions
 
@@ -191,8 +191,8 @@ Radiofrequency radiation.
 ## 12. One-minute revision
 
 - Spectroscopy studies radiation-matter interaction.
-- \(c=\lambda\nu\).
-- \(E=h\nu=hc/\lambda\).
+- $c=\lambda\nu$.
+- $E=h\nu=hc/\lambda$.
 - Higher frequency means shorter wavelength and greater photon energy.
 - UV-Visible: electronic transitions.
 - IR: molecular vibrations.
