@@ -98,7 +98,7 @@ $$v_0=\sqrt{80(9.81)\tan10^\circ}\approx11.76\text{ m/s}.$$
 
 $$v_{\max}=\sqrt{80(9.81)\frac{\sin10^\circ+0.15\cos10^\circ}{\cos10^\circ-0.15\sin10^\circ}}.$$
 
-$$\boxed{v_{\max}\approx15.85\text{ m/s}.}$$
+$$\boxed{v_{\max}\approx16.22\text{ m/s}.}$$
 
 ## 8. Common exam traps
 
