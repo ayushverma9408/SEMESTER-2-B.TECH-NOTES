@@ -13,6 +13,15 @@
 7. **Operational Amplifiers (3 hours):** Ideal op-amp; inverting/non-inverting amplifiers; transfer characteristics; difference, summing, integrator and differentiator circuits.
 8. **Basic Digital Electronics (5 hours):** Logic gates; Boolean algebra; De Morgan's theorem; K-map; adders, multiplexers and demultiplexers.
 
+## Notes and lessons
+
+### Unit I — Electrical Safety and DC Networks
+
+- [Lesson 01 — Electrical Safety and Basic Electrical Quantities](Unit-01-Electrical-Safety-and-DC-Networks/01-Electrical-Safety-and-Electrical-Quantities.md)
+- [Lesson 02 — Kirchhoff's Current Law (KCL) and Voltage Law (KVL)](Unit-01-Electrical-Safety-and-DC-Networks/02-Kirchhoffs-Laws-KCL-and-KVL.md)
+- [Lesson 03 — Series and Parallel Networks; Voltage and Current Division](Unit-01-Electrical-Safety-and-DC-Networks/03-Series-Parallel-Networks-and-Division-Rules.md)
+- [Lesson 04 — Source Transformation and Superposition Theorem](Unit-01-Electrical-Safety-and-DC-Networks/04-Source-Transformation-and-Superposition-Theorem.md)
+
 ## Study material
 
 - [ ] Unit notes
