@@ -28,6 +28,19 @@
 | 11 | [Unit I Advanced Solved Problems](Unit-01-Force-Systems-and-Equilibrium/11-Unit-I-Advanced-Solved-Problems.md) |
 | 12 | [Unit I Challenging Mock Test and Worked Solutions](Unit-01-Force-Systems-and-Equilibrium/12-Unit-I-Challenging-Mock-Test-and-Solutions.md) |
 
+## Unit II — Trusses and Virtual Work
+
+**Syllabus focus:** Simple plane trusses, method of joints and sections, principle of virtual work and static-equilibrium applications.
+
+| Lesson | Topic |
+|---|---|
+| 13 | [Truss Fundamentals and Support Reactions](Unit-02-Trusses-and-Virtual-Work/13-Truss-Fundamentals-and-Support-Reactions.md) |
+| 14 | [Zero-Force Members and Truss Inspection](Unit-02-Trusses-and-Virtual-Work/14-Zero-Force-Members-and-Truss-Inspection.md) |
+| 15 | [Method of Joints for Truss Analysis](Unit-02-Trusses-and-Virtual-Work/15-Method-of-Joints-Truss-Analysis.md) |
+| 16 | [Method of Sections: Advanced Truss Analysis](Unit-02-Trusses-and-Virtual-Work/16-Method-of-Sections-Advanced-Truss-Analysis.md) |
+
+**Progress:** Foundations, support reactions, zero-force members, method of joints and method of sections are covered. Advanced truss problems and virtual work are next.
+
 ## Problem-solving standard
 
 Mechanics questions in this repository should train reasoning, not just formula substitution. Lessons use original, challenging problems inspired by classical engineering-mechanics problem-solving methods, with emphasis on:
@@ -45,7 +58,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 ## Remaining units
 
-- [ ] Unit II — Trusses and Virtual Work
+- [ ] Unit II — Trusses and Virtual Work (in progress: Lessons 13–16 published)
 - [ ] Unit III — Centroid and Moment of Inertia
 - [ ] Unit IV — Kinematics and Kinetics
 
