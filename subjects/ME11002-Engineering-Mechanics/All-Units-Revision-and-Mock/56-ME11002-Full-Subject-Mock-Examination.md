@@ -50,7 +50,7 @@ $$\boxed{T_1\approx876.1\text{ N}}$$
 
 **(a) Truss (10 marks).** A symmetric triangular truss has a 4 m base and an apex 3 m above the midpoint. A 10 kN downward load acts at the apex. Find the two inclined-member forces and the base-member force.
 
-**(b) Virtual work (5 marks).** A lever has a 600 N load 0.20 m from its pivot and an upward effort P 0.80 m from the pivot. Find P.
+**(b) Virtual work (5 marks).** A lever has a 600 N downward load 0.20 m to the left of its pivot and a downward effort P 0.80 m to the right of the pivot. Find P.
 
 **(c) Composite centroid (10 marks).** An L-shape consists of a 20 mm × 100 mm vertical rectangle from x=0 to 20 mm and a 80 mm × 20 mm horizontal rectangle from x=20 to 100 mm, both measured from the bottom-left corner. Find its centroid.
 
