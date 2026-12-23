@@ -24,7 +24,7 @@ $$\bar{\nu}=\frac{1}{2\pi c}\sqrt{\frac{k}{\mu}}$$
 
 where:
 - $\bar{\nu}$ = wavenumber,
-- $c$ = speed of light,
+- $c$ = speed of light (use $cm\,s^{-1}$ when wavenumber is expressed in $cm^{-1}$),
 - $k$ = bond force constant,
 - $\mu$ = reduced mass.
 
