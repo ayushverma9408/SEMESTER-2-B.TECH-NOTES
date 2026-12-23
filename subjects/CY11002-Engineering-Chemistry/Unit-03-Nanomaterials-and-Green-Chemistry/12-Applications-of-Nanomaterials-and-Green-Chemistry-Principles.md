@@ -82,7 +82,7 @@ Prevent waste rather than treating or cleaning it up after it is formed.
 ### 2. Atom economy
 Design reactions so that the atoms of the reactants are incorporated as much as possible into the desired product.
 
-$$\\text{Atom economy}=\\frac{\\text{Molar mass of desired product}}{\\text{Total molar mass of reactants}}\\times100\\%$$
+$$\text{Atom economy}=\frac{\text{Molar mass of desired product}}{\text{Total molar mass of reactants}}\times100\%$$
 
 A high atom economy means fewer reactant atoms are wasted in by-products. It is different from percentage yield.
 
@@ -131,7 +131,7 @@ A process is not automatically green merely because it uses a catalyst or renewa
 
 Suppose a reaction uses reactants with total molar mass 100 g/mol and forms a desired product with molar mass 80 g/mol.
 
-$$\\text{Atom economy}=\\frac{80}{100}\\times100=80\\%$$
+$$\text{Atom economy}=\frac{80}{100}\times100=80\%$$
 
 This means 80% of the reactant mass, on the balanced-reaction stoichiometric basis, is incorporated into the desired product.
 
@@ -177,7 +177,7 @@ Atom economy is a theoretical measure based on the reaction equation and by-prod
 4. Give one nanomaterial application in environmental monitoring.
 5. Why must nanomaterial safety be assessed?
 
-**Answers:** 1. Prevention. 2. Catalysis. 3. \(60/75\\times100=80\\%\\). 4. Nanosensors for detecting selected pollutants. 5. Because exposure, particle properties, persistence and environmental fate can affect health and ecosystems.
+**Answers:** 1. Prevention. 2. Catalysis. 3. \(60/75\times100=80\%\). 4. Nanosensors for detecting selected pollutants. 5. Because exposure, particle properties, persistence and environmental fate can affect health and ecosystems.
 
 ## 10. One-minute revision
 
