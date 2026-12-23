@@ -266,3 +266,15 @@ This batch develops discontinuities in shear and bending-moment diagrams, second
 | 100 | [Integrated Engineering Mechanics Mock: Beam, Spring-Incline and Flywheel](All-Units-Revision-and-Mock/100-Integrated-Mechanics-Mock-Beam-Spring-Flywheel.md) |
 
 This batch develops trapezoidal-load decomposition and internal beam-section analysis, spring-friction work-energy on an incline, and rotational work under a position-dependent torque. Lesson 100 combines the methods in a 40-mark practice mock. All questions and solutions are original.
+
+
+## Advanced Multi-Step Problem Set — Lessons 101–104
+
+| Lesson | Topic |
+|---|---|
+| 101 | [Banked Curve with Friction: Limiting Speed](All-Units-Revision-and-Mock/101-Banked-Curve-Friction-Limiting-Speed.md) |
+| 102 | [Slider-Crank Mechanism: Velocity and Acceleration](All-Units-Revision-and-Mock/102-Slider-Crank-Mechanism-Velocity-Acceleration.md) |
+| 103 | [Ballistic Pendulum: Impact, Momentum and Energy](All-Units-Revision-and-Mock/103-Ballistic-Pendulum-Impact-Momentum-Energy.md) |
+| 104 | [Integrated Mechanics Mock: Banked Curve, Slider-Crank and Impact](All-Units-Revision-and-Mock/104-Integrated-Mechanics-Mock-Banked-Curve-Slider-Crank-Impact.md) |
+
+This batch develops limiting friction on banked roads, slider-crank velocity and acceleration using geometric closure and differentiation, and the correct separation of momentum during impact from energy during the subsequent swing. Lesson 104 combines these methods in a 40-mark practice mock. All problems are original.
