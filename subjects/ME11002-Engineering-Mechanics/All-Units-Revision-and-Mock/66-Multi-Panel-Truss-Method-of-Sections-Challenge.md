@@ -23,7 +23,6 @@ The members are AB, BD, AC, BC, BE, CE and DE. A is a pin support and D is a rol
 
 All coordinates are in metres. Determine the support reactions and the forces in members BD, BE and CE.
 
-<text-placeholder/>
 
 ## 3. Step 1 — support reactions
 
