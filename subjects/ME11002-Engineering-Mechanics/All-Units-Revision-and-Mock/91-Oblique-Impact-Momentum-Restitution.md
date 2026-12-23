@@ -32,128 +32,128 @@ The line of centres is horizontal, so the horizontal components are normal and t
 
 Before impact:
 
-$
+$$
 u_{An}=+6,\qquad u_{Bn}=-1.
-$
+$$
 
-$
+$$
 u_{At}=+2,\qquad u_{Bt}=+1.
-$
+$$
 
 ## 4. Step 2 — conserve normal momentum
 
 There is no external impulsive force in the horizontal direction:
 
-$
+$$
 m_Au_{An}+m_Bu_{Bn}
 =m_Av_{An}+m_Bv_{Bn}.
-$
+$$
 
-$
+$$
 2(6)+3(-1)=2v_{An}+3v_{Bn}.
-$
+$$
 
-$
+$$
 2v_{An}+3v_{Bn}=9.
 \tag{1}
-$
+$$
 
 ## 5. Step 3 — apply restitution
 
 The relative speed of separation divided by relative speed of approach is $e$:
 
-$
+$$
 v_{Bn}-v_{An}
 =e(u_{An}-u_{Bn}).
-$
+$$
 
-$
+$$
 v_{Bn}-v_{An}=0.5[6-(-1)].
-$
+$$
 
-$
+$$
 v_{Bn}-v_{An}=3.5.
 \tag{2}
-$
+$$
 
 From (2), $v_{Bn}=v_{An}+3.5$. Substitute into (1):
 
-$
+$$
 2v_{An}+3(v_{An}+3.5)=9.
-$
+$$
 
-$
+$$
 5v_{An}=-1.5.
-$
+$$
 
-$
+$$
 \boxed{v_{An}=-0.30\text{ m/s}}.
-$
+$$
 
-$
+$$
 \boxed{v_{Bn}=3.20\text{ m/s}}.
-$
+$$
 
 ## 6. Step 4 — tangential components
 
 There is no tangential impulse for smooth spheres, so:
 
-$
+$$
 v_{At}=u_{At}=2\text{ m/s},
-$
+$$
 
-$
+$$
 v_{Bt}=u_{Bt}=1\text{ m/s}.
-$
+$$
 
 ## 7. Step 5 — reconstruct velocity vectors
 
 For A:
 
-$
+$$
 \boxed{\vec v_A=(-0.30\hat i+2\hat j)\text{ m/s}}.
-$
+$$
 
 Its speed is
 
-$
+$$
 |\vec v_A|=\sqrt{(-0.30)^2+2^2}
 \approx2.02\text{ m/s}.
-$
+$$
 
 For B:
 
-$
+$$
 \boxed{\vec v_B=(3.20\hat i+1\hat j)\text{ m/s}}.
-$
+$$
 
 Its speed is
 
-$
+$$
 |\vec v_B|=\sqrt{3.20^2+1^2}
 \approx3.35\text{ m/s}.
-$
+$$
 
 ## 8. Verification
 
 Normal momentum after impact:
 
-$
+$$
 2(-0.30)+3(3.20)=9.0\text{ kg m/s}.
-$
+$$
 
 Before impact:
 
-$
+$$
 2(6)+3(-1)=9.0\text{ kg m/s}.
-$
+$$
 
 Restitution:
 
-$
+$$
 \frac{3.20-(-0.30)}{6-(-1)}
 =\frac{3.50}{7}=0.5.
-$
+$$
 
 Both conditions are satisfied.
 
@@ -175,16 +175,16 @@ Find their post-impact velocity components.
 
 Normal momentum and restitution give
 
-$
+$$
 v_{An}=-1.533\text{ m/s},\qquad
 v_{Bn}=1.267\text{ m/s}.
-$
+$$
 
 Tangential components remain
 
-$
+$$
 v_{At}=1\text{ m/s},\qquad v_{Bt}=-3\text{ m/s}.
-$
+$$
 
 ## 11. Exam workflow
 
