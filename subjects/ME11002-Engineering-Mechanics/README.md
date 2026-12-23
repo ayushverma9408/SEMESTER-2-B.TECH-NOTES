@@ -76,8 +76,12 @@
 | 38 | [D'Alembert's Principle and Equations of Motion](Unit-04-Kinematics-and-Kinetics/38-Dalemberts-Principle-and-Equations-of-Motion.md) |
 | 39 | [Work-Energy Principle for Particles](Unit-04-Kinematics-and-Kinetics/39-Work-Energy-Principle-for-Particles.md) |
 | 40 | [Power, Efficiency and Spring Work-Energy](Unit-04-Kinematics-and-Kinetics/40-Power-Efficiency-and-Spring-Work-Energy.md) |
+| 41 | [Impulse and Linear Momentum](Unit-04-Kinematics-and-Kinetics/41-Impulse-and-Linear-Momentum.md) |
+| 42 | [Conservation of Momentum and System Impulse](Unit-04-Kinematics-and-Kinetics/42-Conservation-of-Momentum-and-Impulse.md) |
+| 43 | [Direct Central Impact and Coefficient of Restitution](Unit-04-Kinematics-and-Kinetics/43-Direct-Central-Impact-and-Restitution.md) |
+| 44 | [Oblique Impact and Collision Problems](Unit-04-Kinematics-and-Kinetics/44-Oblique-Impact-and-Collision-Problems.md) |
 
-**Progress:** Lessons 29–40 cover particle and rigid-body kinematics, Newton's second law, D'Alembert's principle, particle work-energy, power, efficiency and spring energy. Impulse-momentum, impact and rigid-body kinetics remain.
+**Progress:** Lessons 29–44 cover particle and rigid-body kinematics, Newton's second law, D'Alembert's principle, work-energy, power, impulse-momentum, direct central impact and oblique impact. Rigid-body kinetics and final unit revision remain.
 
 ## Problem-solving standard
 
@@ -98,7 +102,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
-- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–40 published; impulse-momentum, impact and rigid-body kinetics remain)
+- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–44 published; rigid-body kinetics and final revision remain)
 
 ## Learning approach
 
