@@ -75,7 +75,7 @@ $$\sum A_iy_i=16000(50)-400\pi(50)$$
 Therefore:
 
 $$\bar x=\frac{1280000-44000\pi}{16000-400\pi}
-\approx77.41\text{ mm}$$
+\approx77.443\text{ mm}$$
 
 $$\bar y=50\text{ mm}$$
 
