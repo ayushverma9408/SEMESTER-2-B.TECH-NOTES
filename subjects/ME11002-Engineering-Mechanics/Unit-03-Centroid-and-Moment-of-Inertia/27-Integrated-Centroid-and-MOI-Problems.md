@@ -106,7 +106,7 @@ Distance to composite centroid:
 $$d_1=31.176-10=21.176\text{ mm}$$
 
 $$I_1=I_{G1}+1600(21.176)^2
-\approx770,941\text{ mm}^4$$
+\approx770,842\text{ mm}^4$$
 
 Upper rectangle's centroidal value:
 
@@ -115,7 +115,7 @@ $$I_{G2}=\frac{30(60)^3}{12}=540,000\text{ mm}^4$$
 $$d_2=50-31.176=18.824\text{ mm}$$
 
 $$I_2=I_{G2}+1800(18.824)^2
-\approx1,178,400\text{ mm}^4$$
+\approx1,177,785\text{ mm}^4$$
 
 Total:
 
