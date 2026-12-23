@@ -7,7 +7,7 @@ Consider a uniform quarter-circular lamina of radius $R$, occupying the first qu
 The shape is symmetric about the line $y=x$. Therefore,
 
 $$
-\\bar x=\\bar y.
+\bar x=\bar y.
 $$
 
 We will derive the centroid and the area moments of inertia about the centroidal axes parallel to the two straight sides.
@@ -17,7 +17,7 @@ We will derive the centroid and the area moments of inertia about the centroidal
 The area is one quarter of a full circle:
 
 $$
-A=\\frac{\\pi R^2}{4}.
+A=\frac{\pi R^2}{4}.
 $$
 
 ## 3. Step 2 — centroid from first moments
@@ -25,38 +25,38 @@ $$
 Use polar coordinates:
 
 $$
-x=r\\cos\\theta,\\qquad y=r\\sin\\theta,
+x=r\cos\theta,\qquad y=r\sin\theta,
 $$
 
-where $0\\leq r\\leq R$ and $0\\leq\\theta\\leq\\pi/2$. The area element is $dA=r\\,dr\\,d\\theta$.
+where $0\leq r\leq R$ and $0\leq\theta\leq\pi/2$. The area element is $dA=r\,dr\,d\theta$.
 
 The first moment about the y-axis is
 
 $$
-\\int_A x\\,dA
-=\\int_0^{\\pi/2}\\int_0^R
-(r\\cos\\theta)r\\,dr\\,d\\theta.
+\int_A x\,dA
+=\int_0^{\pi/2}\int_0^R
+(r\cos\theta)r\,dr\,d\theta.
 $$
 
 Separate the integrals:
 
 $$
-=\\left(\\int_0^{\\pi/2}\\cos\\theta\\,d\\theta\\right)
-\\left(\\int_0^Rr^2\\,dr\\right)
-=1\\cdot\\frac{R^3}{3}.
+=\left(\int_0^{\pi/2}\cos\theta\,d\theta\right)
+\left(\int_0^Rr^2\,dr\right)
+=1\cdot\frac{R^3}{3}.
 $$
 
 Therefore,
 
 $$
-\\bar x=\\frac{R^3/3}{\\pi R^2/4}
-=\\frac{4R}{3\\pi}.
+\bar x=\frac{R^3/3}{\pi R^2/4}
+=\frac{4R}{3\pi}.
 $$
 
-By symmetry, $\\bar y=\\bar x$. Thus,
+By symmetry, $\bar y=\bar x$. Thus,
 
 $$
-\\boxed{\\bar x=\\bar y=\\frac{4R}{3\\pi}}.
+\boxed{\bar x=\bar y=\frac{4R}{3\pi}}.
 $$
 
 The centroid lies on the 45° symmetry line.
@@ -66,33 +66,33 @@ The centroid lies on the 45° symmetry line.
 The second moment about the x-axis is
 
 $$
-I_{x,O}=\\int_A y^2\\,dA.
+I_{x,O}=\int_A y^2\,dA.
 $$
 
 In polar coordinates:
 
 $$
 I_{x,O}
-=\\int_0^{\\pi/2}\\int_0^R
-(r\\sin\\theta)^2r\\,dr\\,d\\theta.
+=\int_0^{\pi/2}\int_0^R
+(r\sin\theta)^2r\,dr\,d\theta.
 $$
 
 $$
-=\\left(\\int_0^{\\pi/2}\\sin^2\\theta\\,d\\theta\\right)
-\\left(\\int_0^Rr^3\\,dr\\right).
+=\left(\int_0^{\pi/2}\sin^2\theta\,d\theta\right)
+\left(\int_0^Rr^3\,dr\right).
 $$
 
 Using the standard integrals,
 
 $$
-I_{x,O}=\\frac{\\pi}{4}\\cdot\\frac{R^4}{4}
-=\\frac{\\pi R^4}{16}.
+I_{x,O}=\frac{\pi}{4}\cdot\frac{R^4}{4}
+=\frac{\pi R^4}{16}.
 $$
 
 By symmetry,
 
 $$
-I_{y,O}=\\frac{\\pi R^4}{16}.
+I_{y,O}=\frac{\pi R^4}{16}.
 $$
 
 These axes pass through the corner O, not through the centroid.
@@ -102,31 +102,31 @@ These axes pass through the corner O, not through the centroid.
 The parallel-axis theorem gives
 
 $$
-I_{x,G}=I_{x,O}-A\\bar y^2.
+I_{x,G}=I_{x,O}-A\bar y^2.
 $$
 
-Substitute $A=\\pi R^2/4$ and $\\bar y=4R/(3\\pi)$:
+Substitute $A=\pi R^2/4$ and $\bar y=4R/(3\pi)$:
 
 $$
 I_{x,G}
-=\\frac{\\pi R^4}{16}
--\\frac{\\pi R^2}{4}
-\\left(\\frac{4R}{3\\pi}\\right)^2.
+=\frac{\pi R^4}{16}
+-\frac{\pi R^2}{4}
+\left(\frac{4R}{3\pi}\right)^2.
 $$
 
 Simplifying,
 
 $$
-\\boxed{
-I_{x,G}=R^4\\left(\\frac{\\pi}{16}-\\frac{4}{9\\pi}\\right)
+\boxed{
+I_{x,G}=R^4\left(\frac{\pi}{16}-\frac{4}{9\pi}\right)
 }.
 $$
 
 Similarly,
 
 $$
-\\boxed{
-I_{y,G}=R^4\\left(\\frac{\\pi}{16}-\\frac{4}{9\\pi}\\right)
+\boxed{
+I_{y,G}=R^4\left(\frac{\pi}{16}-\frac{4}{9\pi}\right)
 }.
 $$
 
@@ -139,19 +139,19 @@ Let $R=100$ mm.
 Centroid:
 
 $$
-\\bar x=\\bar y=\\frac{400}{3\\pi}
-\\approx42.44\\text{ mm}.
+\bar x=\bar y=\frac{400}{3\pi}
+\approx42.44\text{ mm}.
 $$
 
 Centroidal moments:
 
 $$
 I_{x,G}=I_{y,G}
-=100^4\\left(\\frac{\\pi}{16}-\\frac{4}{9\\pi}\\right).
+=100^4\left(\frac{\pi}{16}-\frac{4}{9\pi}\right).
 $$
 
 $$
-\\boxed{I_{x,G}=I_{y,G}\\approx5.488\\times10^6\\text{ mm}^4}.
+\boxed{I_{x,G}=I_{y,G}\approx5.488\times10^6\text{ mm}^4}.
 $$
 
 Polar second moment about the centroid:
@@ -161,7 +161,7 @@ J_G=I_{x,G}+I_{y,G}
 $$
 
 $$
-\\boxed{J_G\\approx1.098\\times10^7\\text{ mm}^4}.
+\boxed{J_G\approx1.098\times10^7\text{ mm}^4}.
 $$
 
 ## 7. A deeper check: product of inertia
@@ -169,29 +169,29 @@ $$
 About the corner axes,
 
 $$
-I_{xy,O}=\\int_A xy\\,dA.
+I_{xy,O}=\int_A xy\,dA.
 $$
 
 Using polar coordinates:
 
 $$
 I_{xy,O}
-=\\int_0^{\\pi/2}\\int_0^R
-r^2\\sin\\theta\\cos\\theta\\,r\\,dr\\,d\\theta
-=\\frac{R^4}{8}.
+=\int_0^{\pi/2}\int_0^R
+r^2\sin\theta\cos\theta\,r\,dr\,d\theta
+=\frac{R^4}{8}.
 $$
 
 Shift to centroidal axes:
 
 $$
-I_{xy,G}=I_{xy,O}-A\\bar x\\bar y.
+I_{xy,G}=I_{xy,O}-A\bar x\bar y.
 $$
 
 Hence,
 
 $$
 I_{xy,G}
-=R^4\\left(\\frac18-\\frac{4}{9\\pi}\\right).
+=R^4\left(\frac18-\frac{4}{9\pi}\right).
 $$
 
 This is positive for the chosen x-y axes. The principal axes are rotated relative to these axes; the symmetry line $y=x$ is one principal direction.
@@ -199,7 +199,7 @@ This is positive for the chosen x-y axes. The principal axes are rotated relativ
 ## 8. Common exam traps
 
 1. Using the full-circle area instead of one quarter.
-2. Forgetting the polar area element $dA=r\\,dr\\,d\\theta$.
+2. Forgetting the polar area element $dA=r\,dr\,d\theta$.
 3. Confusing an axis through the corner with a centroidal axis.
 4. Adding the parallel-axis term when shifting from the corner axis to the centroid; here it must be subtracted.
 5. Assuming $I_{xy,G}=0$ merely because the shape has a symmetry line. It is zero only when axes are aligned with appropriate symmetry/principal directions.
@@ -211,7 +211,7 @@ This is positive for the chosen x-y axes. The principal axes are rotated relativ
 
 For a quarter-circle of radius 60 mm, find the centroid coordinates.
 
-**Answer check:** $\\bar x=\\bar y=4(60)/(3\\pi)\\approx25.46$ mm.
+**Answer check:** $\bar x=\bar y=4(60)/(3\pi)\approx25.46$ mm.
 
 ### Problem B
 
