@@ -6,9 +6,9 @@ A composite-section problem with holes is easiest when each removed part is trea
 
 For each component, record:
 
-- signed area \(A_i\);
-- centroid coordinates \((x_i,y_i)\);
-- centroidal second moments \(I_{x,i}\) and \(I_{y,i}\).
+- signed area $A_i$;
+- centroid coordinates $(x_i,y_i)$;
+- centroidal second moments $I_{x,i}$ and $I_{y,i}$.
 
 Then
 
@@ -36,20 +36,20 @@ A rectangular plate is 200 mm wide and 120 mm high, with its lower-left corner a
 
 Two portions are removed:
 
-1. A circular hole of radius 20 mm centred at \((50,60)\) mm.
-2. A right-triangular cut-out with vertices \((140,120)\), \((200,120)\) and \((200,60)\) mm.
+1. A circular hole of radius 20 mm centred at $(50,60)$ mm.
+2. A right-triangular cut-out with vertices $(140,120)$, $(200,120)$ and $(200,60)$ mm.
 
-Find the centroid and the centroidal area moments of inertia \(I_x\) and \(I_y\) of the remaining area.
+Find the centroid and the centroidal area moments of inertia $I_x$ and $I_y$ of the remaining area.
 
 ## 3. Step 1 — component areas and centroids
 
 Use the rectangle as positive area and the two cut-outs as negative areas.
 
-| Component | Signed area (mm²) | \(x_i\) (mm) | \(y_i\) (mm) |
+| Component | Signed area (mm²) | $x_i$ (mm) | $y_i$ (mm) |
 |---|---:|---:|---:|
-| Rectangle | \(+24000\) | 100 | 60 |
-| Circular hole | \(-400\pi\) | 50 | 60 |
-| Triangular hole | \(-1800\) | 180 | 100 |
+| Rectangle | $+24000$ | 100 | 60 |
+| Circular hole | $-400\pi$ | 50 | 60 |
+| Triangular hole | $-1800$ | 180 | 100 |
 
 The triangle centroid is the average of its three vertex coordinates:
 
@@ -105,7 +105,7 @@ The centroid shifts left because the triangular cut-out removes more area on the
 
 ### Rectangle
 
-For width \(b=200\) mm and height \(h=120\) mm:
+For width $b=200$ mm and height $h=120$ mm:
 
 $$
 I_{x,r}=\frac{bh^3}{12}
@@ -121,7 +121,7 @@ $$
 
 ### Circular hole
 
-For radius \(r=20\) mm, about either centroidal diameter:
+For radius $r=20$ mm, about either centroidal diameter:
 
 $$
 I_{x,c}=I_{y,c}=\frac{\pi r^4}{4}
@@ -131,7 +131,7 @@ $$
 
 ### Triangular hole
 
-The right triangle has base \(b=60\) mm and height \(h=60\) mm. About its own centroidal axes parallel to its horizontal and vertical legs:
+The right triangle has base $b=60$ mm and height $h=60$ mm. About its own centroidal axes parallel to its horizontal and vertical legs:
 
 $$
 I_{x,t}=\frac{bh^3}{36}
@@ -181,7 +181,7 @@ The values are rounded to three significant figures.
 
 - The remaining area is positive and smaller than the original rectangle.
 - The centroid lies inside the remaining plate and shifts away from the large triangular cut-out.
-- \(I_y>I_x\), which is reasonable because the original rectangle is much wider than it is tall.
+- $I_y>I_x$, which is reasonable because the original rectangle is much wider than it is tall.
 - The units of area are mm²; the units of area moment of inertia are mm⁴.
 - A hole is subtracted twice in the MOI calculation: once through its own centroidal moment and once through its parallel-axis contribution.
 
@@ -190,28 +190,28 @@ The values are rounded to three significant figures.
 1. Using the rectangle's centroid as the final centroid.
 2. Forgetting that the triangular hole has a centroid at the average of its vertices.
 3. Subtracting the cut-out area but adding its moment of inertia.
-4. Using \(A_i(x_i-\bar x)^2\) in the formula for \(I_x\). The x-axis moment uses **vertical** distances.
+4. Using $A_i(x_i-\bar x)^2$ in the formula for $I_x$. The x-axis moment uses **vertical** distances.
 5. Confusing area moment of inertia with mass moment of inertia.
 
 ## 9. Practice
 
 ### Problem A
 
-If the circular hole is moved from \((50,60)\) to \((50,40)\) mm without changing its radius, which centroid coordinate changes?
+If the circular hole is moved from $(50,60)$ to $(50,40)$ mm without changing its radius, which centroid coordinate changes?
 
-**Answer:** Both \(\bar{x}\) and \(\bar{y}\) remain affected by the hole's location; \(\bar{y}\) changes because the hole's vertical first moment changes, while \(\bar{x}\) does not change because its x-coordinate remains 50 mm.
+**Answer:** Both $\bar{x}$ and $\bar{y}$ remain affected by the hole's location; $\bar{y}$ changes because the hole's vertical first moment changes, while $\bar{x}$ does not change because its x-coordinate remains 50 mm.
 
 ### Problem B
 
-Why is the triangle's centroidal moment \(bh^3/36\), rather than \(bh^3/12\)?
+Why is the triangle's centroidal moment $bh^3/36$, rather than $bh^3/12$?
 
-**Answer:** \(bh^3/12\) is the moment about the base axis. The centroidal axis is parallel to the base but shifted, so the parallel-axis theorem gives the smaller centroidal value \(bh^3/36\).
+**Answer:** $bh^3/12$ is the moment about the base axis. The centroidal axis is parallel to the base but shifted, so the parallel-axis theorem gives the smaller centroidal value $bh^3/36$.
 
 ### Problem C
 
-State the correct units for the polar area moment \(J_O\).
+State the correct units for the polar area moment $J_O$.
 
-**Answer:** mm⁴, because \(J_O=I_x+I_y\).
+**Answer:** mm⁴, because $J_O=I_x+I_y$.
 
 ## 10. Exam workflow
 
