@@ -27,7 +27,7 @@ Important quantities:
 
 The speed of light, wavelength and frequency are related by:
 
-$$c=\\lambda\\nu$$
+$$c=\lambda\nu$$
 
 where:
 - \(c\) = speed of light,
@@ -42,7 +42,7 @@ Radiation energy is quantised into packets called photons.
 
 The energy of one photon is:
 
-$$E=h\\nu=\\frac{hc}{\\lambda}$$
+$$E=h\nu=\frac{hc}{\lambda}$$
 
 where:
 - \(E\) = photon energy,
@@ -69,7 +69,7 @@ From lower frequency to higher frequency:
 
 The wavelength decreases as we move from radio waves towards gamma rays.
 
-<text>Typical approximate regions; boundaries can vary by convention.</text>
+Typical approximate regions; boundaries can vary by convention.
 
 | Region | Approximate wavelength range | Common interaction or use |
 |---|---:|---|
@@ -109,7 +109,7 @@ Certain atomic nuclei behave like tiny magnets. In an external magnetic field, t
 
 A molecule absorbs a photon when its energy matches the difference between two allowed energy levels:
 
-$$\\Delta E=h\\nu$$
+$$\Delta E=h\nu$$
 
 The molecule moves from a lower energy state to a higher energy state.
 
@@ -141,23 +141,23 @@ The position and intensity of spectral features help identify chemical groups or
 
 ### Example 1: Calculate frequency
 
-A radiation wave has wavelength \(600\\text{ nm}\). Calculate its frequency. Take \(c=3.0\\times10^8\\text{ m/s}\).
+A radiation wave has wavelength \(600\text{ nm}\). Calculate its frequency. Take \(c=3.0\times10^8\text{ m/s}\).
 
 Convert wavelength:
 
-$$600\\text{ nm}=600\\times10^{-9}\\text{ m}=6.0\\times10^{-7}\\text{ m}$$
+$$600\text{ nm}=600\times10^{-9}\text{ m}=6.0\times10^{-7}\text{ m}$$
 
-Using \(c=\\lambda\\nu\):
+Using \(c=\lambda\nu\):
 
-$$\\nu=\\frac{c}{\\lambda}=\\frac{3.0\\times10^8}{6.0\\times10^{-7}}$$
+$$\nu=\frac{c}{\lambda}=\frac{3.0\times10^8}{6.0\times10^{-7}}$$
 
-$$\\boxed{\\nu=5.0\\times10^{14}\\text{ Hz}}$$
+$$\boxed{\nu=5.0\times10^{14}\text{ Hz}}$$
 
 ### Example 2: Compare photon energies
 
 Which has higher photon energy: red light or blue light?
 
-Blue light has a shorter wavelength and therefore a higher frequency. Since \(E=h\\nu\), blue light has higher photon energy.
+Blue light has a shorter wavelength and therefore a higher frequency. Since \(E=h\nu\), blue light has higher photon energy.
 
 ## 10. Exam-ready questions
 
@@ -166,11 +166,11 @@ Spectroscopy is the study of the interaction of electromagnetic radiation with m
 
 **Q2. State the relation between wavelength and frequency. (1 mark)**
 
-$$c=\\lambda\\nu$$
+$$c=\lambda\nu$$
 
 **Q3. Write the equation for photon energy. (1 mark)**
 
-$$E=h\\nu=\\frac{hc}{\\lambda}$$
+$$E=h\nu=\frac{hc}{\lambda}$$
 
 **Q4. Which spectroscopy is mainly associated with molecular vibrations? (1 mark)**  
 Infrared spectroscopy.
@@ -191,8 +191,8 @@ Radiofrequency radiation.
 ## 12. One-minute revision
 
 - Spectroscopy studies radiation-matter interaction.
-- \(c=\\lambda\\nu\).
-- \(E=h\\nu=hc/\\lambda\).
+- \(c=\lambda\nu\).
+- \(E=h\nu=hc/\lambda\).
 - Higher frequency means shorter wavelength and greater photon energy.
 - UV-Visible: electronic transitions.
 - IR: molecular vibrations.
