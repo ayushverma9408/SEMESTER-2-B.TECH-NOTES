@@ -40,9 +40,18 @@
 | 11 | [Characterization of Nanomaterials](Unit-03-Nanomaterials-and-Green-Chemistry/11-Characterization-of-Nanomaterials.md) |
 | 12 | [Applications of Nanomaterials and Principles of Green Chemistry](Unit-03-Nanomaterials-and-Green-Chemistry/12-Applications-of-Nanomaterials-and-Green-Chemistry-Principles.md) |
 
+### Unit IV — Electrochemistry and Corrosion
+
+| Lesson | Topic |
+|---|---|
+| 13 | [Redox Reactions, Electrodes and Electrode Potential](Unit-04-Electrochemistry-and-Corrosion/13-Redox-Reactions-Electrodes-and-Electrode-Potential.md) |
+| 14 | [Galvanic Cells, Cell EMF and Nernst Equation](Unit-04-Electrochemistry-and-Corrosion/14-Galvanic-Cells-Cell-EMF-and-Nernst-Equation.md) |
+| 15 | [Reference Electrodes and pH Measurement](Unit-04-Electrochemistry-and-Corrosion/15-Reference-Electrodes-and-pH-Measurement.md) |
+| 16 | [Dry Cells, Lead-Acid Batteries and Fuel Cells](Unit-04-Electrochemistry-and-Corrosion/16-Batteries-Fuel-Cells-and-Electrochemical-Energy-Storage.md) |
+
 ### Remaining resources
 
-- [ ] Electrochemistry and corrosion notes
+- [ ] Corrosion: types, mechanism, factors and prevention
 - [ ] Water treatment notes
 - [ ] Spectroscopy notes
 - [ ] Reactions / definitions sheet
