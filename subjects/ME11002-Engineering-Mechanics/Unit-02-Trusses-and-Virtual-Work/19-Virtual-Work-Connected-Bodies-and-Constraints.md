@@ -65,7 +65,7 @@ The ideal mechanical advantage is 2. This result assumes a light inextensible st
 
 ## 4. Worked example — lever with two moving points
 
-A rigid lever rotates by a small angle $\delta\theta$ about a fixed pivot O. A downward load of 300 N acts at a perpendicular distance 0.2 m from O. An upward force $P$ acts at a perpendicular distance 0.6 m from O.
+A rigid lever rotates by a small angle $\delta\theta$ about a fixed pivot O. A downward load of 300 N acts 0.2 m to the right of O. An upward force $P$ acts 0.6 m to the right of O.
 
 For a small rotation:
 - Load-point displacement magnitude is $0.2\delta\theta$.
