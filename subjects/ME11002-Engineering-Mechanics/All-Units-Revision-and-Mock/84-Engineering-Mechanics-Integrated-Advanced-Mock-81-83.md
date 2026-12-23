@@ -63,7 +63,7 @@ $$
 This reduces to
 
 $$
-7\\mu^2+40\\mu-21=0.
+9\\mu^2+40\\mu-21=0.
 $$
 
 Taking the positive root:
