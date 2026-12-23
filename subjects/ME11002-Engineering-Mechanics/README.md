@@ -174,3 +174,14 @@ Use GitHub-compatible mathematics: inline `$...$` and display `$$...$$`. Explain
 
 These original problems extend the challenge sequence through compound-pulley acceleration constraints, multi-panel truss section selection, signed-area centroid/MOI calculations and rolling-body kinetics with an applied couple. Each solution includes equation checks and exam traps.
 
+## Advanced Multi-Step Problem Set — Lessons 69–72
+
+| Lesson | Topic |
+|---|---|
+| 69 | [Connected Blocks: Incline Friction and Impending Slip](All-Units-Revision-and-Mock/69-Connected-Blocks-Incline-Friction-Impending-Slip.md) |
+| 70 | [Rough Inclined Plane: Horizontal Push and Limiting Equilibrium](All-Units-Revision-and-Mock/70-Rough-Wedge-Block-Limiting-Equilibrium.md) |
+| 71 | [Composite Plate: Rectangle, Semicircle and Circular Hole](All-Units-Revision-and-Mock/71-Rectangle-Semicircle-Circular-Hole-Centroid-MOI.md) |
+| 72 | [Pinned Rod with End Mass: Rotation, Energy and Pin Reactions](All-Units-Revision-and-Mock/72-Pinned-Rod-End-Mass-Angular-Acceleration-Energy-Reactions.md) |
+
+This batch adds original multi-stage problems on static-versus-kinetic friction, force resolution on rough inclines, composite-section centroid/MOI, and fixed-axis rigid-body dynamics with energy and pin-reaction checks.
+
