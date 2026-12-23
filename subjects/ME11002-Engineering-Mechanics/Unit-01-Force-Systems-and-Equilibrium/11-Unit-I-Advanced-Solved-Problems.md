@@ -70,7 +70,7 @@ $$P\cos25^\circ=300\sin25^\circ+0.20(300\cos25^\circ+P\sin25^\circ)$$
 
 $$P(\cos25^\circ-0.20\sin25^\circ)=300(\sin25^\circ+0.20\cos25^\circ)$$
 
-$$P\approx257.0\text{ N}$$
+$P\approx220.5\text{ N}$
 
 **Reasoning check:** A horizontal push has a component into the plane. This increases N and therefore increases friction. That is why the coefficient term appears with a minus sign on the left after rearrangement.
 
