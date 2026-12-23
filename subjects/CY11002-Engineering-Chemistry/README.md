@@ -31,9 +31,17 @@
 | 07 | [Biofuels and Petroleum Processing](Unit-02-Fuel-and-Petroleum/07-Biofuels-and-Petroleum-Processing.md) |
 | 08 | [Knocking, Octane Number, Cetane Number and Petrochemicals](Unit-02-Fuel-and-Petroleum/08-Knocking-Octane-Cetane-and-Petrochemicals.md) |
 
+### Unit III — Nanomaterials and Green Chemistry
+
+| Lesson | Topic |
+|---|---|
+| 09 | [Introduction to Nanomaterials and Size-Dependent Properties](Unit-03-Nanomaterials-and-Green-Chemistry/09-Introduction-to-Nanomaterials-and-Size-Dependent-Properties.md) |
+| 10 | [Synthesis of Nanomaterials](Unit-03-Nanomaterials-and-Green-Chemistry/10-Synthesis-of-Nanomaterials.md) |
+| 11 | [Characterization of Nanomaterials](Unit-03-Nanomaterials-and-Green-Chemistry/11-Characterization-of-Nanomaterials.md) |
+| 12 | [Applications of Nanomaterials and Principles of Green Chemistry](Unit-03-Nanomaterials-and-Green-Chemistry/12-Applications-of-Nanomaterials-and-Green-Chemistry-Principles.md) |
+
 ### Remaining resources
 
-- [ ] Nanomaterials and green chemistry notes
 - [ ] Electrochemistry and corrosion notes
 - [ ] Water treatment notes
 - [ ] Spectroscopy notes
