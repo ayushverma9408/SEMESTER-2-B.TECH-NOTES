@@ -27,7 +27,7 @@ Examples include oxidation of metals at high temperature.
 
 A simplified oxidation reaction is:
 
-$$2M+O_2\\rightarrow2MO$$
+$$2M+O_2\rightarrow2MO$$
 
 The oxide layer may:
 - protect the metal if it is compact, adherent and non-porous,
@@ -85,7 +85,7 @@ Rusting requires both oxygen and moisture under ordinary atmospheric conditions.
 
 The final rust is not a single perfectly defined compound. It is commonly represented as hydrated iron(III) oxide:
 
-$$Fe_2O_3\\cdot xH_2O$$
+$$Fe_2O_3\cdot xH_2O$$
 
 The value of \(x\) varies with the rust composition and conditions.
 
@@ -139,4 +139,4 @@ It causes highly localised penetration, so deep damage can develop while most of
 - Dry corrosion: direct chemical reaction, often with gases.
 - Wet corrosion: electrochemical reactions in an electrolyte.
 - Important forms: uniform, galvanic, pitting, crevice, intergranular and stress-corrosion cracking.
-- Rust is commonly represented as \(Fe_2O_3\\cdot xH_2O\).
+- Rust is commonly represented as \(Fe_2O_3\cdot xH_2O\).
