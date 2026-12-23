@@ -28,7 +28,7 @@ Let s be the distance travelled down the incline.
 
 The component of weight down the plane is
 
-$$mg\\sin30^\\circ=5(9.81)(0.5)=24.525\\text{ N}.$$
+$$mg\sin30^\circ=5(9.81)(0.5)=24.525\text{ N}.$$
 
 Thus,
 
@@ -38,11 +38,11 @@ $$U_g=24.525s.$$
 
 Normal reaction:
 
-$$N=mg\\cos30^\\circ=5(9.81)(0.8660)=42.478\\text{ N}.$$
+$$N=mg\cos30^\circ=5(9.81)(0.8660)=42.478\text{ N}.$$
 
 Kinetic friction:
 
-$$f_k=\\mu_kN=0.20(42.478)=8.496\\text{ N}.$$
+$$f_k=\mu_kN=0.20(42.478)=8.496\text{ N}.$$
 
 It acts up the plane, so
 
@@ -52,13 +52,13 @@ $$U_f=-8.496s.$$
 
 The spring force grows from zero to ks. Its work is
 
-$$U_s=-\\frac12ks^2=-100s^2.$$
+$$U_s=-\frac12ks^2=-100s^2.$$
 
 ## 4. Apply work-energy
 
 Initial kinetic energy:
 
-$$T_1=\\frac12mv_0^2=\\frac12(5)(2^2)=10\\text{ J}.$$
+$$T_1=\frac12mv_0^2=\frac12(5)(2^2)=10\text{ J}.$$
 
 At the first stopping point, final kinetic energy is zero:
 
@@ -72,9 +72,9 @@ $$100s^2-16.029s-10=0.$$
 
 Using the positive quadratic root,
 
-$$s=\\frac{16.029+\\sqrt{16.029^2+4000}}{200}.$$
+$$s=\frac{16.029+\sqrt{16.029^2+4000}}{200}.$$
 
-$$\\boxed{s\\approx0.406\\text{ m}.}$$
+$$\boxed{s\approx0.406\text{ m}.}$$
 
 The negative root is not physically relevant because distance travelled down the incline is positive.
 
@@ -88,11 +88,11 @@ At the stopping instant, the block may subsequently reverse direction. The quest
 
 If the block were released from rest with the spring initially unstretched, the non-zero turning point would satisfy
 
-$$mg(\\sin\\theta-\\mu_k\\cos\\theta)s=\\frac12ks^2.$$
+$$mg(\sin\theta-\mu_k\cos\theta)s=\frac12ks^2.$$
 
 For s>0,
 
-$$s=\\frac{2mg(\\sin\\theta-\\mu_k\\cos\\theta)}{k}.$$
+$$s=\frac{2mg(\sin\theta-\mu_k\cos\theta)}{k}.$$
 
 This expression is positive only if gravity's component down the plane exceeds the kinetic-friction magnitude.
 
@@ -102,19 +102,19 @@ A 4 kg block is projected down a 30° incline at 1.5 m/s. It stretches an initia
 
 **Answer check**
 
-$$N=4(9.81)\\cos30^\\circ=33.98\\text{ N},$$
+$$N=4(9.81)\cos30^\circ=33.98\text{ N},$$
 
-$$f_k=0.15(33.98)=5.097\\text{ N}.$$
+$$f_k=0.15(33.98)=5.097\text{ N}.$$
 
 Initial kinetic energy is 4.5 J and the net constant driving force is
 
-$$4(9.81)\\sin30^\\circ-5.097=14.523\\text{ N}.$$
+$$4(9.81)\sin30^\circ-5.097=14.523\text{ N}.$$
 
 Energy equation:
 
 $$4.5+14.523s-80s^2=0.$$
 
-$$\\boxed{s\\approx0.323\\text{ m}.}$$
+$\boxed{s\approx0.345\text{ m}.}$
 
 ## 8. Common exam traps
 
