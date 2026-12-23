@@ -131,8 +131,7 @@ Find the cable tension and pin reactions.
 **Answer check:**
 
 $
-T=\frac{250(2.5\cos40^\circ)+400(4\cos40^\circ)}
-{5\sin40^\circ}
+T=\frac{250(2.5\cos40^\circ)+400(4\cos40^\circ)}{5\sin40^\circ}
 \approx 530.3\text{ N}.
 $
 
