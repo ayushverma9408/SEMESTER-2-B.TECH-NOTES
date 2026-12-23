@@ -31,7 +31,7 @@ A higher BOD generally indicates a greater load of biodegradable organic matter.
 
 For a simple diluted-sample test without seed correction:
 
-$$BOD_5=\\frac{D_1-D_2}{P}$$
+$$BOD_5=\frac{D_1-D_2}{P}$$
 
 where:
 - \(D_1\) = initial dissolved oxygen of the diluted sample (mg/L),
@@ -40,13 +40,13 @@ where:
 
 For example, if 15 mL of wastewater is diluted to a total volume of 300 mL:
 
-$$P=\\frac{15}{300}=0.05$$
+$$P=\frac{15}{300}=0.05$$
 
 If the initial and final dissolved oxygen values are 8.5 mg/L and 5.5 mg/L:
 
-$$BOD_5=\\frac{8.5-5.5}{0.05}$$
+$$BOD_5=\frac{8.5-5.5}{0.05}$$
 
-$$BOD_5=60\\text{ mg/L}$$
+$$BOD_5=60\text{ mg/L}$$
 
 This simple formula assumes no seed correction and that the test is otherwise valid.
 
@@ -66,7 +66,7 @@ In a common titrimetric method, the unused dichromate is determined by titration
 
 A standard expression is:
 
-$$COD\\,(mg/L)=\\frac{(A-B)\\times N\\times8000}{V}$$
+$$COD\,(mg/L)=\frac{(A-B)\times N\times8000}{V}$$
 
 where:
 - \(A\) = mL of FAS used for the blank,
@@ -87,9 +87,9 @@ Suppose:
 
 Then:
 
-$$COD=\\frac{(20.0-12.0)\\times0.10\\times8000}{50.0}$$
+$$COD=\frac{(20.0-12.0)\times0.10\times8000}{50.0}$$
 
-$$COD=128\\text{ mg/L}$$
+$$COD=128\text{ mg/L}$$
 
 ## 6. BOD versus COD
 
@@ -153,7 +153,7 @@ Microorganisms consume dissolved oxygen while decomposing organic matter. High o
 **Answers:**
 1. Biochemical Oxygen Demand; Chemical Oxygen Demand.
 2. Five days at 20°C.
-3. \(BOD_5=(9-6)/0.10=30\\text{ mg/L}\).
+3. \(BOD_5=(9-6)/0.10=30\text{ mg/L}\).
 4. BOD.
 5. Chemical oxidation can include substances that are not readily biodegradable, so COD often captures a broader oxidisable load.
 
