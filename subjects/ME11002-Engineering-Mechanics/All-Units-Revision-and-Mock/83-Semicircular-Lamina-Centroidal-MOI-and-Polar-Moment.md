@@ -7,7 +7,7 @@ Consider a uniform semicircular lamina of radius $R$, lying above its horizontal
 By symmetry, the centroid lies on the y-axis:
 
 $$
-\\bar x=0.
+\bar x=0.
 $$
 
 We will derive the centroid and the second moments of area about centroidal axes parallel to x and y.
@@ -17,7 +17,7 @@ We will derive the centroid and the second moments of area about centroidal axes
 The area is half the area of a full circle:
 
 $$
-A=\\frac{\\pi R^2}{2}.
+A=\frac{\pi R^2}{2}.
 $$
 
 ## 3. Step 2 — centroid
@@ -25,38 +25,38 @@ $$
 Use polar coordinates:
 
 $$
-x=r\\cos\\theta,\\qquad y=r\\sin\\theta,
+x=r\cos\theta,\qquad y=r\sin\theta,
 $$
 
-with $0\\leq r\\leq R$ and $0\\leq\\theta\\leq\\pi$.
+with $0\leq r\leq R$ and $0\leq\theta\leq\pi$.
 
 The first moment about the x-axis is
 
 $$
-\\int_A y\\,dA
-=\\int_0^\\pi\\int_0^R
-(r\\sin\\theta)r\\,dr\\,d\\theta.
+\int_A y\,dA
+=\int_0^\pi\int_0^R
+(r\sin\theta)r\,dr\,d\theta.
 $$
 
 Separate the integrals:
 
 $$
-=\\left(\\int_0^\\pi\\sin\\theta\\,d\\theta\\right)
-\\left(\\int_0^Rr^2\\,dr\\right)
-=2\\left(\\frac{R^3}{3}\\right).
+=\left(\int_0^\pi\sin\theta\,d\theta\right)
+\left(\int_0^Rr^2\,dr\right)
+=2\left(\frac{R^3}{3}\right).
 $$
 
 Therefore,
 
 $$
-\\bar y=\\frac{2R^3/3}{\\pi R^2/2}
-=\\frac{4R}{3\\pi}.
+\bar y=\frac{2R^3/3}{\pi R^2/2}
+=\frac{4R}{3\pi}.
 $$
 
 The centroid is
 
 $$
-\\boxed{\\bar x=0,\\qquad \\bar y=\\frac{4R}{3\\pi}}.
+\boxed{\bar x=0,\qquad \bar y=\frac{4R}{3\pi}}.
 $$
 
 ## 4. Step 3 — second moment about the diameter
@@ -64,21 +64,21 @@ $$
 The second moment about the x-axis (the diameter) is
 
 $$
-I_{x,O}=\\int_A y^2\\,dA.
+I_{x,O}=\int_A y^2\,dA.
 $$
 
 In polar coordinates:
 
 $$
 I_{x,O}
-=\\int_0^\\pi\\int_0^R
-r^2\\sin^2\\theta\\,r\\,dr\\,d\\theta.
+=\int_0^\pi\int_0^R
+r^2\sin^2\theta\,r\,dr\,d\theta.
 $$
 
-The radial integral is $R^4/4$, and the angular integral is $\\pi/2$. Hence,
+The radial integral is $R^4/4$, and the angular integral is $\pi/2$. Hence,
 
 $$
-\\boxed{I_{x,O}=\\frac{\\pi R^4}{8}}.
+\boxed{I_{x,O}=\frac{\pi R^4}{8}}.
 $$
 
 ## 5. Step 4 — centroidal horizontal moment
@@ -86,39 +86,39 @@ $$
 Use the parallel-axis theorem:
 
 $$
-I_{x,O}=I_{x,G}+A\\bar y^2.
+I_{x,O}=I_{x,G}+A\bar y^2.
 $$
 
 Thus,
 
 $$
-I_{x,G}=\\frac{\\pi R^4}{8}
--\\frac{\\pi R^2}{2}
-\\left(\\frac{4R}{3\\pi}\\right)^2.
+I_{x,G}=\frac{\pi R^4}{8}
+-\frac{\pi R^2}{2}
+\left(\frac{4R}{3\pi}\right)^2.
 $$
 
 Simplifying:
 
 $$
-\\boxed{
-I_{x,G}=R^4\\left(\\frac\\pi8-\\frac{8}{9\\pi}\\right)
+\boxed{
+I_{x,G}=R^4\left(\frac\pi8-\frac{8}{9\pi}\right)
 }.
 $$
 
 ## 6. Step 5 — centroidal vertical moment
 
-The vertical symmetry axis through the origin is also the centroidal vertical axis, because $\\bar x=0$.
+The vertical symmetry axis through the origin is also the centroidal vertical axis, because $\bar x=0$.
 
 A semicircle is exactly half a full circle, and the integrand $x^2$ is symmetric about the x-axis. Therefore,
 
 $$
-I_{y,G}=I_{y,O}=\\frac12\\left(\\frac{\\pi R^4}{4}\\right).
+I_{y,G}=I_{y,O}=\frac12\left(\frac{\pi R^4}{4}\right).
 $$
 
 Hence,
 
 $$
-\\boxed{I_{y,G}=\\frac{\\pi R^4}{8}}.
+\boxed{I_{y,G}=\frac{\pi R^4}{8}}.
 $$
 
 ## 7. Step 6 — numerical example
@@ -128,28 +128,28 @@ Let $R=75$ mm.
 Centroid:
 
 $$
-\\bar y=\\frac{4(75)}{3\\pi}
-\\approx31.831\\text{ mm}.
+\bar y=\frac{4(75)}{3\pi}
+\approx31.831\text{ mm}.
 $$
 
 Horizontal centroidal MOI:
 
 $$
-I_{x,G}=75^4\\left(\\frac\\pi8-\\frac{8}{9\\pi}\\right)
+I_{x,G}=75^4\left(\frac\pi8-\frac{8}{9\pi}\right)
 $$
 
 $$
-\\boxed{I_{x,G}\\approx3.473\\times10^6\\text{ mm}^4}.
+\boxed{I_{x,G}\approx3.473\times10^6\text{ mm}^4}.
 $$
 
 Vertical centroidal MOI:
 
 $$
-I_{y,G}=\\frac{\\pi(75)^4}{8}
+I_{y,G}=\frac{\pi(75)^4}{8}
 $$
 
 $$
-\\boxed{I_{y,G}\\approx1.243\\times10^7\\text{ mm}^4}.
+\boxed{I_{y,G}\approx1.243\times10^7\text{ mm}^4}.
 $$
 
 Polar second moment about the centroid:
@@ -159,14 +159,14 @@ J_G=I_{x,G}+I_{y,G}.
 $$
 
 $$
-\\boxed{J_G\\approx1.590\\times10^7\\text{ mm}^4}.
+\boxed{J_G\approx1.590\times10^7\text{ mm}^4}.
 $$
 
 ## 8. Why the two centroidal moments are different
 
 The semicircle is symmetric about the vertical axis, but it is not symmetric about the horizontal centroidal axis. Its vertical spread and horizontal spread are therefore different.
 
-A symmetry argument can establish $\\bar x=0$, but it does not imply $I_x=I_y$.
+A symmetry argument can establish $\bar x=0$, but it does not imply $I_x=I_y$.
 
 ## 9. Common exam traps
 
@@ -183,7 +183,7 @@ A symmetry argument can establish $\\bar x=0$, but it does not imply $I_x=I_y$.
 
 For a semicircle of radius 120 mm, find the centroid distance from its diameter.
 
-**Answer check:** $\\bar y=160/\\pi\\approx50.93$ mm.
+**Answer check:** $\bar y=160/\pi\approx50.93$ mm.
 
 ### Problem B
 
