@@ -193,7 +193,7 @@ Do not draw a straight-line shear diagram for a triangular distributed load. The
 
 The maximum intensity is increased to 9 kN/m while the span remains 6 m. Find the reactions and maximum bending moment.
 
-**Answer check:** Total load = 27 kN; $R_A=9$ kN; $R_B=18$ kN; maximum moment = $18\sqrt3\approx31.18$ kN m.
+**Answer check:** Total load = 27 kN; $R_A=9$ kN; $R_B=18$ kN; maximum moment = $12\sqrt3\approx20.78$ kN m.
 
 ### Problem B
 
