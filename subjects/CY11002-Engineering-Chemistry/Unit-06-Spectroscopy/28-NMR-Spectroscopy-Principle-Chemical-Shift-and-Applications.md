@@ -22,7 +22,7 @@ Radiofrequency radiation of the correct energy can cause transitions between the
 
 The energy difference is related to the resonance frequency:
 
-$$\\Delta E=h\\nu$$
+$$\Delta E=h\nu$$
 
 The exact resonance condition depends on the nucleus and the applied magnetic field.
 
@@ -46,13 +46,13 @@ Chemical shift describes the position of an NMR signal relative to a reference s
 
 It is commonly reported in parts per million (ppm).
 
-$$\\delta=\\frac{\\nu_{sample}-\\nu_{reference}}{\\nu_{spectrometer}}\\times10^6$$
+$$\delta=\frac{\nu_{sample}-\nu_{reference}}{\nu_{spectrometer}}\times10^6$$
 
 where:
-- \(\\delta\) = chemical shift in ppm,
-- \(\\nu_{sample}\) = sample resonance frequency,
-- \(\\nu_{reference}\) = reference resonance frequency,
-- \(\\nu_{spectrometer}\) = operating frequency of the instrument.
+- \(\delta\) = chemical shift in ppm,
+- \(\nu_{sample}\) = sample resonance frequency,
+- \(\nu_{reference}\) = reference resonance frequency,
+- \(\nu_{spectrometer}\) = operating frequency of the instrument.
 
 Tetramethylsilane (TMS) is commonly used as a reference for many \(^1H\) and \(^{13}C\) NMR measurements and is assigned 0 ppm.
 
@@ -105,7 +105,7 @@ A proton signal can be split into multiple peaks by coupling with nearby nonequi
 
 For a simple case involving \(n\) equivalent neighbouring protons, the signal is often split into:
 
-$$n+1\\text{ peaks}$$
+$$n+1\text{ peaks}$$
 
 This is called the **n + 1 rule**.
 
