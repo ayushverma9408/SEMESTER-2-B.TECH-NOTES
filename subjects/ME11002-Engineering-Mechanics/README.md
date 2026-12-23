@@ -84,8 +84,12 @@
 | 46 | [General Plane Motion and Rolling](Unit-04-Kinematics-and-Kinetics/46-General-Plane-Motion-and-Rolling.md) |
 | 47 | [Rigid-Body Work-Energy and Impulse-Momentum](Unit-04-Kinematics-and-Kinetics/47-Rigid-Body-Work-Energy-and-Impulse.md) |
 | 48 | [Advanced Rigid-Body Kinetics Problems](Unit-04-Kinematics-and-Kinetics/48-Advanced-Rigid-Body-Kinetics-Problems.md) |
+| 49 | [Unit IV Advanced Numerical Problem Set](Unit-04-Kinematics-and-Kinetics/49-Unit-IV-Advanced-Numerical-Problem-Set.md) |
+| 50 | [Unit IV Conceptual Revision and Common Mistakes](Unit-04-Kinematics-and-Kinetics/50-Unit-IV-Conceptual-Revision-and-Common-Mistakes.md) |
+| 51 | [Unit IV Complete Formula Sheet](Unit-04-Kinematics-and-Kinetics/51-Unit-IV-Complete-Formula-Sheet.md) |
+| 52 | [Unit IV Full Mock Examination and Worked Solutions](Unit-04-Kinematics-and-Kinetics/52-Unit-IV-Full-Mock-Examination-and-Solutions.md) |
 
-**Progress:** Lessons 29–48 cover particle and rigid-body kinematics, particle kinetics, work-energy, impulse-momentum, direct and oblique impact, rigid-body equations of motion, rolling and rigid-body energy. Final unit revision and a full mock examination remain.
+**Progress:** Lessons 29–52 complete Unit IV, including particle and rigid-body kinematics, particle and rigid-body kinetics, work-energy, impulse-momentum, impact, rolling, advanced numerical practice, conceptual revision, a formula sheet and a full mock examination.
 
 ## Problem-solving standard
 
@@ -106,7 +110,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
-- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–48 published; final revision and mock examination remain)
+- [x] Unit IV — Kinematics and Kinetics (Lessons 29–52 published; full learning sequence and mock examination complete)
 
 ## Learning approach
 
