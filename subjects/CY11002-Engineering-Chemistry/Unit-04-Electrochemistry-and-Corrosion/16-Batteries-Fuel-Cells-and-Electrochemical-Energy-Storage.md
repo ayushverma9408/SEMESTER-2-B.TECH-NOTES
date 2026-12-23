@@ -50,15 +50,15 @@ The lead-acid battery is a rechargeable secondary battery.
 
 At the negative plate (oxidation):
 
-$$Pb+SO_4^{2-}\\rightarrow PbSO_4+2e^-$$
+$$Pb+SO_4^{2-}\rightarrow PbSO_4+2e^-$$
 
 At the positive plate (reduction):
 
-$$PbO_2+4H^++SO_4^{2-}+2e^-\\rightarrow PbSO_4+2H_2O$$
+$$PbO_2+4H^++SO_4^{2-}+2e^-\rightarrow PbSO_4+2H_2O$$
 
 Overall discharge reaction:
 
-$$Pb+PbO_2+2H_2SO_4\\rightarrow2PbSO_4+2H_2O$$
+$$Pb+PbO_2+2H_2SO_4\rightarrow2PbSO_4+2H_2O$$
 
 During discharge, both plates become coated with lead sulphate and the sulphuric acid concentration decreases.
 
@@ -85,15 +85,15 @@ In an acidic electrolyte, the half-reactions can be represented as:
 
 Anode:
 
-$$2H_2\\rightarrow4H^++4e^-$$
+$$2H_2\rightarrow4H^++4e^-$$
 
 Cathode:
 
-$$O_2+4H^++4e^-\\rightarrow2H_2O$$
+$$O_2+4H^++4e^-\rightarrow2H_2O$$
 
 Overall:
 
-$$2H_2+O_2\\rightarrow2H_2O$$
+$$2H_2+O_2\rightarrow2H_2O$$
 
 The electrolyte and electrode catalyst depend on the fuel-cell design. In an alkaline fuel cell, the half-reactions are written differently, although the overall reaction remains the same.
 
@@ -127,7 +127,7 @@ The electrolyte and electrode catalyst depend on the fuel-cell design. In an alk
 Primary cells are not designed for recharging; secondary cells can be recharged by reversing their chemical reactions using an external supply.
 
 **Q2. Write the overall discharge reaction of a lead-acid battery. (2 marks)**  
-$$Pb+PbO_2+2H_2SO_4\\rightarrow2PbSO_4+2H_2O$$
+$$Pb+PbO_2+2H_2SO_4\rightarrow2PbSO_4+2H_2O$$
 
 **Q3. Why is a lead-acid battery called a secondary cell? (2 marks)**  
 Because its discharge reaction can be reversed by applying an external charging current.
