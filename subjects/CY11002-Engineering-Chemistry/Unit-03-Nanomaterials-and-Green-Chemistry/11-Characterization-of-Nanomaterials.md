@@ -16,7 +16,7 @@ When X-rays interact with regularly spaced crystal planes, constructive interfer
 
 Bragg's law:
 
-$$n\\lambda=2d\\sin\\theta$$
+$$n\lambda=2d\sin\theta$$
 
 where:
 - \(n\) = diffraction order (integer),
@@ -24,13 +24,13 @@ where:
 - \(d\) = spacing between crystal planes,
 - \(\theta\) = Bragg angle.
 
-The instrument commonly plots intensity against \(2\\theta\). Peak positions help identify phases; peak broadening can be related to small crystallite size and strain.
+The instrument commonly plots intensity against \(2\theta\). Peak positions help identify phases; peak broadening can be related to small crystallite size and strain.
 
 ### Scherrer equation
 
 A commonly used estimate of crystallite size is:
 
-$$D=\\frac{K\\lambda}{\\beta\\cos\\theta}$$
+$$D=\frac{K\lambda}{\beta\cos\theta}$$
 
 where:
 - \(D\) = estimated crystallite size,
@@ -118,7 +118,7 @@ Often, a combination is needed. For example, XRD plus TEM can distinguish crysta
 ## 9. Exam-ready questions
 
 **Q1. State Bragg's law and explain its symbols. (3 marks)**  
-$$n\\lambda=2d\\sin\\theta$$
+$$n\lambda=2d\sin\theta$$
 Here \(n\) is diffraction order, \(\lambda\) is X-ray wavelength, \(d\) is interplanar spacing and \(\theta\) is Bragg angle.
 
 **Q2. What is the use of XRD? (2 marks)**  
