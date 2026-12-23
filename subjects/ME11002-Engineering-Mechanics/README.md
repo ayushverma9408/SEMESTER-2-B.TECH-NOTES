@@ -19,11 +19,26 @@
 | 02 | [Moment of a Force and Couples](Unit-01-Force-Systems-and-Equilibrium/02-Moment-of-a-Force-and-Couples.md) |
 | 03 | [Equivalent Force-Couple Systems](Unit-01-Force-Systems-and-Equilibrium/03-Equivalent-Force-Couple-Systems.md) |
 | 04 | [Free-Body Diagrams and Equilibrium](Unit-01-Force-Systems-and-Equilibrium/04-Free-Body-Diagrams-and-Equilibrium.md) |
-| 05 | Coulomb friction, limiting friction and angle of friction |
-| 06 | Friction on horizontal and inclined surfaces |
-| 07 | Wedges and connected-body friction problems |
-| 08 | Belt friction and capstan relation |
-| 09 | Unit I solved problems, revision and exam practice |
+| 05 | [Coulomb Friction and Limiting Equilibrium](Unit-01-Force-Systems-and-Equilibrium/05-Coulomb-Friction-and-Limiting-Equilibrium.md) |
+| 06 | [Friction on Horizontal and Inclined Planes](Unit-01-Force-Systems-and-Equilibrium/06-Friction-on-Horizontal-and-Inclined-Planes.md) |
+| 07 | [Wedges and Connected-Body Friction](Unit-01-Force-Systems-and-Equilibrium/07-Wedges-and-Connected-Body-Friction.md) |
+| 08 | [Belt Friction and Capstan Relation](Unit-01-Force-Systems-and-Equilibrium/08-Belt-Friction-and-Capstan-Relation.md) |
+| 09 | Unit I mixed problems, conceptual traps, revision and challenging mock test |
+
+## Problem-solving standard
+
+Mechanics questions in this repository should train reasoning, not just formula substitution. Lessons use original, challenging problems inspired by classical engineering-mechanics problem-solving methods, with emphasis on:
+
+1. Translating the wording into a correct physical model.
+2. Selecting the body or bodies to isolate.
+3. Drawing complete free-body diagrams and identifying action-reaction pairs.
+4. Deciding the direction of impending or actual motion before assigning friction.
+5. Choosing useful axes and moment centres.
+6. Deriving equations before substituting numerical values.
+7. Checking signs, units, limiting conditions and physical plausibility.
+8. Comparing alternative solution paths and identifying common exam traps.
+
+The target difficulty will progress from concept checks to multi-step university-exam problems. Problems and worked solutions are original learning material; they are not copied from copyrighted textbooks. Timoshenko and other standard texts may be used as references for the level and style of reasoning, not reproduced verbatim.
 
 ## Remaining units
 
@@ -33,8 +48,8 @@
 
 ## Learning approach
 
-Each lesson is designed for a student learning the topic for the first time: intuition and definitions first, followed by diagrams or sign conventions, step-by-step worked examples, common mistakes, and practice questions with answers.
+Each lesson starts with intuition and a clear physical picture, then develops the equations, worked examples, common mistakes and challenging practice. For numerical problems, intermediate steps and units are shown. For statics, draw an FBD before writing equilibrium equations.
 
-For numerical problems, keep units visible and show intermediate steps. For statics, draw a free-body diagram before writing equilibrium equations. Use GitHub-compatible mathematics: inline `$...$` and display `$$...$$`.
+Use GitHub-compatible mathematics: inline `$...$` and display `$$...$$`. Explain every symbol when a formula is introduced.
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, ME11002. Check institute notices for any later course or syllabus changes.
