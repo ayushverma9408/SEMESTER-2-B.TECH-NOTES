@@ -12,13 +12,13 @@ This geometric constraint must be derived before writing Newton's equations.
 
 A 6 kg block A rests on a smooth horizontal table. It is connected by a light string that passes around a smooth movable pulley carrying a 4 kg block B. The other end of the string is fixed to the ceiling.
 
-Find the acceleration of each block and the string tension. Take \(g=9.81\text{ m/s}^2\). Assume the string remains taut.
+Find the acceleration of each block and the string tension. Take $g=9.81\text{ m/s}^2$. Assume the string remains taut.
 
 ## 3. Step 1 — derive the string constraint
 
-Let \(y\) be the downward displacement of the movable pulley and \(x\) the displacement of A towards the fixed end of the string.
+Let $y$ be the downward displacement of the movable pulley and $x$ the displacement of A towards the fixed end of the string.
 
-The two supporting segments each change by \(y\). The free segment changes by \(x\) in the opposite sense. Constant total string length gives
+The two supporting segments each change by $y$. The free segment changes by $x$ in the opposite sense. Constant total string length gives
 
 $$
 x-2y=\text{constant}.
@@ -52,7 +52,7 @@ The ideal movable pulley is massless, so its force balance transmits the two ten
 
 ## 5. Step 3 — combine with the constraint
 
-Since \(a_A=2a_B\),
+Since $a_A=2a_B$,
 
 $$
 T=6(2a_B)=12a_B.
@@ -94,13 +94,13 @@ $$
 
 ## 6. Checks
 
-- The movable pulley is supported by \(2T=33.64\) N, less than B's weight of 39.24 N. Therefore B accelerates downward.
+- The movable pulley is supported by $2T=33.64$ N, less than B's weight of 39.24 N. Therefore B accelerates downward.
 - A's acceleration is twice B's, consistent with the string geometry.
-- The net force on B is \(39.24-33.64=5.60\) N, giving \(5.60/4=1.40\text{ m/s}^2\).
+- The net force on B is $39.24-33.64=5.60$ N, giving $5.60/4=1.40\text{ m/s}^2$.
 
 ## 7. Common traps
 
-1. Writing \(a_A=a_B\) as if the pulley were fixed.
+1. Writing $a_A=a_B$ as if the pulley were fixed.
 2. Using only one tension force on the movable pulley.
 3. Treating the pulley and attached block as separate moving bodies when the pulley is massless and rigidly attached.
 4. Forgetting that the two supporting segments both change length.
@@ -112,7 +112,7 @@ $$
 
 If block A has mass 8 kg and B has mass 6 kg, with the same ideal arrangement, determine both accelerations and T.
 
-**Answer check:** \(a_B=1.549\text{ m/s}^2\) downward, \(a_A=3.098\text{ m/s}^2\), \(T=24.78\text{ N}\).
+**Answer check:** $a_B=1.549\text{ m/s}^2$ downward, $a_A=3.098\text{ m/s}^2$, $T=24.78\text{ N}$.
 
 ### Problem B
 
@@ -122,7 +122,7 @@ If B moves downward by 0.15 m, how far does A move?
 
 ### Problem C
 
-Why is the upward force on the movable pulley \(2T\), not T?
+Why is the upward force on the movable pulley $2T$, not T?
 
 **Answer:** Two separate string segments pull upward on the pulley, and each carries the same tension for an ideal massless string and smooth pulley.
 
