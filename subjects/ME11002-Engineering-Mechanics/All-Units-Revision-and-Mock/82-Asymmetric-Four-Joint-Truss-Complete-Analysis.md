@@ -46,7 +46,7 @@ $$
 Vertical equilibrium:
 
 $$
-A_y+C_y=15. \\tag{1}
+A_y+C_y=15. \tag{1}
 $$
 
 Take moments about A. The load at D has a horizontal lever arm of 3 m, and C is 8 m from A:
@@ -58,13 +58,13 @@ $$
 Therefore,
 
 $$
-\\boxed{C_y=5.625\\text{ kN}}.
+\boxed{C_y=5.625\text{ kN}}.
 $$
 
 From equation (1):
 
 $$
-\\boxed{A_y=9.375\\text{ kN}}.
+\boxed{A_y=9.375\text{ kN}}.
 $$
 
 ## 4. Step 3 — analyse joint A
@@ -74,9 +74,9 @@ Assume member forces are tensile initially, meaning they pull away from the join
 For member AD, the direction vector from A to D is $(3,4)$ and its length is 5 m. Its direction ratios are:
 
 $$
-\\cos\\theta_x=\\frac35=0.6,
-\\qquad
-\\cos\\theta_y=\\frac45=0.8.
+\cos\theta_x=\frac35=0.6,
+\qquad
+\cos\theta_y=\frac45=0.8.
 $$
 
 Vertical equilibrium at A:
@@ -88,7 +88,7 @@ $$
 Thus,
 
 $$
-\\boxed{F_{AD}=-11.719\\text{ kN}}.
+\boxed{F_{AD}=-11.719\text{ kN}}.
 $$
 
 The negative sign means AD is in compression.
@@ -102,23 +102,23 @@ $$
 Therefore,
 
 $$
-\\boxed{F_{AB}=7.031\\text{ kN tension}}.
+\boxed{F_{AB}=7.031\text{ kN tension}}.
 $$
 
 ## 5. Step 4 — analyse joint C
 
-The direction vector from C to D is $(-5,4)$ and its length is $\\sqrt{41}$.
+The direction vector from C to D is $(-5,4)$ and its length is $\sqrt{41}$.
 
 Vertical equilibrium at C:
 
 $$
-5.625+\\frac4{\\sqrt{41}}F_{CD}=0.
+5.625+\frac4{\sqrt{41}}F_{CD}=0.
 $$
 
 Hence,
 
 $$
-\\boxed{F_{CD}=-9.004\\text{ kN}},
+\boxed{F_{CD}=-9.004\text{ kN}},
 $$
 
 so CD is in compression.
@@ -126,13 +126,13 @@ so CD is in compression.
 Horizontal equilibrium at C:
 
 $$
--F_{BC}-\\frac5{\\sqrt{41}}F_{CD}=0.
+-F_{BC}-\frac5{\sqrt{41}}F_{CD}=0.
 $$
 
 Therefore,
 
 $$
-\\boxed{F_{BC}=7.031\\text{ kN tension}}.
+\boxed{F_{BC}=7.031\text{ kN tension}}.
 $$
 
 ## 6. Step 5 — analyse joint B
@@ -142,7 +142,7 @@ At joint B, members AB and BC are collinear, and there is no external load or su
 The non-collinear member BD is therefore a zero-force member:
 
 $$
-\\boxed{F_{BD}=0}.
+\boxed{F_{BD}=0}.
 $$
 
 This follows from vertical equilibrium at B. It is not a guess based on the drawing.
