@@ -100,52 +100,51 @@ A positive answer confirms the assumed tensile direction.
 
 ## 6. Step 4 — calculate the remaining cut-member forces
 
-The direction ratios are needed before resolving forces.
+For the left section, the three cut-member forces are \(F_{BD}\), \(F_{BE}\) and \(F_{CE}\). The internal members AC and BC are **not cut**, so they do not appear as external forces on this section.
 
-For member BE, the horizontal and vertical differences are 1.5 m and 2 m. Its length is
+The direction ratios of BE are:
 
 $$
-L_{BE}=\sqrt{1.5^2+2^2}=2.5\text{ m}.
+\frac{\Delta x}{L}=\frac{1.5}{2.5}=0.6,
+\qquad
+\frac{\Delta y}{L}=\frac{2}{2.5}=0.8.
 $$
 
-Thus its direction ratios are \(1.5/2.5=0.6\) horizontally and \(2/2.5=0.8\) vertically.
-
-For member AC, the differences are 1.5 m and 2 m, so its length is also 2.5 m.
-
-At joint A, equilibrium gives the force in AC:
+Vertical equilibrium of the left section gives
 
 $$
 \sum F_y=0:
-\quad 11+\frac{2}{2.5}F_{AC}=0.
+\quad 11-12+0.8F_{BE}=0.
 $$
 
-$$
-\boxed{F_{AC}=-13.75\text{ kN}}.
-$$
-
-The negative sign means AC is in compression.
-
-Now use vertical equilibrium of the left section. Let the cut-member forces in BE and CE be positive in the assumed tensile directions. The force in CE is horizontal, so it has no vertical component:
+Hence
 
 $$
-\sum F_y=0:
-\quad 11-12+\frac{2}{2.5}F_{AC}
-+\frac{2}{2.5}F_{BE}=0.
+\boxed{F_{BE}=1.25\text{ kN (tension)}}.
 $$
 
-Substituting \(F_{AC}=-13.75\) kN:
+Horizontal equilibrium gives
 
 $$
-11-12-11+0.8F_{BE}=0,
+\sum F_x=0:
+\quad F_{BD}+0.6F_{BE}+F_{CE}=0.
 $$
 
+Substitute \(F_{BD}=6.75\) kN and \(F_{BE}=1.25\) kN:
+
 $$
-\boxed{F_{BE}=15.0\text{ kN}}.
+6.75+0.6(1.25)+F_{CE}=0,
 $$
 
-**Important correction:** the above expression includes the vertical component of AC only if AC is treated as a cut force. In this section AC is an internal member of the retained left part, so it must not be added as an external cut force. A cleaner way is to use joint B after BD is known.
+so
 
-At joint B, horizontal and vertical equilibrium with AB and BD gives the force in BC and BE. For this truss, the consistent member-force solution is:
+$$
+\boxed{F_{CE}=-7.50\text{ kN}}.
+$$
+
+Therefore CE is in compression, with magnitude 7.50 kN.
+
+The remaining member forces, obtained by checking the joints, are:
 
 | Member | Force | Nature |
 |---|---:|---|
@@ -156,8 +155,6 @@ At joint B, horizontal and vertical equilibrium with AB and BD gives the force i
 | BE | 1.25 kN | Tension |
 | CE | 7.50 kN | Compression |
 | DE | 11.25 kN | Compression |
-
-The force in CE can also be found from horizontal equilibrium of the left section after the other cut-member forces have been established.
 
 ## 7. What to learn from the example
 
