@@ -12,7 +12,7 @@ Do not use one energy equation across the collision.
 
 ## 2. Worked problem
 
-A projectile of mass 0.020 kg strikes a stationary suspended block of mass 2.00 kg and remains embedded in it. Immediately after impact, the combined body swings upward through a vertical height of 0.10 m.
+A projectile of mass 0.020 kg strikes a stationary suspended block of mass 2.00 kg and remains embedded in it. The impact occurs when the block is at the lowest point of its swing, and the projectile travels horizontally. Assume the block is suspended by a light vertical string (or an ideal massless two-force link) and the impact duration is short. Immediately after impact, the combined body swings upward through a vertical height of 0.10 m.
 
 Find:
 1. the speed of the combined body immediately after impact;
@@ -39,7 +39,7 @@ $$\boxed{V\approx1.401\text{ m/s}.}$$
 
 Let u be the projectile's speed immediately before impact. The block is initially at rest.
 
-During the short impact, external impulse along the horizontal impact direction is assumed negligible. Therefore,
+At the lowest point, the ideal vertical suspension can exert an impulsive force only along the vertical direction. Its horizontal impulse is therefore zero; neglecting any other horizontal external impulse during the short collision,
 
 $$mu=(M+m)V.$$
 
@@ -84,7 +84,7 @@ The large loss is consistent with a perfectly inelastic collision: the projectil
 - During impact, momentum is conserved along the direction in which external impulse is negligible.
 - Kinetic energy is not conserved during the inelastic collision.
 - During the subsequent swing, mechanical energy is conserved if dissipative effects are neglected.
-- The pivot force may be large, but its impulse is perpendicular to the instantaneous horizontal motion at the lowest point in the idealised impact model; the standard horizontal momentum equation is used for the short collision.
+- The suspension impulse may be large vertically, but it has no horizontal component under the stated vertical-string/two-force-link assumption. Horizontal momentum is therefore conserved during the short impact.
 
 ## 7. Practice problem
 
