@@ -25,15 +25,15 @@ Use g = 9.81 m/s².
 
 Let V be the speed just after impact. As the combined mass rises through height h, its kinetic energy converts into gravitational potential energy:
 
-$$\\frac12(M+m)V^2=(M+m)gh.$$
+$$\frac12(M+m)V^2=(M+m)gh.$$
 
 Cancel the combined mass:
 
-$$V=\\sqrt{2gh}.$$
+$$V=\sqrt{2gh}.$$
 
-$$V=\\sqrt{2(9.81)(0.10)}.$$
+$$V=\sqrt{2(9.81)(0.10)}.$$
 
-$$\\boxed{V\\approx1.401\\text{ m/s}.}$$
+$$\boxed{V\approx1.401\text{ m/s}.}$$
 
 ## 4. Stage 1 — conservation of momentum
 
@@ -45,37 +45,37 @@ $$mu=(M+m)V.$$
 
 Hence,
 
-$$u=\\frac{M+m}{m}V.$$
+$$u=\frac{M+m}{m}V.$$
 
 Substitute:
 
-$$u=\\frac{2.020}{0.020}(1.401).$$
+$$u=\frac{2.020}{0.020}(1.401).$$
 
-$$\\boxed{u\\approx141.5\\text{ m/s}.}$$
+$$\boxed{u\approx141.5\text{ m/s}.}$$
 
 ## 5. Kinetic energy lost during impact
 
 Initial kinetic energy:
 
-$$T_1=\\frac12mu^2.$$
+$$T_1=\frac12mu^2.$$
 
-$$T_1\\approx\\frac12(0.020)(141.5)^2\\approx200.2\\text{ J}.$$
+$$T_1\approx\frac12(0.020)(141.5)^2\approx200.2\text{ J}.$$
 
 Kinetic energy immediately after impact:
 
-$$T_2=\\frac12(M+m)V^2.$$
+$$T_2=\frac12(M+m)V^2.$$
 
 Using V²=2gh,
 
 $$T_2=(M+m)gh.$$
 
-$$T_2=(2.020)(9.81)(0.10)\\approx1.982\\text{ J}.$$
+$$T_2=(2.020)(9.81)(0.10)\approx1.982\text{ J}.$$
 
 Thus, the kinetic energy lost during impact is
 
-$$\\Delta T=T_1-T_2.$$
+$$\Delta T=T_1-T_2.$$
 
-$$\\boxed{\\Delta T\\approx198.2\\text{ J}.}$$
+$$\boxed{\Delta T\approx198.2\text{ J}.}$$
 
 The large loss is consistent with a perfectly inelastic collision: the projectile remains embedded in the block.
 
@@ -92,15 +92,15 @@ A 0.010 kg projectile embeds in a stationary 1.50 kg suspended block. The combin
 
 **Answer check**
 
-$$V=\\sqrt{2(9.81)(0.08)}\\approx1.253\\text{ m/s}.$$
+$$V=\sqrt{2(9.81)(0.08)}\approx1.253\text{ m/s}.$$
 
-$$u=\\frac{1.510}{0.010}(1.253)\\approx189.2\\text{ m/s}.$$
+$$u=\frac{1.510}{0.010}(1.253)\approx189.2\text{ m/s}.$$
 
-$$T_1=\\frac12(0.010)(189.2)^2\\approx178.97\\text{ J}.$$
+$$T_1=\frac12(0.010)(189.2)^2\approx178.97\text{ J}.$$
 
-$$T_2=(1.510)(9.81)(0.08)\\approx1.185\\text{ J}.$$
+$$T_2=(1.510)(9.81)(0.08)\approx1.185\text{ J}.$$
 
-$$\\boxed{\\Delta T\\approx177.8\\text{ J}.}$$
+$$\boxed{\Delta T\approx177.8\text{ J}.}$$
 
 ## 8. Common exam traps
 
