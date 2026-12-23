@@ -61,7 +61,7 @@ $$\widetilde{\nu}=\frac{1}{\lambda}$$
 
 The IR spectrum is commonly discussed in two broad regions:
 - Functional-group region: approximately $4000$ to $1500\,cm^{-1}$.
-- Fingerprint region: approximately $1500$ to $500\,cm^{-1}$.
+- Fingerprint region: approximately $1500$ to $400\,cm^{-1}$.
 
 These boundaries are approximate. An IR spectrum is interpreted using peak position, shape and intensity together—not one isolated number.
 
