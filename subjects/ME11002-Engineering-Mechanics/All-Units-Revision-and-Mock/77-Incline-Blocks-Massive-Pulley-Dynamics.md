@@ -14,7 +14,7 @@ The correct model combines:
 
 A 5 kg block A rests on a rough plane inclined at 30° to the horizontal. It is connected over a fixed pulley to a hanging 8 kg block B. The pulley is a uniform solid disk of mass 3 kg and radius 0.15 m. The coefficient of kinetic friction between A and the plane is 0.15.
 
-Assume B moves downward and A moves up the plane. Find the acceleration, both string tensions, and the direction of friction. Take $g=9.81\\text{ m/s}^2$.
+Assume B moves downward and A moves up the plane. Find the acceleration, both string tensions, and the direction of friction. Take $g=9.81\text{ m/s}^2$.
 
 ## 3. Step 1 — test the assumed motion and friction direction
 
@@ -23,22 +23,22 @@ If A moves up the plane, kinetic friction acts down the plane. The weight compon
 Normal reaction:
 
 $$
-N=m_Ag\\cos30^\\circ
-=5(9.81)(0.8660)=42.48\\text{ N}.
+N=m_Ag\cos30^\circ
+=5(9.81)(0.8660)=42.48\text{ N}.
 $$
 
 Kinetic friction:
 
 $$
-f_k=\\mu_kN
-=0.15(42.48)=6.37\\text{ N}.
+f_k=\mu_kN
+=0.15(42.48)=6.37\text{ N}.
 $$
 
 The total resistance down the plane is
 
 $$
-m_Ag\\sin30^\\circ+f_k
-=24.525+6.372=30.897\\text{ N}.
+m_Ag\sin30^\circ+f_k
+=24.525+6.372=30.897\text{ N}.
 $$
 
 Block B's weight is $8g=78.48$ N, so the assumed direction is physically consistent.
@@ -50,34 +50,34 @@ Let $T_1$ be the tension on A's side and $T_2$ the tension on B's side.
 For block A, positive up the plane:
 
 $$
-T_1-m_Ag\\sin30^\\circ-f_k=m_Aa. \\tag{1}
+T_1-m_Ag\sin30^\circ-f_k=m_Aa. \tag{1}
 $$
 
 For block B, positive downward:
 
 $$
-m_Bg-T_2=m_Ba. \\tag{2}
+m_Bg-T_2=m_Ba. \tag{2}
 $$
 
 For the pulley, the net torque is
 
 $$
-(T_2-T_1)R=I\\alpha.
+(T_2-T_1)R=I\alpha.
 $$
 
 The pulley is a solid disk:
 
 $$
-I=\\frac12m_pR^2,
-\\qquad \\alpha=\\frac{a}{R}.
+I=\frac12m_pR^2,
+\qquad \alpha=\frac{a}{R}.
 $$
 
 Therefore,
 
 $$
-T_2-T_1=\\frac{I}{R^2}a
-=\\frac12m_pa
-=1.5a. \\tag{3}
+T_2-T_1=\frac{I}{R^2}a
+=\frac12m_pa
+=1.5a. \tag{3}
 $$
 
 Notice that $T_1$ and $T_2$ are not equal.
@@ -87,20 +87,20 @@ Notice that $T_1$ and $T_2$ are not equal.
 Adding the two block equations and using equation (3):
 
 $$
-m_Bg-m_Ag\\sin30^\\circ-f_k
-=\\left(m_A+m_B+\\frac{I}{R^2}\\right)a.
+m_Bg-m_Ag\sin30^\circ-f_k
+=\left(m_A+m_B+\frac{I}{R^2}\right)a.
 $$
 
 Substitute:
 
 $$
-a=\\frac{78.48-24.525-6.372}{5+8+1.5}.
+a=\frac{78.48-24.525-6.372}{5+8+1.5}.
 $$
 
 Thus,
 
 $$
-\\boxed{a=3.281\\text{ m/s}^2}
+\boxed{a=3.281\text{ m/s}^2}
 $$
 
 with B moving downward and A moving up the plane.
@@ -110,7 +110,7 @@ with B moving downward and A moving up the plane.
 From equation (1):
 
 $$
-T_1=m_Aa+m_Ag\\sin30^\\circ+f_k.
+T_1=m_Aa+m_Ag\sin30^\circ+f_k.
 $$
 
 $$
@@ -118,7 +118,7 @@ T_1=5(3.281)+24.525+6.372.
 $$
 
 $$
-\\boxed{T_1\\approx47.30\\text{ N}}
+\boxed{T_1\approx47.30\text{ N}}
 $$
 
 From equation (2):
@@ -129,19 +129,19 @@ T_2=m_B(g-a)
 $$
 
 $$
-\\boxed{T_2\\approx52.23\\text{ N}}
+\boxed{T_2\approx52.23\text{ N}}
 $$
 
 The tension difference is approximately
 
 $$
-T_2-T_1\\approx4.93\\text{ N}.
+T_2-T_1\approx4.93\text{ N}.
 $$
 
 The pulley equation gives
 
 $$
-\\frac{I}{R^2}a=1.5(3.281)\\approx4.92\\text{ N},
+\frac{I}{R^2}a=1.5(3.281)\approx4.92\text{ N},
 $$
 
 which confirms the result within rounding.
@@ -156,7 +156,7 @@ A massive pulley therefore reduces the acceleration compared with an otherwise i
 
 1. Setting $T_1=T_2$ for a massive pulley.
 2. Forgetting the pulley rotational inertia in the system equation.
-3. Using $I=m_pR^2$ for a solid disk instead of $I=\\frac12m_pR^2$.
+3. Using $I=m_pR^2$ for a solid disk instead of $I=\frac12m_pR^2$.
 4. Choosing friction opposite the assumed motion incorrectly.
 5. Using degrees inconsistently or omitting the normal-force calculation.
 6. Applying the same positive direction to both blocks without accounting for their opposite motions.
@@ -165,9 +165,9 @@ A massive pulley therefore reduces the acceleration compared with an otherwise i
 
 ### Problem A
 
-Keep the same masses and pulley, but let $\\mu_k=0.25$. Find the acceleration and both tensions, assuming B still moves downward.
+Keep the same masses and pulley, but let $\mu_k=0.25$. Find the acceleration and both tensions, assuming B still moves downward.
 
-**Answer check:** $f_k\\approx10.62$ N, $a\\approx2.99\\text{ m/s}^2$, $T_1\\approx50.0$ N and $T_2\\approx54.6$ N.
+**Answer check:** $f_k\approx10.62$ N, $a\approx2.99\text{ m/s}^2$, $T_1\approx50.0$ N and $T_2\approx54.6$ N.
 
 ### Problem B
 
