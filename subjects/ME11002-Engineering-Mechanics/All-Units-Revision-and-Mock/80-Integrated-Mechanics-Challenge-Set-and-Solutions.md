@@ -1,7 +1,5 @@
 # Lesson 80 — Integrated Engineering Mechanics Challenge Set
 
-<text-placeholder/>
-
 ## 1. How to use this challenge set
 
 This set combines the reasoning from Lessons 77–79 with earlier mechanics principles. Attempt each problem before reading its solution.
@@ -22,17 +20,17 @@ Find the acceleration and the tensions on both sides of the pulley.
 For the block on the incline:
 
 $$
-N=5g\\cos30^\\circ=42.48\\text{ N}.
+N=5g\cos30^\circ=42.48\text{ N}.
 $$
 
 $$
-f_k=0.15N=6.37\\text{ N}.
+f_k=0.15N=6.37\text{ N}.
 $$
 
 Take the hanging block downward and the inclined block up the plane as positive.
 
 $$
-T_1-5g\\sin30^\\circ-f_k=5a.
+T_1-5g\sin30^\circ-f_k=5a.
 $$
 
 $$
@@ -42,26 +40,26 @@ $$
 For the solid-disk pulley:
 
 $$
-T_2-T_1=\\frac{I}{R^2}a
-=\\frac12(3)a=1.5a.
+T_2-T_1=\frac{I}{R^2}a
+=\frac12(3)a=1.5a.
 $$
 
 Combining:
 
 $$
-a=\\frac{8g-5g\\sin30^\\circ-f_k}{5+8+1.5}.
+a=\frac{8g-5g\sin30^\circ-f_k}{5+8+1.5}.
 $$
 
 $$
-\\boxed{a\\approx3.28\\text{ m/s}^2}.
+\boxed{a\approx3.28\text{ m/s}^2}.
 $$
 
 Then
 
 $$
-\\boxed{T_1\\approx47.3\\text{ N}},
-\\qquad
-\\boxed{T_2\\approx52.2\\text{ N}}.
+\boxed{T_1\approx47.3\text{ N}},
+\qquad
+\boxed{T_2\approx52.2\text{ N}}.
 $$
 
 The higher tension is on the hanging-block side, providing the torque that rotates the pulley.
@@ -77,7 +75,7 @@ Find the reactions, the position of maximum bending moment, and that maximum val
 Resultant load:
 
 $$
-W=\\frac12(6)(6)=18\\text{ kN}.
+W=\frac12(6)(6)=18\text{ kN}.
 $$
 
 Its line of action is 4 m from the left support.
@@ -86,37 +84,37 @@ Taking moments about the left support:
 
 $$
 6R_B=18(4)
-\\quad\\Rightarrow\\quad R_B=12\\text{ kN}.
+\quad\Rightarrow\quad R_B=12\text{ kN}.
 $$
 
 Thus,
 
 $$
-\\boxed{R_A=6\\text{ kN},\\quad R_B=12\\text{ kN}}.
+\boxed{R_A=6\text{ kN},\quad R_B=12\text{ kN}}.
 $$
 
 At a section $x$ metres from the left support, the load intensity is $w(x)=x$ kN/m. Therefore,
 
 $$
-V(x)=6-\\frac{x^2}{2}.
+V(x)=6-\frac{x^2}{2}.
 $$
 
 Set $V=0$:
 
 $$
-x=\\sqrt{12}=2\\sqrt3\\approx3.464\\text{ m}.
+x=\sqrt{12}=2\sqrt3\approx3.464\text{ m}.
 $$
 
 The moment function is
 
 $$
-M(x)=6x-\\frac{x^3}{6}.
+M(x)=6x-\frac{x^3}{6}.
 $$
 
-At $x=2\\sqrt3$:
+At $x=2\sqrt3$:
 
 $$
-\\boxed{M_{\\max}=8\\sqrt3\\approx13.86\\text{ kN m}}.
+\boxed{M_{\max}=8\sqrt3\approx13.86\text{ kN m}}.
 $$
 
 ## 4. Problem 3 — quarter-circular lamina (10 marks)
@@ -128,32 +126,32 @@ A uniform quarter-circular lamina has radius 80 mm. Find its centroid coordinate
 The area is
 
 $$
-A=\\frac{\\pi R^2}{4}.
+A=\frac{\pi R^2}{4}.
 $$
 
 By symmetry and the first-moment result,
 
 $$
-\\bar x=\\bar y=\\frac{4R}{3\\pi}.
+\bar x=\bar y=\frac{4R}{3\pi}.
 $$
 
 For $R=80$ mm:
 
 $$
-\\boxed{\\bar x=\\bar y\\approx33.95\\text{ mm}}.
+\boxed{\bar x=\bar y\approx33.95\text{ mm}}.
 $$
 
 The centroidal moments are
 
 $$
 I_{x,G}=I_{y,G}
-=R^4\\left(\\frac{\\pi}{16}-\\frac{4}{9\\pi}\\right).
+=R^4\left(\frac{\pi}{16}-\frac{4}{9\pi}\right).
 $$
 
 Thus,
 
 $$
-\\boxed{I_{x,G}=I_{y,G}\\approx2.248\\times10^6\\text{ mm}^4}.
+\boxed{I_{x,G}=I_{y,G}\approx2.248\times10^6\text{ mm}^4}.
 $$
 
 The equality follows from symmetry about $y=x$.
@@ -182,9 +180,9 @@ Answer each in two or three sentences.
 
 | Problem | Main result |
 |---|---|
-| 1 | $a\\approx3.28$ m/s²; $T_1\\approx47.3$ N; $T_2\\approx52.2$ N |
-| 2 | $R_A=6$ kN; $R_B=12$ kN; $M_{max}\\approx13.86$ kN m |
-| 3 | $\\bar x=\\bar y\\approx33.95$ mm; $I_x=I_y\\approx2.248\\times10^6$ mm⁴ |
+| 1 | $a\approx3.28$ m/s²; $T_1\approx47.3$ N; $T_2\approx52.2$ N |
+| 2 | $R_A=6$ kN; $R_B=12$ kN; $M_{max}\approx13.86$ kN m |
+| 3 | $\bar x=\bar y\approx33.95$ mm; $I_x=I_y\approx2.248\times10^6$ mm⁴ |
 | 4 | Four conceptual explanations |
 
 ## 7. Final exam checklist
