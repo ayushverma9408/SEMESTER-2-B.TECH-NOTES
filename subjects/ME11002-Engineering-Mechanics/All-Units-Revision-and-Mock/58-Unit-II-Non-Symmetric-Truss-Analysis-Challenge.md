@@ -105,7 +105,7 @@ A negative member force does not mean the calculation failed. It means the actua
 2. Why is it useful to solve support reactions before using the method of joints?
 3. Verify the result at joint B using both horizontal and vertical equilibrium.
 
-**Check for Question 3:** At B, the compression in BC contributes 4 kN horizontally towards the left and 3 kN vertically upward; the 5.333 kN tensile force in AB acts left from the joint under the assumed coordinate interpretation? Draw the joint carefully and assign action directions before checking. The support reaction at B is 4 kN upward. Your final FBD must satisfy both component equations.
+**Check for Question 3:** At B, compression in BC pushes the joint away from C, giving components 5.333 kN to the right and 4 kN downward. Tension in AB pulls the joint towards A, giving 5.333 kN to the left. The roller reaction is 4 kN upward. Both component sums are therefore zero.
 
 ---
 **Next:** Lesson 59 combines centroid location and the second moment of area for a T-section.
