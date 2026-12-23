@@ -185,3 +185,14 @@ These original problems extend the challenge sequence through compound-pulley ac
 
 This batch adds original multi-stage problems on static-versus-kinetic friction, force resolution on rough inclines, composite-section centroid/MOI, and fixed-axis rigid-body dynamics with energy and pin-reaction checks.
 
+## Advanced Multi-Step Problem Set — Lessons 73–76
+
+| Lesson | Topic |
+|---|---|
+| 73 | [Movable Pulley Constraint and Connected-Body Dynamics](All-Units-Revision-and-Mock/73-Movable-Pulley-Constraint-and-Connected-Body-Dynamics.md) |
+| 74 | [Simply Supported Beam: UDL, Point Load, Shear and Moment](All-Units-Revision-and-Mock/74-Simply-Supported-Beam-UDL-Point-Load-Shear-Moment.md) |
+| 75 | [L-Section: Centroid and Centroidal Moments of Area](All-Units-Revision-and-Mock/75-LSection-Centroid-and-Centroidal-Moments-of-Area.md) |
+| 76 | [Rolling Cylinder Pulled Horizontally at Its Top](All-Units-Revision-and-Mock/76-Rolling-Cylinder-Horizontal-Force-at-Top-Friction.md) |
+
+This set develops rope-length constraints for movable pulleys, beam reactions and shear/moment functions, signed-area composite-section calculations, and rolling-body dynamics with a friction-limit check. Problems and worked solutions are original.
+
