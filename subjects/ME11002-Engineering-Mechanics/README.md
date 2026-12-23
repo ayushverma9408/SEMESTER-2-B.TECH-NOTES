@@ -220,3 +220,14 @@ This batch adds original problems on unequal pulley tensions and rotational iner
 | 84 | [Engineering Mechanics Integrated Advanced Mock](All-Units-Revision-and-Mock/84-Engineering-Mechanics-Integrated-Advanced-Mock-81-83.md) |
 
 This batch develops two-contact limiting friction, a non-symmetric four-joint truss solved by joints, semicircular centroid/MOI derivations, and a 40-mark integrated mock with worked solutions. All numerical problems are original practice questions.
+
+## Advanced Multi-Step Problem Set — Lessons 85–88
+
+| Lesson | Topic |
+|---|---|
+| 85 | [Pinned Rod: Cable Tension and Support Reactions](All-Units-Revision-and-Mock/85-Pinned-Rod-Cable-Equilibrium-and-Reactions.md) |
+| 86 | [Rolling Spool: String Pull, Friction Direction and Acceleration](All-Units-Revision-and-Mock/86-Rolling-Spool-String-Pull-Friction-Direction.md) |
+| 87 | [Vertical Circular Motion: Contact, Tension and Energy](All-Units-Revision-and-Mock/87-Vertical-Circular-Motion-Contact-and-Energy.md) |
+| 88 | [Integrated Engineering Mechanics Challenge Mock](All-Units-Revision-and-Mock/88-Integrated-Mechanics-Challenge-Mock-85-87.md) |
+
+This batch develops pin-supported rigid-body equilibrium, rolling-spool dynamics with an initially unknown friction direction, vertical-loop contact conditions and energy conservation, followed by a 40-mark integrated mock. The problems are original and emphasize free-body diagrams, signed equations, constraints and physical checks.
