@@ -57,11 +57,13 @@
 | Lesson | Topic |
 |---|---|
 | 20 | [Water Impurities, Hardness and Its Measurement](Unit-05-Water-and-Its-Treatment/20-Water-Impurities-Hardness-and-Units.md) |
+| 21 | [Water Softening: Lime-Soda, Zeolite and Ion Exchange](Unit-05-Water-and-Its-Treatment/21-Water-Softening-Lime-Soda-Zeolite-and-Ion-Exchange.md) |
+| 22 | [Boiler Troubles: Scale, Sludge, Caustic Embrittlement and Corrosion](Unit-05-Water-and-Its-Treatment/22-Boiler-Troubles-Scale-Sludge-Caustic-Embrittlement-and-Corrosion.md) |
+| 23 | [Industrial and Domestic Water Treatment](Unit-05-Water-and-Its-Treatment/23-Industrial-Water-Treatment-Filtration-Disinfection-and-Desalination.md) |
+| 24 | [BOD, COD and Water-Pollution Assessment](Unit-05-Water-and-Its-Treatment/24-BOD-COD-and-Water-Pollution-Assessment.md) |
 
 ### Remaining resources
 
-- [ ] Water treatment: softening, boiler troubles and industrial treatment
-- [ ] BOD and COD
 - [ ] Spectroscopy notes
 - [ ] Reactions / definitions sheet
 - [ ] Numericals and solved examples
