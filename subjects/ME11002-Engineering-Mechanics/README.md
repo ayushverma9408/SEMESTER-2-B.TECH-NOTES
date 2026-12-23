@@ -231,3 +231,14 @@ This batch develops two-contact limiting friction, a non-symmetric four-joint tr
 | 88 | [Integrated Engineering Mechanics Challenge Mock](All-Units-Revision-and-Mock/88-Integrated-Mechanics-Challenge-Mock-85-87.md) |
 
 This batch develops pin-supported rigid-body equilibrium, rolling-spool dynamics with an initially unknown friction direction, vertical-loop contact conditions and energy conservation, followed by a 40-mark integrated mock. The problems are original and emphasize free-body diagrams, signed equations, constraints and physical checks.
+
+## Advanced Multi-Step Problem Set — Lessons 89–92
+
+| Lesson | Topic |
+|---|---|
+| 89 | [Simply Supported Beam: Point Loads and an Applied Couple](All-Units-Revision-and-Mock/89-Simply-Supported-Beam-Point-Loads-and-Applied-Couple.md) |
+| 90 | [Two Blocks and a Massive Pulley: Coupled Dynamics](All-Units-Revision-and-Mock/90-Two-Block-Massive-Pulley-Dynamics.md) |
+| 91 | [Oblique Impact: Momentum, Restitution and Tangential Components](All-Units-Revision-and-Mock/91-Oblique-Impact-Momentum-Restitution.md) |
+| 92 | [Integrated Engineering Mechanics Mock: Beam, Massive Pulley and Oblique Impact](All-Units-Revision-and-Mock/92-Integrated-Mechanics-Mock-Beams-Pulley-Impact.md) |
+
+This set extends beam equilibrium to applied couples, derives unequal tensions in massive-pulley systems, and separates normal and tangential components in oblique impact. Lesson 92 combines the three themes in a 40-mark mock paper.
