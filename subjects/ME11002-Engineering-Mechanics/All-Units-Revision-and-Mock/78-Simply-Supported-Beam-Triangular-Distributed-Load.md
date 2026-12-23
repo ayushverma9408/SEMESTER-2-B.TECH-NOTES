@@ -6,7 +6,7 @@ A uniformly distributed load has a constant intensity. A triangular load changes
 
 For a triangular load that rises from zero to maximum intensity $w_0$ over length $L$:
 
-- resultant magnitude is the triangle's area, $W=\\frac12w_0L$;
+- resultant magnitude is the triangle's area, $W=\frac12w_0L$;
 - its line of action is at $2L/3$ from the zero-intensity end, or $L/3$ from the maximum-intensity end.
 
 ## 2. Worked problem
@@ -27,13 +27,13 @@ Use positive sagging bending moment.
 The resultant is the area under the load-intensity diagram:
 
 $$
-W=\\frac12(6)(6)=18\\text{ kN}.
+W=\frac12(6)(6)=18\text{ kN}.
 $$
 
 It acts at
 
 $$
-x_W=\\frac23(6)=4\\text{ m from A}.
+x_W=\frac23(6)=4\text{ m from A}.
 $$
 
 This location is not at the midpoint. The load is heavier near B, so its resultant lies closer to B.
@@ -45,7 +45,7 @@ Let the upward reactions be $R_A$ and $R_B$.
 Vertical equilibrium:
 
 $$
-R_A+R_B=18. \\tag{1}
+R_A+R_B=18. \tag{1}
 $$
 
 Taking moments about A:
@@ -57,9 +57,9 @@ $$
 Therefore,
 
 $$
-\\boxed{R_B=12\\text{ kN}},
-\\qquad
-\\boxed{R_A=6\\text{ kN}}.
+\boxed{R_B=12\text{ kN}},
+\qquad
+\boxed{R_A=6\text{ kN}}.
 $$
 
 Check: the reactions add to 18 kN, the total applied load.
@@ -69,13 +69,13 @@ Check: the reactions add to 18 kN, the total applied load.
 Let $x$ be measured from A. Since the intensity increases linearly from 0 to 6 kN/m over 6 m,
 
 $$
-w(x)=\\frac{6}{6}x=x\\text{ kN/m}.
+w(x)=\frac{6}{6}x=x\text{ kN/m}.
 $$
 
 The downward load between A and a section at $x$ is the area of a smaller triangle:
 
 $$
-W_x=\\frac12x(x)=\\frac{x^2}{2}\\text{ kN}.
+W_x=\frac12x(x)=\frac{x^2}{2}\text{ kN}.
 $$
 
 Its centroid is $2x/3$ from A, so its distance from the section is $x/3$.
@@ -91,8 +91,8 @@ $$
 Hence,
 
 $$
-\\boxed{V(x)=6-\\frac{x^2}{2}\\text{ kN}},
-\\qquad 0\\leq x\\leq6.
+\boxed{V(x)=6-\frac{x^2}{2}\text{ kN}},
+\qquad 0\leq x\leq6.
 $$
 
 At A just to the right, $V(0^+)=+6$ kN.
@@ -100,7 +100,7 @@ At A just to the right, $V(0^+)=+6$ kN.
 At B just to the left,
 
 $$
-V(6^-)=6-\\frac{36}{2}=-12\\text{ kN}.
+V(6^-)=6-\frac{36}{2}=-12\text{ kN}.
 $$
 
 The upward reaction at B produces a final jump of 12 kN, returning the shear to zero.
@@ -110,19 +110,19 @@ The upward reaction at B produces a final jump of 12 kN, returning the shear to 
 Take moments about the cut section:
 
 $$
-M(x)=R_Ax-W_x\\left(\\frac{x}{3}\\right).
+M(x)=R_Ax-W_x\left(\frac{x}{3}\right).
 $$
 
 Substitute $W_x=x^2/2$:
 
 $$
-M(x)=6x-\\frac{x^3}{6}.
+M(x)=6x-\frac{x^3}{6}.
 $$
 
 Therefore,
 
 $$
-\\boxed{M(x)=6x-\\frac{x^3}{6}\\text{ kN m}}.
+\boxed{M(x)=6x-\frac{x^3}{6}\text{ kN m}}.
 $$
 
 At A, $M(0)=0$. At B,
@@ -138,33 +138,33 @@ as required for simple supports.
 A stationary bending moment occurs where
 
 $$
-\\frac{dM}{dx}=V(x)=0.
+\frac{dM}{dx}=V(x)=0.
 $$
 
 Thus,
 
 $$
-6-\\frac{x^2}{2}=0
-\\quad\\Rightarrow\\quad
+6-\frac{x^2}{2}=0
+\quad\Rightarrow\quad
 x^2=12.
 $$
 
 The position inside the span is
 
 $$
-\\boxed{x=2\\sqrt3\\approx3.464\\text{ m from A}}.
+\boxed{x=2\sqrt3\approx3.464\text{ m from A}}.
 $$
 
 Substitute into the moment function. Since $x^2=12$,
 
 $$
-M_{\\max}=6x-\\frac{x(12)}{6}=4x.
+M_{\max}=6x-\frac{x(12)}{6}=4x.
 $$
 
 Therefore,
 
 $$
-\\boxed{M_{\\max}=8\\sqrt3\\approx13.856\\text{ kN m}}.
+\boxed{M_{\max}=8\sqrt3\approx13.856\text{ kN m}}.
 $$
 
 The shear changes from positive to negative at this point, so the bending moment has a maximum there.
@@ -193,7 +193,7 @@ Do not draw a straight-line shear diagram for a triangular distributed load. The
 
 The maximum intensity is increased to 9 kN/m while the span remains 6 m. Find the reactions and maximum bending moment.
 
-**Answer check:** Total load = 27 kN; $R_A=9$ kN; $R_B=18$ kN; maximum moment = $18\\sqrt3\\approx31.18$ kN m.
+**Answer check:** Total load = 27 kN; $R_A=9$ kN; $R_B=18$ kN; maximum moment = $18\sqrt3\approx31.18$ kN m.
 
 ### Problem B
 
