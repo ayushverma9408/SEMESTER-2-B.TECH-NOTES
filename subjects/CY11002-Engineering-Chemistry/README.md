@@ -70,12 +70,18 @@
 | 26 | [UV-Visible Spectroscopy: Principle, Instrumentation and Applications](Unit-06-Spectroscopy/26-UV-Visible-Spectroscopy-Principle-Instrumentation-and-Applications.md) |
 | 27 | [Infrared Spectroscopy: Principle, Regions and Functional-Group Identification](Unit-06-Spectroscopy/27-Infrared-Spectroscopy-Principle-Regions-and-Functional-Group-Identification.md) |
 | 28 | [NMR Spectroscopy: Principle, Chemical Shift and Applications](Unit-06-Spectroscopy/28-NMR-Spectroscopy-Principle-Chemical-Shift-and-Applications.md) |
+| 29 | [Spectroscopy Formula Sheet and Quick Reference](Unit-06-Spectroscopy/29-Spectroscopy-Formula-Sheet-and-Quick-Reference.md) |
+| 30 | [Spectroscopy Solved Numericals and Worked Examples](Unit-06-Spectroscopy/30-Spectroscopy-Solved-Numericals-and-Worked-Examples.md) |
+| 31 | [Combined Spectroscopy and Structure Identification](Unit-06-Spectroscopy/31-Combined-Spectroscopy-Structure-Identification.md) |
+| 32 | [Unit VI Spectroscopy Exam Practice and Mock Test](Unit-06-Spectroscopy/32-Unit-VI-Spectroscopy-Exam-Practice-and-Mock-Test.md) |
 
-### Remaining resources
+### Unit VI revision resources
 
-- [ ] Advanced spectroscopy practice and combined structure-identification problems
-- [ ] Reactions / definitions sheet
-- [ ] Numericals and solved examples
-- [ ] Important questions / PYQs
+- [x] Spectroscopy formula sheet and quick reference
+- [x] Solved spectroscopy numericals
+- [x] Combined spectroscopy and structure-identification practice
+- [x] Unit VI exam practice and 30-mark mock test
+
+**Note:** These are supplementary practice materials, not official PYQs. Check instructor-provided question papers for the exact examination pattern.
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, CY11002.
