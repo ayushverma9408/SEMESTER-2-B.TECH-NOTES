@@ -22,7 +22,7 @@ Find:
 3. the friction force and its direction;
 4. the minimum coefficient of static friction required.
 
-Take \(g=9.81\text{ m/s}^2\).
+Take $g=9.81\text{ m/s}^2$.
 
 For a solid cylinder,
 
@@ -37,7 +37,7 @@ Take:
 - translation to the right as positive;
 - counterclockwise angular quantities as positive.
 
-Let friction \(f\) initially be assumed to act to the right.
+Let friction $f$ initially be assumed to act to the right.
 
 For rolling to the right without slipping, the cylinder rotates clockwise, so
 
@@ -55,9 +55,9 @@ $$
 
 ## 5. Step 3 — moment equation about the centre
 
-The applied force at the top creates a clockwise moment \(-FR\).
+The applied force at the top creates a clockwise moment $-FR$.
 
-A rightward friction force at the bottom creates a counterclockwise moment \(+fR\).
+A rightward friction force at the bottom creates a counterclockwise moment $+fR$.
 
 Therefore,
 
@@ -65,7 +65,7 @@ $$
 fR-FR=I_G\alpha.
 $$
 
-Use \(I_G=\frac12mR^2\) and \(\alpha=-a/R\):
+Use $I_G=\frac12mR^2$ and $\alpha=-a/R$:
 
 $$
 (f-F)R=-\frac12mR^2\frac{a}{R}.
@@ -160,7 +160,7 @@ If the available coefficient is at least this value, the no-slip assumption is f
 
 ## 8. A useful general result
 
-For a body with radius R and moment of inertia \(I_G\), pulled horizontally at its top by force F, let
+For a body with radius R and moment of inertia $I_G$, pulled horizontally at its top by force F, let
 
 $$
 I_G=kmR^2.
@@ -172,9 +172,9 @@ $$
 \boxed{a=\frac{2F}{m(1+k)}}.
 $$
 
-For a solid cylinder, \(k=1/2\), so \(a=4F/(3m)\).
+For a solid cylinder, $k=1/2$, so $a=4F/(3m)$.
 
-For a thin hoop, \(k=1\), so \(a=F/m\).
+For a thin hoop, $k=1$, so $a=F/m$.
 
 The friction force is
 
@@ -189,10 +189,10 @@ Thus, for a solid cylinder it acts to the right; for a thin hoop it is zero in t
 
 1. Assuming friction always acts opposite the centre's translation.
 2. Giving the top force a counterclockwise moment.
-3. Using \(I_G=\frac12mR^2\) for a thin hoop.
-4. Applying \(\alpha=a/R\) without stating the sign convention.
+3. Using $I_G=\frac12mR^2$ for a thin hoop.
+4. Applying $\alpha=a/R$ without stating the sign convention.
 5. Forgetting to verify the static-friction requirement after solving.
-6. Treating static friction as automatically equal to \(\mu_sN\). It takes the value required by the equations, up to its limiting value.
+6. Treating static friction as automatically equal to $\mu_sN$. It takes the value required by the equations, up to its limiting value.
 
 ## 10. Challenge practice
 
@@ -200,7 +200,7 @@ Thus, for a solid cylinder it acts to the right; for a thin hoop it is zero in t
 
 Repeat for a thin hoop of the same mass and radius, with the same 50 N top force.
 
-**Answer check:** \(a=5.00\text{ m/s}^2\), \(\alpha=25.0\text{ rad/s}^2\) clockwise, and friction is zero.
+**Answer check:** $a=5.00\text{ m/s}^2$, $\alpha=25.0\text{ rad/s}^2$ clockwise, and friction is zero.
 
 ### Problem B
 
