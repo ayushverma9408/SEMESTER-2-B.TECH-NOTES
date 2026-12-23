@@ -60,7 +60,7 @@ This does **not** mean the normal reaction is zero. It means its virtual work is
 
 ## 5. Worked example — a simple lever
 
-A weight of 200 N acts downward at a point 0.4 m from a pivot. An unknown upward force $P$ acts 0.8 m from the same pivot. Find $P$ for equilibrium.
+A weight of 200 N acts downward at a point 0.4 m to the right of pivot O. An unknown upward force $P$ acts 0.8 m to the right of the same pivot O. Find $P$ for equilibrium.
 
 Imagine a small clockwise rotation $\delta\theta$.
 
