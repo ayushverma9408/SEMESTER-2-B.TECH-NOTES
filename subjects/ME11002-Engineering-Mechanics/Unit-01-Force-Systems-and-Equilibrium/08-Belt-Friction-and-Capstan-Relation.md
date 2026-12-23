@@ -121,7 +121,7 @@ $T_1\approx175.5\text{ N}$
 
 Tension difference:
 
-$$T_1-T_2=175.1-80=95.1\text{ N}$$
+$T_1-T_2=175.5-80=95.5\text{ N}$
 
 ## 8. Power transmitted by a belt
 
