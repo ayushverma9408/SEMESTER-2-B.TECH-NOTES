@@ -39,7 +39,12 @@
 | 15 | [Method of Joints for Truss Analysis](Unit-02-Trusses-and-Virtual-Work/15-Method-of-Joints-Truss-Analysis.md) |
 | 16 | [Method of Sections: Advanced Truss Analysis](Unit-02-Trusses-and-Virtual-Work/16-Method-of-Sections-Advanced-Truss-Analysis.md) |
 
-**Progress:** Foundations, support reactions, zero-force members, method of joints and method of sections are covered. Advanced truss problems and virtual work are next.
+| 17 | [Advanced Truss Strategy and Integrated Analysis](Unit-02-Trusses-and-Virtual-Work/17-Advanced-Truss-Strategy-and-Integrated-Analysis.md) |
+| 18 | [Principle of Virtual Work: Fundamentals](Unit-02-Trusses-and-Virtual-Work/18-Principle-of-Virtual-Work-Fundamentals.md) |
+| 19 | [Virtual Work for Connected Bodies and Constraints](Unit-02-Trusses-and-Virtual-Work/19-Virtual-Work-Connected-Bodies-and-Constraints.md) |
+| 20 | [Unit II Advanced Problems and Mock Test](Unit-02-Trusses-and-Virtual-Work/20-Unit-II-Advanced-Problems-and-Mock-Test.md) |
+
+**Progress:** Lessons 13–20 introduce truss foundations, support reactions, zero-force members, joints, sections, virtual-work fundamentals and connected-body constraints. Continue practising full truss diagrams and displacement constraints before attempting the mock test.
 
 ## Problem-solving standard
 
@@ -58,7 +63,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 ## Remaining units
 
-- [ ] Unit II — Trusses and Virtual Work (in progress: Lessons 13–16 published)
+- [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [ ] Unit III — Centroid and Moment of Inertia
 - [ ] Unit IV — Kinematics and Kinetics
 
