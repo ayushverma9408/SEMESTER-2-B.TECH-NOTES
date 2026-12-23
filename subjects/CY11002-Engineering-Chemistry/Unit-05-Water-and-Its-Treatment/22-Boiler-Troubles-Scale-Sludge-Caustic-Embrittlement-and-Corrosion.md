@@ -25,7 +25,7 @@ Common scale-forming substances include:
 
 Thermal decomposition of calcium bicarbonate:
 
-$$Ca(HCO_3)_2\\rightarrow CaCO_3\\downarrow+CO_2+H_2O$$
+$$Ca(HCO_3)_2\rightarrow CaCO_3\downarrow+CO_2+H_2O$$
 
 Magnesium salts can form magnesium hydroxide under boiler conditions.
 
@@ -121,7 +121,7 @@ Oxygen can cause oxidation of iron and pitting corrosion.
 
 A simplified reaction is:
 
-$$2Fe+O_2+2H_2O\\rightarrow2Fe(OH)_2$$
+$$2Fe+O_2+2H_2O\rightarrow2Fe(OH)_2$$
 
 Further reactions can produce hydrated iron oxides.
 
@@ -129,7 +129,7 @@ Further reactions can produce hydrated iron oxides.
 
 Carbon dioxide dissolves in water to form carbonic acid:
 
-$$CO_2+H_2O\\rightleftharpoons H_2CO_3$$
+$$CO_2+H_2O\rightleftharpoons H_2CO_3$$
 
 This can lower pH and promote corrosion, particularly in condensate-return systems.
 
