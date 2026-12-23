@@ -32,7 +32,7 @@ Let:
 At impending slip:
 
 $$
-F_A=\\mu N_A,\\qquad F_B=\\mu N_B.
+F_A=\mu N_A,\qquad F_B=\mu N_B.
 $$
 
 The ladder's midpoint is 2.5 m from its foot along the ladder. Its horizontal coordinate is $2.5(3/5)=1.5$ m.
@@ -45,8 +45,8 @@ Horizontal equilibrium gives
 
 $$
 F_A-N_B=0
-\\quad\\Rightarrow\\quad
-N_B=\\mu N_A. \\tag{1}
+\quad\Rightarrow\quad
+N_B=\mu N_A. \tag{1}
 $$
 
 Vertical equilibrium gives
@@ -55,22 +55,22 @@ $$
 N_A+F_B-300-600=0.
 $$
 
-Using $F_B=\\mu N_B$:
+Using $F_B=\mu N_B$:
 
 $$
-N_A+\\mu N_B=900. \\tag{2}
+N_A+\mu N_B=900. \tag{2}
 $$
 
 Substitute equation (1):
 
 $$
-N_A(1+\\mu^2)=900.
+N_A(1+\mu^2)=900.
 $$
 
 Therefore,
 
 $$
-N_A=\\frac{900}{1+\\mu^2}. \\tag{3}
+N_A=\frac{900}{1+\mu^2}. \tag{3}
 $$
 
 ## 5. Step 3 — take moments about the foot
@@ -84,37 +84,37 @@ $$
 Thus,
 
 $$
-4N_B+3F_B=1890. \\tag{4}
+4N_B+3F_B=1890. \tag{4}
 $$
 
-Use $F_B=\\mu N_B$:
+Use $F_B=\mu N_B$:
 
 $$
-N_B(4+3\\mu)=1890.
+N_B(4+3\mu)=1890.
 $$
 
 But equation (1) and equation (3) give
 
 $$
-N_B=\\frac{900\\mu}{1+\\mu^2}.
+N_B=\frac{900\mu}{1+\mu^2}.
 $$
 
 Hence,
 
 $$
-\\frac{900\\mu(4+3\\mu)}{1+\\mu^2}=1890.
+\frac{900\mu(4+3\mu)}{1+\mu^2}=1890.
 $$
 
 Simplifying:
 
 $$
-9\\mu^2+40\\mu-21=0.
+9\mu^2+40\mu-21=0.
 $$
 
 The physically meaningful positive root is
 
 $$
-\\boxed{\\mu=\\frac{-20+\\sqrt{589}}{9}\\approx0.4744}.
+\boxed{\mu=\frac{-20+\sqrt{589}}{9}\approx0.4744}.
 $$
 
 ## 6. Step 4 — calculate the contact reactions
@@ -122,32 +122,32 @@ $$
 Using the value of $\mu$:
 
 $$
-N_A=\\frac{900}{1+\\mu^2}
-\\approx734.68\\text{ N}.
+N_A=\frac{900}{1+\mu^2}
+\approx734.68\text{ N}.
 $$
 
 $$
-N_B=\\mu N_A\\approx348.51\\text{ N}.
+N_B=\mu N_A\approx348.51\text{ N}.
 $$
 
 Therefore,
 
 $$
-F_A\\approx348.51\\text{ N},
-\\qquad
-F_B=\\mu N_B\\approx165.32\\text{ N}.
+F_A\approx348.51\text{ N},
+\qquad
+F_B=\mu N_B\approx165.32\text{ N}.
 $$
 
 Check vertical equilibrium:
 
 $$
-734.68+165.32=900\\text{ N}.
+734.68+165.32=900\text{ N}.
 $$
 
 Check moments:
 
 $$
-4(348.51)+3(165.32)\\approx1890\\text{ N m}.
+4(348.51)+3(165.32)\approx1890\text{ N m}.
 $$
 
 Both checks are satisfied.
@@ -156,7 +156,7 @@ Both checks are satisfied.
 
 The same coefficient $\mu$ applies at both contacts, but the normal reactions are different. Since limiting friction is $\mu N$, the friction magnitudes need not be equal.
 
-Here $N_A\\ne N_B$, so $F_A\\ne F_B$.
+Here $N_A\ne N_B$, so $F_A\ne F_B$.
 
 ## 8. Common exam traps
 
@@ -164,7 +164,7 @@ Here $N_A\\ne N_B$, so $F_A\\ne F_B$.
 2. Drawing wall friction downward when the top is about to slide down.
 3. Using the ladder length instead of the horizontal lever arm in moments of vertical weights.
 4. Forgetting that the person's distance is measured along the ladder.
-5. Applying $F=\\mu N$ before establishing that the contact is at limiting equilibrium.
+5. Applying $F=\mu N$ before establishing that the contact is at limiting equilibrium.
 6. Omitting the positive-root check when solving the quadratic.
 
 ## 9. Challenge practice
