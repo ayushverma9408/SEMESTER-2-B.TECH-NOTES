@@ -48,11 +48,20 @@
 | 14 | [Galvanic Cells, Cell EMF and Nernst Equation](Unit-04-Electrochemistry-and-Corrosion/14-Galvanic-Cells-Cell-EMF-and-Nernst-Equation.md) |
 | 15 | [Reference Electrodes and pH Measurement](Unit-04-Electrochemistry-and-Corrosion/15-Reference-Electrodes-and-pH-Measurement.md) |
 | 16 | [Dry Cells, Lead-Acid Batteries and Fuel Cells](Unit-04-Electrochemistry-and-Corrosion/16-Batteries-Fuel-Cells-and-Electrochemical-Energy-Storage.md) |
+| 17 | [Corrosion: Introduction, Types and Effects](Unit-04-Electrochemistry-and-Corrosion/17-Corrosion-Introduction-Types-and-Effects.md) |
+| 18 | [Electrochemical Corrosion Mechanism](Unit-04-Electrochemistry-and-Corrosion/18-Electrochemical-Corrosion-Mechanism.md) |
+| 19 | [Corrosion Control and Prevention Methods](Unit-04-Electrochemistry-and-Corrosion/19-Corrosion-Control-and-Prevention-Methods.md) |
+
+### Unit V — Water and Its Treatment
+
+| Lesson | Topic |
+|---|---|
+| 20 | [Water Impurities, Hardness and Its Measurement](Unit-05-Water-and-Its-Treatment/20-Water-Impurities-Hardness-and-Units.md) |
 
 ### Remaining resources
 
-- [ ] Corrosion: types, mechanism, factors and prevention
-- [ ] Water treatment notes
+- [ ] Water treatment: softening, boiler troubles and industrial treatment
+- [ ] BOD and COD
 - [ ] Spectroscopy notes
 - [ ] Reactions / definitions sheet
 - [ ] Numericals and solved examples
