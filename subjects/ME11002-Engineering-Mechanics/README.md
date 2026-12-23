@@ -55,8 +55,12 @@
 | 22 | [Centroid of Composite Areas and Cut-outs](Unit-03-Centroid-and-Moment-of-Inertia/22-Centroid-of-Composite-Areas-and-Cutouts.md) |
 | 23 | [Pappus's Centroid Theorems](Unit-03-Centroid-and-Moment-of-Inertia/23-Pappus-Centroid-Theorems.md) |
 | 24 | [Area Moment of Inertia and Axis Theorems](Unit-03-Centroid-and-Moment-of-Inertia/24-Area-Moment-of-Inertia-and-Axis-Theorems.md) |
+| 25 | [Advanced Composite Centroids](Unit-03-Centroid-and-Moment-of-Inertia/25-Advanced-Composite-Centroids.md) |
+| 26 | [Composite Sections and Parallel-Axis Applications](Unit-03-Centroid-and-Moment-of-Inertia/26-Composite-Sections-and-Parallel-Axis-Applications.md) |
+| 27 | [Integrated Centroid and Moment-of-Inertia Problems](Unit-03-Centroid-and-Moment-of-Inertia/27-Integrated-Centroid-and-MOI-Problems.md) |
+| 28 | [Unit III Challenging Mock Test and Worked Solutions](Unit-03-Centroid-and-Moment-of-Inertia/28-Unit-III-Challenging-Mock-Test-and-Solutions.md) |
 
-**Progress:** Lessons 21–24 introduce centroid fundamentals, composite areas and cut-outs, Pappus's theorems, area second moments, and the parallel/perpendicular-axis and polar-moment relations. Advanced composite-section problems and Unit III revision remain.
+**Progress:** Lessons 21–28 complete the Unit III learning sequence: centroid fundamentals, composite areas and cut-outs, Pappus's theorems, area second moments, composite-section calculations, integrated problems and a 40-mark practice mock test.
 
 ## Problem-solving standard
 
@@ -76,7 +80,7 @@ The target difficulty will progress from concept checks to multi-step university
 ## Remaining units
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
-- [ ] Unit III — Centroid and Moment of Inertia (Lessons 21–24 published; advanced practice and revision remain)
+- [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
 - [ ] Unit IV — Kinematics and Kinetics
 
 ## Learning approach
