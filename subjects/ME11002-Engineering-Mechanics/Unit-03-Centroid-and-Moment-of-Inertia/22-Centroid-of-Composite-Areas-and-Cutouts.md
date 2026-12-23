@@ -125,7 +125,7 @@ A rectangle 8 cm by 4 cm has a circular hole of radius 1 cm centred at $(6,2)$ c
 
 **Solution:**
 
-$$\bar x=\frac{32(4)-\pi(6)}{32-\pi}\approx3.785\text{ cm}$$
+$$\bar x=\frac{32(4)-\pi(6)}{32-\pi}\approx3.782\text{ cm}$$
 
 $$\bar y=\frac{32(2)-\pi(2)}{32-\pi}=2\text{ cm}$$
 
