@@ -23,11 +23,11 @@ Attempt the questions before checking the answer key. This is a practice paper c
 
 ## Section C — Numerical problems (3 × 3 = 9 marks)
 
-11. Calculate the frequency of radiation of wavelength $400\\,nm$. Use $c=3.00\\times10^8\\,m\\,s^{-1}$.
+11. Calculate the frequency of radiation of wavelength $400\,nm$. Use $c=3.00\times10^8\,m\,s^{-1}$.
 
-12. A solution has $\\varepsilon=100\\,L\\,mol^{-1}\\,cm^{-1}$, $l=1.0\\,cm$ and $c=0.025\\,mol\\,L^{-1}$. Calculate absorbance.
+12. A solution has $\varepsilon=100\,L\,mol^{-1}\,cm^{-1}$, $l=1.0\,cm$ and $c=0.025\,mol\,L^{-1}$. Calculate absorbance.
 
-13. In an NMR instrument operating at $100\\,MHz$, a signal is $500\\,Hz$ away from the reference. Calculate its chemical shift in ppm.
+13. In an NMR instrument operating at $100\,MHz$, a signal is $500\,Hz$ away from the reference. Calculate its chemical shift in ppm.
 
 ## Section D — Application (1 × 6 = 6 marks)
 
@@ -46,13 +46,13 @@ Attempt the questions before checking the answer key. This is a practice paper c
 
 1. Radiofrequency radiation.
 2. Tetramethylsilane (TMS).
-3. $A=\\varepsilon lc$.
+3. $A=\varepsilon lc$.
 4. Infrared (IR) spectroscopy.
 5. $cm^{-1}$.
 
 ### Section B
 
-6. Wavelength is the distance between corresponding points of successive waves; frequency is the number of cycles per second. For a fixed wave speed, they are inversely related by $c=\\nu\\lambda$.
+6. Wavelength is the distance between corresponding points of successive waves; frequency is the number of cycles per second. For a fixed wave speed, they are inversely related by $c=\nu\lambda$.
 
 7. Shielding occurs when surrounding electrons reduce the effective magnetic field experienced by a nucleus; the signal generally appears at lower chemical shift. Deshielding means less shielding and generally a higher chemical shift.
 
@@ -66,37 +66,37 @@ Attempt the questions before checking the answer key. This is a practice paper c
 
 11. Convert wavelength:
 
-$$400\\,nm=4.00\\times10^{-7}\\,m$$
+$$400\,nm=4.00\times10^{-7}\,m$$
 
-Use $\\nu=c/\\lambda$:
+Use $\nu=c/\lambda$:
 
-$$\\nu=\\frac{3.00\\times10^8}{4.00\\times10^{-7}}$$
+$$\nu=\frac{3.00\times10^8}{4.00\times10^{-7}}$$
 
-$$\\boxed{\\nu=7.50\\times10^{14}\\,Hz}$$
+$$\boxed{\nu=7.50\times10^{14}\,Hz}$$
 
 12. Beer–Lambert law:
 
-$$A=\\varepsilon lc$$
+$$A=\varepsilon lc$$
 
-$$A=100\\times1.0\\times0.025$$
+$$A=100\times1.0\times0.025$$
 
-$$\\boxed{A=2.5}$$
+$$\boxed{A=2.5}$$
 
 13. Use:
 
-$$\\delta=\\frac{\\Delta\\nu}{\\nu_{spectrometer}}\\times10^6$$
+$$\delta=\frac{\Delta\nu}{\nu_{spectrometer}}\times10^6$$
 
-Convert $100\\,MHz=100\\times10^6\\,Hz$:
+Convert $100\,MHz=100\times10^6\,Hz$:
 
-$$\\delta=\\frac{500}{100\\times10^6}\\times10^6$$
+$$\delta=\frac{500}{100\times10^6}\times10^6$$
 
-$$\\boxed{\\delta=5.0\\,ppm}$$
+$$\boxed{\delta=5.0\,ppm}$$
 
 ### Section D
 
 14. a. Degree of unsaturation:
 
-$$DBE=\\frac{2C+2-H}{2}=\\frac{2(4)+2-8}{2}=1$$
+$$DBE=\frac{2C+2-H}{2}=\frac{2(4)+2-8}{2}=1$$
 
 b. The carbonyl and C–O evidence is consistent with an ester or another oxygen-containing carbonyl functional group.
 
@@ -108,7 +108,7 @@ d. **Ethyl ethanoate**, $CH_3COOCH_2CH_3$, is one plausible structure. Its three
 
 ## Final revision checklist
 
-- [ ] I can use $c=\\nu\\lambda$ and $E=h\\nu$.
+- [ ] I can use $c=\nu\lambda$ and $E=h\nu$.
 - [ ] I can convert nm, micrometres, m and $cm^{-1}$ correctly.
 - [ ] I can solve Beer–Lambert law and transmittance questions.
 - [ ] I can explain the purpose of UV-Visible, IR and NMR spectroscopy.
