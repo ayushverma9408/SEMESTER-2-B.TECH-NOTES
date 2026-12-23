@@ -62,9 +62,18 @@
 | 23 | [Industrial and Domestic Water Treatment](Unit-05-Water-and-Its-Treatment/23-Industrial-Water-Treatment-Filtration-Disinfection-and-Desalination.md) |
 | 24 | [BOD, COD and Water-Pollution Assessment](Unit-05-Water-and-Its-Treatment/24-BOD-COD-and-Water-Pollution-Assessment.md) |
 
+### Unit VI — Spectroscopy
+
+| Lesson | Topic |
+|---|---|
+| 25 | [Spectroscopy Fundamentals and Electromagnetic Spectrum](Unit-06-Spectroscopy/25-Spectroscopy-Fundamentals-and-Electromagnetic-Spectrum.md) |
+| 26 | [UV-Visible Spectroscopy: Principle, Instrumentation and Applications](Unit-06-Spectroscopy/26-UV-Visible-Spectroscopy-Principle-Instrumentation-and-Applications.md) |
+| 27 | [Infrared Spectroscopy: Principle, Regions and Functional-Group Identification](Unit-06-Spectroscopy/27-Infrared-Spectroscopy-Principle-Regions-and-Functional-Group-Identification.md) |
+| 28 | [NMR Spectroscopy: Principle, Chemical Shift and Applications](Unit-06-Spectroscopy/28-NMR-Spectroscopy-Principle-Chemical-Shift-and-Applications.md) |
+
 ### Remaining resources
 
-- [ ] Spectroscopy notes
+- [ ] Advanced spectroscopy practice and combined structure-identification problems
 - [ ] Reactions / definitions sheet
 - [ ] Numericals and solved examples
 - [ ] Important questions / PYQs
