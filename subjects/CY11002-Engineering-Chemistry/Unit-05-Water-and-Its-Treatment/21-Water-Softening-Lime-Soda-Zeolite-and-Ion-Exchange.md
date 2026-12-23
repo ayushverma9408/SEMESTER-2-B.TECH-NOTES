@@ -24,15 +24,15 @@ Lime helps remove bicarbonate hardness and magnesium salts. Soda ash supplies ca
 
 Temporary calcium hardness:
 
-$$Ca(HCO_3)_2+Ca(OH)_2\\rightarrow2CaCO_3\\downarrow+2H_2O$$
+$$Ca(HCO_3)_2+Ca(OH)_2\rightarrow2CaCO_3\downarrow+2H_2O$$
 
 Temporary magnesium hardness (overall simplified reaction):
 
-$$Mg(HCO_3)_2+2Ca(OH)_2\\rightarrow Mg(OH)_2\\downarrow+2CaCO_3\\downarrow+2H_2O$$
+$$Mg(HCO_3)_2+2Ca(OH)_2\rightarrow Mg(OH)_2\downarrow+2CaCO_3\downarrow+2H_2O$$
 
 Permanent calcium hardness:
 
-$$CaCl_2+Na_2CO_3\\rightarrow CaCO_3\\downarrow+2NaCl$$
+$$CaCl_2+Na_2CO_3\rightarrow CaCO_3\downarrow+2NaCl$$
 
 Permanent magnesium hardness can first be treated with lime to precipitate magnesium hydroxide; the calcium salt formed is then removed using soda ash.
 
@@ -66,11 +66,11 @@ Represent the sodium zeolite as \(Na_2Z\), where \(Z\) represents the zeolite fr
 
 Calcium exchange:
 
-$$Na_2Z+Ca^{2+}\\rightarrow CaZ+2Na^+$$
+$$Na_2Z+Ca^{2+}\rightarrow CaZ+2Na^+$$
 
 Magnesium exchange:
 
-$$Na_2Z+Mg^{2+}\\rightarrow MgZ+2Na^+$$
+$$Na_2Z+Mg^{2+}\rightarrow MgZ+2Na^+$$
 
 The calcium and magnesium ions remain on the zeolite, while sodium ions enter the treated water.
 
@@ -78,9 +78,9 @@ The calcium and magnesium ions remain on the zeolite, while sodium ions enter th
 
 When the zeolite is exhausted, it is regenerated using concentrated sodium chloride solution (brine).
 
-$$CaZ+2NaCl\\rightarrow Na_2Z+CaCl_2$$
+$$CaZ+2NaCl\rightarrow Na_2Z+CaCl_2$$
 
-$$MgZ+2NaCl\\rightarrow Na_2Z+MgCl_2$$
+$$MgZ+2NaCl\rightarrow Na_2Z+MgCl_2$$
 
 The calcium and magnesium salts are washed away, restoring the sodium form of the zeolite.
 
@@ -104,11 +104,11 @@ A hydrogen-form cation resin is represented as \(RH\). It exchanges \(H^+\) for 
 
 For calcium:
 
-$$2RH+Ca^{2+}\\rightarrow R_2Ca+2H^+$$
+$$2RH+Ca^{2+}\rightarrow R_2Ca+2H^+$$
 
 For sodium:
 
-$$RH+Na^+\\rightarrow RNa+H^+$$
+$$RH+Na^+\rightarrow RNa+H^+$$
 
 ### B. Anion-exchange resin
 
@@ -116,11 +116,11 @@ A hydroxide-form anion resin is represented as \(R'OH\). It exchanges \(OH^-\) f
 
 For chloride:
 
-$$R'OH+Cl^-\\rightarrow R'Cl+OH^-$$
+$$R'OH+Cl^-\rightarrow R'Cl+OH^-$$
 
 The released \(H^+\) and \(OH^-\) combine:
 
-$$H^++OH^-\\rightarrow H_2O$$
+$$H^++OH^-\rightarrow H_2O$$
 
 The final water has greatly reduced dissolved ionic content.
 
