@@ -196,3 +196,15 @@ This batch adds original multi-stage problems on static-versus-kinetic friction,
 
 This set develops rope-length constraints for movable pulleys, beam reactions and shear/moment functions, signed-area composite-section calculations, and rolling-body dynamics with a friction-limit check. Problems and worked solutions are original.
 
+
+
+## Advanced Multi-Step Problem Set — Lessons 77–80
+
+| Lesson | Topic |
+|---|---|
+| 77 | [Inclined Block and Hanging Block with a Massive Pulley](All-Units-Revision-and-Mock/77-Incline-Blocks-Massive-Pulley-Dynamics.md) |
+| 78 | [Simply Supported Beam under a Triangular Distributed Load](All-Units-Revision-and-Mock/78-Simply-Supported-Beam-Triangular-Distributed-Load.md) |
+| 79 | [Quarter-Circle Lamina: Centroid and Centroidal Moments of Area](All-Units-Revision-and-Mock/79-Quarter-Circle-Lamina-Centroid-and-MOI.md) |
+| 80 | [Integrated Engineering Mechanics Challenge Set](All-Units-Revision-and-Mock/80-Integrated-Mechanics-Challenge-Set-and-Solutions.md) |
+
+This batch adds original problems on unequal pulley tensions and rotational inertia, non-uniform beam loading and shear/moment functions, quarter-circle centroid and centroidal moments, and a 40-mark integrated practice set with worked solutions.
