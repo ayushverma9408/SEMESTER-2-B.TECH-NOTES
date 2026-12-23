@@ -70,7 +70,7 @@ For x:
 
 $$\bar x=\frac{9600(60)-100\pi(90)}{9600-100\pi}$$
 
-$$\boxed{\bar x\approx58.95\text{ mm}}$$
+$$\boxed{\bar x\approx58.99\text{ mm}}$$
 
 The centroid shifts away from the removed hole, as expected.
 
