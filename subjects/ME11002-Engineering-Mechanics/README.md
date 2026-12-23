@@ -71,9 +71,9 @@
 | 29 | [Rectilinear Particle Kinematics](Unit-04-Kinematics-and-Kinetics/29-Rectilinear-Particle-Kinematics.md) |
 | 30 | [Curvilinear Motion in Cartesian Coordinates](Unit-04-Kinematics-and-Kinetics/30-Curvilinear-Motion-Cartesian-Coordinates.md) |
 | 31 | [Tangential and Normal Components of Acceleration](Unit-04-Kinematics-and-Kinetics/31-Tangential-and-Normal-Components-of-Acceleration.md) |
-| 32 | [Constrained Motion of Connected Particles](Unit-04-Kinematics-and-Kinetics/32-Constrained-Motion-of-Connected-Particles.md) |
+| 32 | [Constrained Motion of Connected Particles](Unit-04-Kinematics-and-Kinetics/32-Constrained-Motion-of-Connected-Particles.md) |\n| 33 | [Rigid-Body Translation and Rotation](Unit-04-Kinematics-and-Kinetics/33-Rigid-Body-Translation-and-Rotation.md) |\n| 34 | [Fixed-Axis Rotation and Angular Kinematics](Unit-04-Kinematics-and-Kinetics/34-Fixed-Axis-Rotation-and-Angular-Kinematics.md) |\n| 35 | [Relative Velocity in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/35-Relative-Velocity-in-Rigid-Bodies.md) |\n| 36 | [Relative Acceleration in Rigid Bodies](Unit-04-Kinematics-and-Kinetics/36-Relative-Acceleration-in-Rigid-Bodies.md) |
 
-**Progress:** Lessons 29–32 introduce rectilinear kinematics, Cartesian curvilinear motion, tangential-normal acceleration and rope-length constraints. Rigid-body kinematics and particle/rigid-body kinetics remain.
+**Progress:** Lessons 29–36 cover particle kinematics, rope-length constraints, rigid-body translation and rotation, fixed-axis angular motion, and relative velocity and acceleration. Particle kinetics and rigid-body kinetics remain.
 
 ## Problem-solving standard
 
@@ -94,7 +94,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
-- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–32 published; remaining topics in progress)
+- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–36 published; kinetics and remaining applications in progress)
 
 ## Learning approach
 
