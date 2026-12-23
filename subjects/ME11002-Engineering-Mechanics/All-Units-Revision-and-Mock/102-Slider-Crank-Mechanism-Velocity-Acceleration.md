@@ -122,7 +122,7 @@ $$v_B=\left[-r\sin\theta-\frac{r^2\sin\theta\cos\theta}{\sqrt{l^2-r^2\sin^2\thet
 
 Substitution gives
 
-$$\boxed{v_B\approx-0.616\text{ m/s}.}$$
+$$\boxed{v_B\approx-0.534\text{ m/s}.}$$
 
 The slider moves left.
 
