@@ -30,35 +30,35 @@ Resolve forces horizontally towards the centre and vertically upward.
 
 Horizontal inward equation:
 
-$$N\\sin\\theta+\\mu N\\cos\\theta=\\frac{mv^2}{r}. \\tag{1}$$
+$$N\sin\theta+\mu N\cos\theta=\frac{mv^2}{r}. \tag{1}$$
 
 Vertical equilibrium:
 
-$$N\\cos\\theta-\\mu N\\sin\\theta-mg=0. \\tag{2}$$
+$$N\cos\theta-\mu N\sin\theta-mg=0. \tag{2}$$
 
 From Equation (2),
 
-$$N(\\cos\\theta-\\mu\\sin\\theta)=mg.$$
+$$N(\cos\theta-\mu\sin\theta)=mg.$$
 
 Therefore,
 
-$$N=\\frac{mg}{\\cos\\theta-\\mu\\sin\\theta}.$$
+$$N=\frac{mg}{\cos\theta-\mu\sin\theta}.$$
 
 Substitute into Equation (1):
 
-$$\\frac{v_{\\max}^2}{r}=g\\frac{\\sin\\theta+\\mu\\cos\\theta}{\\cos\\theta-\\mu\\sin\\theta}.$$
+$$\frac{v_{\max}^2}{r}=g\frac{\sin\theta+\mu\cos\theta}{\cos\theta-\mu\sin\theta}.$$
 
 Hence,
 
-$$\\boxed{v_{\\max}=\\sqrt{rg\\frac{\\sin\\theta+\\mu\\cos\\theta}{\\cos\\theta-\\mu\\sin\\theta}}.}$$
+$$\boxed{v_{\max}=\sqrt{rg\frac{\sin\theta+\mu\cos\theta}{\cos\theta-\mu\sin\theta}}.}$$
 
 ## 4. Numerical calculation
 
 For the given data,
 
-$$v_{\\max}=\\sqrt{50(9.81)\\frac{\\sin15^\\circ+0.20\\cos15^\\circ}{\\cos15^\\circ-0.20\\sin15^\\circ}}.$$
+$$v_{\max}=\sqrt{50(9.81)\frac{\sin15^\circ+0.20\cos15^\circ}{\cos15^\circ-0.20\sin15^\circ}}.$$
 
-$$\\boxed{v_{\\max}\\approx15.57\\text{ m/s}.}$$
+$$\boxed{v_{\max}\approx15.57\text{ m/s}.}$$
 
 This is approximately 56.1 km/h.
 
@@ -66,21 +66,21 @@ This is approximately 56.1 km/h.
 
 If friction is zero, the equations become
 
-$$N\\sin\\theta=\\frac{mv_0^2}{r},$$
+$$N\sin\theta=\frac{mv_0^2}{r},$$
 
-$$N\\cos\\theta=mg.$$
+$$N\cos\theta=mg.$$
 
 Dividing,
 
-$$\\tan\\theta=\\frac{v_0^2}{rg}.$$
+$$\tan\theta=\frac{v_0^2}{rg}.$$
 
 Thus,
 
-$$v_0=\\sqrt{rg\\tan\\theta}.$$
+$$v_0=\sqrt{rg\tan\theta}.$$
 
 For this curve,
 
-$$\\boxed{v_0\\approx11.46\\text{ m/s}.}$$
+$$\boxed{v_0\approx11.46\text{ m/s}.}$$
 
 The design speed is lower than the maximum speed because friction can help the vehicle negotiate the curve at higher speed.
 
@@ -94,11 +94,11 @@ A curve has radius 80 m, banking angle 10° and coefficient of static friction 0
 
 **Answer check**
 
-$$v_0=\\sqrt{80(9.81)\\tan10^\\circ}\\approx11.76\\text{ m/s}.$$
+$$v_0=\sqrt{80(9.81)\tan10^\circ}\approx11.76\text{ m/s}.$$
 
-$$v_{\\max}=\\sqrt{80(9.81)\\frac{\\sin10^\\circ+0.15\\cos10^\\circ}{\\cos10^\\circ-0.15\\sin10^\\circ}}.$$
+$$v_{\max}=\sqrt{80(9.81)\frac{\sin10^\circ+0.15\cos10^\circ}{\cos10^\circ-0.15\sin10^\circ}}.$$
 
-$$\\boxed{v_{\\max}\\approx15.85\\text{ m/s}.}$$
+$$\boxed{v_{\max}\approx15.85\text{ m/s}.}$$
 
 ## 8. Common exam traps
 
