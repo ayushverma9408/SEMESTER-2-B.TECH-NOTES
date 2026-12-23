@@ -8,9 +8,9 @@ $$
 a_G=R\alpha,
 $$
 
-where \(a_G\) is the centre's acceleration along the plane, \(R\) is the radius, and \(\alpha\) is the angular acceleration magnitude.
+where $a_G$ is the centre's acceleration along the plane, $R$ is the radius, and $\alpha$ is the angular acceleration magnitude.
 
-The friction force is not automatically equal to \(\mu N\). Static friction takes whatever value is required to enforce no slip, provided
+The friction force is not automatically equal to $\mu N$. Static friction takes whatever value is required to enforce no slip, provided
 
 $$
 |f_s|\leq \mu_sN.
@@ -35,7 +35,7 @@ The disk starts from rest. Determine:
 - the minimum coefficient of static friction required;
 - its speed after moving 4 m from rest.
 
-Take \(g=9.81\text{ m/s}^2\).
+Take $g=9.81\text{ m/s}^2$.
 
 ## 3. Step 1 — moment of inertia
 
@@ -54,13 +54,13 @@ Take the positive translation direction down the plane. Take the positive rotati
 
 ## 4. Step 2 — translation equation
 
-Let \(f\) be positive down the incline. The weight component and applied force act down the plane. The normal reaction is perpendicular to the plane.
+Let $f$ be positive down the incline. The weight component and applied force act down the plane. The normal reaction is perpendicular to the plane.
 
 $$
 mg\sin30^\circ+20+f=ma.
 $$
 
-Since \(mg\sin30^\circ=49.05\) N,
+Since $mg\sin30^\circ=49.05$ N,
 
 $$
 69.05+f=10a. \tag{1}
@@ -74,7 +74,7 @@ $$
 8-fR=I_G\alpha.
 $$
 
-For rolling without slipping, \(\alpha=a/R\):
+For rolling without slipping, $\alpha=a/R$:
 
 $$
 8-0.25f=0.3125\frac{a}{0.25}.
@@ -132,7 +132,7 @@ N=mg\cos30^\circ
 =84.96\text{ N}.
 $$
 
-At impending slip, \(|f_s|=\mu_sN\). Therefore the minimum coefficient required is
+At impending slip, $|f_s|=\mu_sN$. Therefore the minimum coefficient required is
 
 $$
 \mu_{s,\min}=\frac{|f|}{N}
@@ -153,7 +153,7 @@ $$
 v^2=u^2+2as.
 $$
 
-Starting from rest, \(u=0\), and \(s=4\) m:
+Starting from rest, $u=0$, and $s=4$ m:
 
 $$
 v=\sqrt{2(6.7367)(4)}.
@@ -175,9 +175,9 @@ $$
 
 The disk moves 4 m down the plane, so the work contributions are:
 
-- gravity: \(mg\sin30^\circ(4)=196.2\) J;
-- applied force: \(20(4)=80\) J;
-- applied couple: \(8\theta\), where \(\theta=s/R=16\) rad, giving 128 J.
+- gravity: $mg\sin30^\circ(4)=196.2$ J;
+- applied force: $20(4)=80$ J;
+- applied couple: $8\theta$, where $\theta=s/R=16$ rad, giving 128 J.
 
 Static friction does zero total work at the instantaneous contact point for ideal rolling.
 
@@ -193,14 +193,14 @@ $$
 T=\frac12mv^2+\frac12I_G\omega^2.
 $$
 
-Using \(I_G=\frac12mR^2\) and \(\omega=v/R\):
+Using $I_G=\frac12mR^2$ and $\omega=v/R$:
 
 $$
 T=\frac12mv^2+\frac14mv^2
 =\frac34mv^2.
 $$
 
-With \(v^2=2as\),
+With $v^2=2as$,
 
 $$
 T=\frac34(10)(2)(6.7367)(4)
@@ -211,10 +211,10 @@ The work-energy result agrees with the equations-of-motion result.
 
 ## 10. Common exam traps
 
-1. **Setting \(f=\mu N\) immediately:** that assumes impending slip, not ordinary rolling.
+1. **Setting $f=\mu N$ immediately:** that assumes impending slip, not ordinary rolling.
 2. **Forgetting the applied couple:** a pure couple contributes to rotational equilibrium and does work through angular displacement.
-3. **Using \(I_G=mR^2\) for a solid disk:** the correct value is \(I_G=\frac12mR^2\).
-4. **Using \(a=R\alpha\) with inconsistent signs:** define positive translation and rotation before writing equations.
+3. **Using $I_G=mR^2$ for a solid disk:** the correct value is $I_G=\frac12mR^2$.
+4. **Using $a=R\alpha$ with inconsistent signs:** define positive translation and rotation before writing equations.
 5. **Assuming friction must act uphill:** its direction depends on the complete force-and-couple system. Solve for its sign.
 6. **Counting friction work incorrectly:** in ideal pure rolling on a stationary surface, static friction does no net work at the contact point.
 
@@ -224,7 +224,7 @@ The work-energy result agrees with the equations-of-motion result.
 
 A solid disk rolls down a 20° incline under gravity alone. Derive its acceleration and the direction of static friction.
 
-**Answer check:** \(a=(2/3)g\sin20^\circ\approx2.24\text{ m/s}^2\); friction acts up the plane.
+**Answer check:** $a=(2/3)g\sin20^\circ\approx2.24\text{ m/s}^2$; friction acts up the plane.
 
 ### Problem B
 
@@ -234,7 +234,7 @@ A solid disk is pulled up an incline by a force through its centre. Explain why 
 
 ### Problem C
 
-For the worked problem, if \(\mu_s=0.01\), can the disk roll without slipping?
+For the worked problem, if $\mu_s=0.01$, can the disk roll without slipping?
 
 **Answer:** No. The required coefficient is approximately 0.0198, greater than 0.01; the assumed pure-rolling solution is not feasible.
 
@@ -242,4 +242,4 @@ For the worked problem, if \(\mu_s=0.01\), can the disk roll without slipping?
 
 For any rolling-body problem with several applied forces or couples:
 
-**FBD → \(\sum F=ma_G\) → \(\sum M_G=I_G\alpha\) → \(a_G=R\alpha\) → solve friction → verify \(|f_s|\leq\mu_sN\) → energy cross-check.**
+**FBD → $\sum F=ma_G$ → $\sum M_G=I_G\alpha$ → $a_G=R\alpha$ → solve friction → verify $|f_s|\leq\mu_sN$ → energy cross-check.**
