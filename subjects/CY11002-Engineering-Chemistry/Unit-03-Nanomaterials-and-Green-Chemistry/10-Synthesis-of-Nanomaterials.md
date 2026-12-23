@@ -74,7 +74,7 @@ A soluble precursor reacts with a precipitating agent to form an insoluble solid
 
 General representation:
 
-$$A^{n+}(aq)+B^{m-}(aq)\\rightarrow A_xB_y(s)$$
+$$A^{n+}(aq)+B^{m-}(aq)\rightarrow A_xB_y(s)$$
 
 The actual stoichiometry depends on the ions and product. Nucleation and growth conditions influence particle size.
 
