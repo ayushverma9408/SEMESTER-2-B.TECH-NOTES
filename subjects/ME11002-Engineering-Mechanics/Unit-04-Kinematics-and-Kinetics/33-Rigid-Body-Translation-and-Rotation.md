@@ -15,7 +15,7 @@ A rigid body can undergo:
 
 In pure translation, every point has the same velocity and acceleration at a given instant:
 
-$$\\mathbf v_A=\\mathbf v_B,\\qquad \\mathbf a_A=\\mathbf a_B$$
+$$\mathbf v_A=\mathbf v_B,\qquad \mathbf a_A=\mathbf a_B$$
 
 The path may be straight or curved. Curvilinear translation does not mean that the body rotates; its orientation remains unchanged.
 
@@ -25,33 +25,33 @@ The path may be straight or curved. Curvilinear translation does not mean that t
 
 For a body rotating about a fixed axis, each point not on the axis moves in a circle centred on the axis.
 
-Angular displacement is $\\theta$ (radians), angular velocity is:
+Angular displacement is $\theta$ (radians), angular velocity is:
 
-$$\\omega=\\frac{d\\theta}{dt}$$
+$$\omega=\frac{d\theta}{dt}$$
 
 and angular acceleration is:
 
-$$\\alpha=\\frac{d\\omega}{dt}=\\frac{d^2\\theta}{dt^2}$$
+$$\alpha=\frac{d\omega}{dt}=\frac{d^2\theta}{dt^2}$$
 
 For constant angular acceleration:
 
-$$\\omega=\\omega_0+\\alpha t$$
+$$\omega=\omega_0+\alpha t$$
 
-$$\\theta=\\theta_0+\\omega_0t+\\frac12\\alpha t^2$$
+$$\theta=\theta_0+\omega_0t+\frac12\alpha t^2$$
 
-$$\\omega^2=\\omega_0^2+2\\alpha(\\theta-\\theta_0)$$
+$$\omega^2=\omega_0^2+2\alpha(\theta-\theta_0)$$
 
-Here $\\omega_0$ and $\\theta_0$ are initial angular velocity and angular position.
+Here $\omega_0$ and $\theta_0$ are initial angular velocity and angular position.
 
 ## 4. Linear and angular quantities
 
 For a point at perpendicular distance $r$ from a fixed rotation axis:
 
-$$s=r\\theta,\\qquad v=r\\omega,\\qquad a_t=r\\alpha$$
+$$s=r\theta,\qquad v=r\omega,\qquad a_t=r\alpha$$
 
 The normal (centripetal) acceleration is:
 
-$$a_n=r\\omega^2=\\frac{v^2}{r}$$
+$$a_n=r\omega^2=\frac{v^2}{r}$$
 
 - $a_t$ changes the speed.
 - $a_n$ changes the direction of velocity and points toward the axis.
@@ -64,17 +64,17 @@ A wheel starts from rest and has constant angular acceleration $3$ rad/s² for 4
 
 **Step 1: Final angular speed**
 
-$$\\omega=0+3(4)=12\\text{ rad/s}$$
+$$\omega=0+3(4)=12\text{ rad/s}$$
 
 **Step 2: Angular displacement**
 
-$$\\Delta\\theta=0+\\frac12(3)(4^2)=24\\text{ rad}$$
+$$\Delta\theta=0+\frac12(3)(4^2)=24\text{ rad}$$
 
 **Step 3: Point speed**
 
-$$v=r\\omega=0.25(12)=3\\text{ m/s}$$
+$$v=r\omega=0.25(12)=3\text{ m/s}$$
 
-**Answer:** $\\omega=12$ rad/s, $\\Delta\\theta=24$ rad and $v=3$ m/s.
+**Answer:** $\omega=12$ rad/s, $\Delta\theta=24$ rad and $v=3$ m/s.
 
 ## 6. General plane motion
 
@@ -82,9 +82,9 @@ A body in general plane motion translates and rotates simultaneously. The veloci
 
 For two points A and B fixed in the same rigid body:
 
-$$\\mathbf v_B=\\mathbf v_A+\\boldsymbol\\omega\\times\\mathbf r_{B/A}$$
+$$\mathbf v_B=\mathbf v_A+\boldsymbol\omega\times\mathbf r_{B/A}$$
 
-where $\\mathbf r_{B/A}$ is the position vector from A to B, and $\\boldsymbol\\omega$ is angular velocity.
+where $\mathbf r_{B/A}$ is the position vector from A to B, and $\boldsymbol\omega$ is angular velocity.
 
 This relation is developed and applied in Lessons 35–36.
 
@@ -101,7 +101,7 @@ Do not call rolling pure translation: the orientation of the disc changes.
 
 ## 8. Common exam traps
 
-1. Mixing degrees and radians in $s=r\\theta$.
+1. Mixing degrees and radians in $s=r\theta$.
 2. Treating angular speed as linear speed; they have different units.
 3. Calling every curved path rotation. A body may curve while maintaining fixed orientation.
 4. Forgetting that normal acceleration exists even when angular speed is constant.
@@ -111,11 +111,11 @@ Do not call rolling pure translation: the orientation of the disc changes.
 
 **A.** A wheel rotates at 8 rad/s. Find the speed of a point 0.3 m from its axis.
 
-Solution: $v=r\\omega=0.3(8)=2.4$ m/s.
+Solution: $v=r\omega=0.3(8)=2.4$ m/s.
 
 **B.** A fan accelerates uniformly from 5 to 17 rad/s in 4 s. Find angular acceleration.
 
-Solution: $\\alpha=(17-5)/4=3$ rad/s².
+Solution: $\alpha=(17-5)/4=3$ rad/s².
 
 **C.** Can a rigid body translate along a circular path without rotating?
 
