@@ -199,7 +199,7 @@ The values are rounded to three significant figures.
 
 If the circular hole is moved from $(50,60)$ to $(50,40)$ mm without changing its radius, which centroid coordinate changes?
 
-**Answer:** Both $\bar{x}$ and $\bar{y}$ remain affected by the hole's location; $\bar{y}$ changes because the hole's vertical first moment changes, while $\bar{x}$ does not change because its x-coordinate remains 50 mm.
+**Answer:** Only $\bar{y}$ changes. The hole's x-coordinate remains 50 mm, so its contribution to the x-coordinate first moment is unchanged; its y-coordinate changes from 60 mm to 40 mm, so the vertical first moment and $\bar{y}$ change.
 
 ### Problem B
 
