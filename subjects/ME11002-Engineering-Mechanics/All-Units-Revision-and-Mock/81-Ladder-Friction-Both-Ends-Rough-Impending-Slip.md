@@ -108,13 +108,13 @@ $$
 Simplifying:
 
 $$
-7\\mu^2+40\\mu-21=0.
+9\\mu^2+40\\mu-21=0.
 $$
 
 The physically meaningful positive root is
 
 $$
-\\boxed{\\mu=\\frac{-20+\\sqrt{589}}{7}\\approx0.4744}.
+\\boxed{\\mu=\\frac{-20+\\sqrt{589}}{9}\\approx0.4744}.
 $$
 
 ## 6. Step 4 — calculate the contact reactions
