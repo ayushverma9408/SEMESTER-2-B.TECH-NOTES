@@ -128,7 +128,7 @@ These three equations do not guarantee stability if the support geometry is unsu
 2. A 3 m beam carries a 4 kN point load at its centre and a 1 kN/m UDL over its full length. Find reactions.
 3. A belt wraps 120° around a drum with $\mu=0.3$. If slack tension is 250 N, find limiting tight tension.
 
-**Answers:** 1. Use $P(\cos20^\circ+0.2\sin20^\circ)=100$; 2. $R_A=R_B=3.5$ kN; 3. $T_1=250e^{0.3(2\pi/3)}\approx477.4$ N.
+**Answers:** 1. Use $P(\cos20^\circ+0.2\sin20^\circ)=100$; 2. $R_A=R_B=3.5$ kN; 3. $T_1=250e^{0.3(2\pi/3)}\approx468.6$ N.
 
 ---
 **Next:** Lesson 54 combines truss analysis and virtual work.
