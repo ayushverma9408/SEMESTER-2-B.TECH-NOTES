@@ -22,7 +22,7 @@ Find:
 
 ### Rectangle
 
-$$W_1=2(8)=16\\text{ kN},$$
+$$W_1=2(8)=16\text{ kN},$$
 
 acting at the midpoint, x=4 m.
 
@@ -30,31 +30,31 @@ acting at the midpoint, x=4 m.
 
 The additional triangular intensity rises from 0 to 4 kN/m:
 
-$$W_2=\\frac12(8)(4)=16\\text{ kN}.$$
+$$W_2=\frac12(8)(4)=16\text{ kN}.$$
 
 Its centroid is two-thirds of the span from A:
 
-$$x_2=\\frac23(8)=\\frac{16}{3}\\text{ m}.$$
+$$x_2=\frac23(8)=\frac{16}{3}\text{ m}.$$
 
 The total distributed load is 32 kN. Its moment about A is
 
-$$16(4)+16\\left(\\frac{16}{3}\\right)=\\frac{448}{3}\\text{ kN m}.$$
+$$16(4)+16\left(\frac{16}{3}\right)=\frac{448}{3}\text{ kN m}.$$
 
 ## 4. Support reactions
 
 Vertical equilibrium:
 
-$$A_y+B_y=32+10=42\\text{ kN}. \\tag{1}$$
+$$A_y+B_y=32+10=42\text{ kN}. \tag{1}$$
 
 Moments about A:
 
-$$8B_y-16(4)-16\\left(\\frac{16}{3}\\right)-10(2)=0.$$
+$$8B_y-16(4)-16\left(\frac{16}{3}\right)-10(2)=0.$$
 
 Therefore,
 
-$$B_y=\\frac{127}{6}=21.167\\text{ kN},$$
+$$B_y=\frac{127}{6}=21.167\text{ kN},$$
 
-$$A_y=42-21.167=20.833\\text{ kN}.$$
+$$A_y=42-21.167=20.833\text{ kN}.$$
 
 Both reactions are upward.
 
@@ -71,7 +71,7 @@ Using the left segment,
 
 $$V(4)=A_y-10-12.$$
 
-$$\\boxed{V(4)=-1.167\\text{ kN}.}$$
+$$\boxed{V(4)=-1.167\text{ kN}.}$$
 
 The negative sign indicates that the internal shear acts opposite to the chosen positive face convention.
 
@@ -83,9 +83,9 @@ The partial triangle resultant is 4 kN. Its centroid is two-thirds of 4 m from A
 
 Taking moments of the left segment about the cut:
 
-$$M(4)=20.833(4)-10(2)-8(2)-4\\left(\\frac43\\right).$$
+$$M(4)=20.833(4)-10(2)-8(2)-4\left(\frac43\right).$$
 
-$$\\boxed{M(4)=42.0\\text{ kN m}.}$$
+$$\boxed{M(4)=42.0\text{ kN m}.}$$
 
 This is a positive sagging moment under the adopted convention.
 
@@ -93,13 +93,13 @@ This is a positive sagging moment under the adopted convention.
 
 The total upward reaction is
 
-$$20.833+21.167=42\\text{ kN},$$
+$$20.833+21.167=42\text{ kN},$$
 
 equal to the total downward load.
 
 The moment equation about A is also satisfied:
 
-$$21.167(8)\\approx16(4)+16(5.333)+10(2).$$
+$$21.167(8)\approx16(4)+16(5.333)+10(2).$$
 
 Small differences are due to rounding.
 
@@ -117,7 +117,7 @@ $$A_y+B_y=24.$$
 
 $$6B_y=6(3)+12(4)+6(2)=78.$$
 
-$$\\boxed{B_y=13\\text{ kN},\\quad A_y=11\\text{ kN}.}$$
+$$\boxed{B_y=13\text{ kN},\quad A_y=11\text{ kN}.}$$
 
 ## 9. Exam traps
 
