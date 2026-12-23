@@ -23,7 +23,7 @@ Find:
 
 ## 3. Step 1 — replace the UDL by its resultant
 
-A UDL of intensity \(w\) over length \(L\) has resultant
+A UDL of intensity $w$ over length $L$ has resultant
 
 $$
 W=wL.
@@ -37,11 +37,11 @@ $$
 
 It acts at the midpoint of the loaded length, 4 m from A.
 
-The beam also carries the 12 kN point load at \(x=6\) m.
+The beam also carries the 12 kN point load at $x=6$ m.
 
 ## 4. Step 2 — calculate support reactions
 
-Let vertical reactions be \(R_A\) and \(R_B\).
+Let vertical reactions be $R_A$ and $R_B$.
 
 Vertical equilibrium:
 
@@ -71,11 +71,11 @@ $$
 \boxed{R_A=19\text{ kN}}.
 $$
 
-Check: \(19+25=44\) kN, equal to the total downward load.
+Check: $19+25=44$ kN, equal to the total downward load.
 
 ## 5. Step 3 — construct the shear-force function
 
-For a section at distance x from A, before the point load (\(0\leq x<6\)):
+For a section at distance x from A, before the point load ($0\leq x<6$):
 
 $$
 V(x)=R_A-wx=19-4x\text{ kN}.
@@ -93,13 +93,13 @@ $$
 V(6^+)=-5-12=-17\text{ kN}.
 $$
 
-For \(6<x\leq8\):
+For $6<x\leq8$:
 
 $$
 V(x)=19-4x-12=7-4x.
 $$
 
-At \(8^-\):
+At $8^-$:
 
 $$
 V(8^-)=-25\text{ kN}.
@@ -109,7 +109,7 @@ The upward reaction at B then jumps the shear from -25 kN to zero.
 
 ## 6. Step 4 — bending-moment function
 
-For \(0\leq x\leq6\):
+For $0\leq x\leq6$:
 
 $$
 M(x)=R_Ax-\frac{wx^2}{2}
@@ -123,13 +123,13 @@ M(6)=19(6)-2(6)^2
 =42\text{ kN m}.
 $$
 
-For \(6\leq x\leq8\), include the point load:
+For $6\leq x\leq8$, include the point load:
 
 $$
 M(x)=19x-2x^2-12(x-6).
 $$
 
-At B, \(M(8)=0\), as required for a simple support.
+At B, $M(8)=0$, as required for a simple support.
 
 ## 7. Step 5 — locate maximum bending moment
 
@@ -145,7 +145,7 @@ $$
 \boxed{x=4.75\text{ m from A}}.
 $$
 
-After the point load, shear is negative throughout the remaining span. Thus the bending moment decreases after \(x=4.75\) m.
+After the point load, shear is negative throughout the remaining span. Thus the bending moment decreases after $x=4.75$ m.
 
 At the zero-shear point:
 
@@ -164,9 +164,9 @@ $$
 | Position | Shear force |
 |---|---:|
 | A just right | +19 kN |
-| \(x=4.75\) m | 0 |
-| \(x=6^-\) m | -5 kN |
-| \(x=6^+\) m | -17 kN |
+| $x=4.75$ m | 0 |
+| $x=6^-$ m | -5 kN |
+| $x=6^+$ m | -17 kN |
 | B just left | -25 kN |
 | B just right | 0 |
 
@@ -185,9 +185,9 @@ The shear diagram is linear between concentrated loads because the UDL has const
 
 ### Problem A
 
-For the same beam, move the 12 kN point load to \(x=3\) m. Find the reactions.
+For the same beam, move the 12 kN point load to $x=3$ m. Find the reactions.
 
-**Answer check:** \(R_A=23.5\) kN and \(R_B=20.5\) kN.
+**Answer check:** $R_A=23.5$ kN and $R_B=20.5$ kN.
 
 ### Problem B
 
@@ -199,7 +199,7 @@ Why is the bending-moment diagram continuous at the point load even though the s
 
 What is the relationship between load intensity, shear and bending moment?
 
-**Answer:** With the usual beam sign convention, \(dV/dx=-w\) and \(dM/dx=V\).
+**Answer:** With the usual beam sign convention, $dV/dx=-w$ and $dM/dx=V$.
 
 ## 11. Exam sequence
 
