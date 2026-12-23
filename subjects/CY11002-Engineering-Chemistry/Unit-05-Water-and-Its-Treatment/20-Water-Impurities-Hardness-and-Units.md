@@ -54,13 +54,13 @@ Hardness is commonly expressed as an equivalent concentration of calcium carbona
 
 Temporary hardness is mainly due to dissolved bicarbonates of calcium and magnesium:
 
-$$Ca(HCO_3)_2,\\quad Mg(HCO_3)_2$$
+$$Ca(HCO_3)_2,\quad Mg(HCO_3)_2$$
 
 It can be substantially removed by boiling because bicarbonates decompose and form less soluble products.
 
 For calcium bicarbonate, a simplified reaction is:
 
-$$Ca(HCO_3)_2\\xrightarrow{heat}CaCO_3\\downarrow+CO_2\\uparrow+H_2O$$
+$$Ca(HCO_3)_2\xrightarrow{heat}CaCO_3\downarrow+CO_2\uparrow+H_2O$$
 
 The precipitated calcium carbonate can be separated.
 
@@ -68,7 +68,7 @@ The precipitated calcium carbonate can be separated.
 
 Permanent hardness is mainly associated with calcium and magnesium chlorides and sulphates, for example:
 
-$$CaCl_2,\\quad MgCl_2,\\quad CaSO_4,\\quad MgSO_4$$
+$$CaCl_2,\quad MgCl_2,\quad CaSO_4,\quad MgSO_4$$
 
 It is not removed simply by ordinary boiling. Methods such as ion exchange or suitable chemical softening are used.
 
@@ -76,7 +76,7 @@ It is not removed simply by ordinary boiling. Methods such as ion exchange or su
 
 Total hardness is the sum of temporary and permanent hardness:
 
-$$\\text{Total hardness}=\\text{Temporary hardness}+\\text{Permanent hardness}$$
+$$\text{Total hardness}=\text{Temporary hardness}+\text{Permanent hardness}$$
 
 ## 5. Units of hardness
 
@@ -84,9 +84,9 @@ Hardness is commonly reported as mg/L or ppm as \(CaCO_3\).
 
 For dilute aqueous solutions:
 
-$$1\\text{ mg/L}\\approx1\\text{ ppm}$$
+$$1\text{ mg/L}\approx1\text{ ppm}$$
 
-This approximation is commonly used because the density of dilute water is close to \(1\\text{ kg/L}\).
+This approximation is commonly used because the density of dilute water is close to \(1\text{ kg/L}\).
 
 Other units sometimes used:
 - milliequivalents per litre (meq/L),
@@ -102,31 +102,31 @@ Different salts have different formula masses and valencies. Expressing their co
 
 For a dissolved salt:
 
-$$\\text{CaCO}_3\\text{ equivalent (mg/L)}=\\text{Concentration of salt (mg/L)}\\times\\frac{50}{\\text{Equivalent weight of salt}}$$
+$$\text{CaCO}_3\text{ equivalent (mg/L)}=\text{Concentration of salt (mg/L)}\times\frac{50}{\text{Equivalent weight of salt}}$$
 
 The equivalent weight is:
 
-$$\\text{Equivalent weight}=\\frac{\\text{Molecular mass}}{\\text{Total positive or negative charge per formula unit}}$$
+$$\text{Equivalent weight}=\frac{\text{Molecular mass}}{\text{Total positive or negative charge per formula unit}}$$
 
 For common calcium and magnesium salts, the valency factor is 2, so:
 
-$$\\text{CaCO}_3\\text{ equivalent}=\\text{Salt concentration}\\times\\frac{100}{\\text{Molecular mass of salt}}$$
+$$\text{CaCO}_3\text{ equivalent}=\text{Salt concentration}\times\frac{100}{\text{Molecular mass of salt}}$$
 
 This simplified form assumes the salt formula and ionic charge are correctly identified.
 
 ## 7. Solved example — calcium hardness
 
-A water sample contains 100 mg/L of calcium chloride, \(CaCl_2\). Calculate its hardness as \(CaCO_3\) equivalent. Use molecular masses: \(CaCl_2=111\\) and \(CaCO_3=100\\) g/mol.
+A water sample contains 100 mg/L of calcium chloride, \(CaCl_2\). Calculate its hardness as \(CaCO_3\) equivalent. Use molecular masses: \(CaCl_2=111\) and \(CaCO_3=100\) g/mol.
 
 For calcium chloride, equivalent weight is:
 
-$$\\frac{111}{2}=55.5$$
+$$\frac{111}{2}=55.5$$
 
 Therefore:
 
-$$\\text{Hardness}=100\\times\\frac{50}{55.5}$$
+$$\text{Hardness}=100\times\frac{50}{55.5}$$
 
-$$\\text{Hardness}\\approx90.1\\text{ mg/L as }CaCO_3$$
+$$\text{Hardness}\approx90.1\text{ mg/L as }CaCO_3$$
 
 ## 8. Solved example — total hardness
 
@@ -138,17 +138,17 @@ Calculate total hardness as \(CaCO_3\).
 
 For calcium sulphate:
 
-$$80\\times\\frac{100}{136}=58.82\\text{ mg/L}$$
+$$80\times\frac{100}{136}=58.82\text{ mg/L}$$
 
 For magnesium chloride:
 
-$$60\\times\\frac{100}{95}=63.16\\text{ mg/L}$$
+$$60\times\frac{100}{95}=63.16\text{ mg/L}$$
 
 Total hardness:
 
-$$58.82+63.16=121.98\\text{ mg/L as }CaCO_3$$
+$$58.82+63.16=121.98\text{ mg/L as }CaCO_3$$
 
-**Answer:** approximately \(122\\text{ mg/L as }CaCO_3\).
+**Answer:** approximately \(122\text{ mg/L as }CaCO_3\).
 
 ## 9. Hardness and soap
 
@@ -171,7 +171,7 @@ Temporary hardness is mainly due to bicarbonates and can be reduced by boiling. 
 It provides a common equivalent basis so contributions from different calcium and magnesium salts can be added.
 
 **Q4. State the approximate relation between mg/L and ppm for dilute water. (1 mark)**  
-\(1\\text{ mg/L}\\approx1\\text{ ppm}\).
+\(1\text{ mg/L}\approx1\text{ ppm}\).
 
 ## 11. Practice
 
@@ -186,7 +186,7 @@ It provides a common equivalent basis so contributions from different calcium an
 2. Calcium and magnesium bicarbonates.
 3. No.
 4. Approximately 75 ppm.
-5. \(50\\times100/120=41.67\\text{ mg/L as }CaCO_3\).
+5. \(50\times100/120=41.67\text{ mg/L as }CaCO_3\).
 
 ## 12. One-minute revision
 
