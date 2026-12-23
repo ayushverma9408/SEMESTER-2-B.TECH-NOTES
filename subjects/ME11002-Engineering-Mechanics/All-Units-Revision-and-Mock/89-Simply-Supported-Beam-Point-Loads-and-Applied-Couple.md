@@ -18,59 +18,59 @@ Take upward forces as positive and anticlockwise moments as positive.
 
 ## 3. Step 1 — vertical equilibrium
 
-Let the reactions be \(A_y\) and \(B_y\).
+Let the reactions be $A_y$ and $B_y$.
 
-\[
+$
 A_y+B_y-12-6=0
-\]
+$
 
-\[
+$
 A_y+B_y=18\text{ kN}.
 \tag{1}
-\]
+$
 
-There is no horizontal load, so \(A_x=0\).
+There is no horizontal load, so $A_x=0$.
 
 ## 4. Step 2 — moments about A
 
 The 12 kN force creates a clockwise moment, as does the 6 kN force. The applied clockwise couple is negative:
 
-\[
+$
 8B_y-12(2)-6(6)-10=0.
-\]
+$
 
-\[
+$
 8B_y=12+36+10=58.
-\]
+$
 
-\[
+$
 \boxed{B_y=7.25\text{ kN upward}}.
-\]
+$
 
 From equation (1),
 
-\[
+$
 A_y=18-7.25.
-\]
+$
 
-\[
+$
 \boxed{A_y=10.75\text{ kN upward}}.
-\]
+$
 
 ## 5. Step 3 — check by taking moments about B
 
 Anticlockwise positive about B:
 
-- the 12 kN load is 6 m to the left, giving \(+72\) kN m;
-- the 6 kN load is 2 m to the left, giving \(+12\) kN m;
-- the clockwise couple gives \(-10\) kN m;
-- the reaction at A is 8 m to the left and upward, giving \(-8A_y\).
+- the 12 kN load is 6 m to the left, giving $+72$ kN m;
+- the 6 kN load is 2 m to the left, giving $+12$ kN m;
+- the clockwise couple gives $-10$ kN m;
+- the reaction at A is 8 m to the left and upward, giving $-8A_y$.
 
 Thus,
 
-\[
+$
 72+12-10-8(10.75)=0.
-\]
+$
 
 The equation balances.
 
@@ -89,19 +89,19 @@ Find the vertical support reactions.
 
 **Answer check:**
 
-\[
+$
 A_y+B_y=13\text{ kN}.
-\]
+$
 
 Taking moments about A:
 
-\[
+$
 6B_y-8(1)-5(4)+6=0.
-\]
+$
 
-\[
+$
 \boxed{B_y=3.67\text{ kN},\qquad A_y=9.33\text{ kN}}.
-\]
+$
 
 ## 8. Exam workflow
 
