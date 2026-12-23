@@ -20,17 +20,17 @@ Remember the electron rule:
 
 Example:
 
-$$Zn\\rightarrow Zn^{2+}+2e^-$$
+$$Zn\rightarrow Zn^{2+}+2e^-$$
 
 Zinc loses two electrons, so zinc is oxidised.
 
-$$Cu^{2+}+2e^-\\rightarrow Cu$$
+$$Cu^{2+}+2e^-\rightarrow Cu$$
 
 Copper ions gain two electrons, so copper ions are reduced.
 
 Adding the two half-reactions:
 
-$$Zn+Cu^{2+}\\rightarrow Zn^{2+}+Cu$$
+$$Zn+Cu^{2+}\rightarrow Zn^{2+}+Cu$$
 
 Oxidation and reduction always occur together: electrons lost by one species are gained by another.
 
@@ -87,7 +87,7 @@ This can create a potential difference at the metal-solution interface. The resu
 
 For the half-reaction:
 
-$$M^{n+}+ne^-\\rightleftharpoons M$$
+$$M^{n+}+ne^-\rightleftharpoons M$$
 
 the electrode potential describes the tendency of the half-cell to undergo reduction under specified conditions.
 
@@ -95,7 +95,7 @@ A single electrode potential cannot be measured in isolation. It is measured rel
 
 ## 7. Standard electrode potential
 
-The **standard electrode potential**, \(E^\\circ\), is the electrode potential measured relative to the standard hydrogen electrode under standard conditions.
+The **standard electrode potential**, \(E^\circ\), is the electrode potential measured relative to the standard hydrogen electrode under standard conditions.
 
 For the usual aqueous convention, standard conditions include:
 - dissolved species with unit activity (often approximated as 1 mol L\(^{-1}\)),
@@ -111,7 +111,7 @@ A more positive standard reduction potential means a greater tendency for that h
 
 The standard hydrogen electrode is the primary reference electrode assigned:
 
-$$E^\\circ_{SHE}=0.000\\text{ V}$$
+$$E^\circ_{SHE}=0.000\text{ V}$$
 
 It consists of:
 - a platinum electrode coated with platinum black,
@@ -121,7 +121,7 @@ It consists of:
 
 Its half-reaction is:
 
-$$2H^++2e^-\\rightleftharpoons H_2(g)$$
+$$2H^++2e^-\rightleftharpoons H_2(g)$$
 
 The platinum provides a conducting surface; it is not consumed in the overall half-reaction.
 
@@ -129,9 +129,9 @@ The platinum provides a conducting surface; it is not consumed in the overall ha
 
 Consider:
 
-$$Zn^{2+}+2e^-\\rightarrow Zn\\qquad E^\\circ=-0.76\\text{ V}$$
+$$Zn^{2+}+2e^-\rightarrow Zn\qquad E^\circ=-0.76\text{ V}$$
 
-$$Cu^{2+}+2e^-\\rightarrow Cu\\qquad E^\\circ=+0.34\\text{ V}$$
+$$Cu^{2+}+2e^-\rightarrow Cu\qquad E^\circ=+0.34\text{ V}$$
 
 The copper half-reaction has the more positive reduction potential, so it is the cathode in a spontaneous galvanic cell. Zinc is oxidised at the anode.
 
@@ -156,7 +156,7 @@ Platinum provides an inert conducting surface for electron transfer and hydrogen
 
 ## 11. Practice
 
-1. Identify oxidation in \(Fe^{2+}\\rightarrow Fe^{3+}+e^-\).
+1. Identify oxidation in \(Fe^{2+}\rightarrow Fe^{3+}+e^-\).
 2. Where does reduction occur?
 3. What is the assigned standard potential of SHE?
 4. In a galvanic cell, which electrode is negative?
@@ -171,4 +171,4 @@ Platinum provides an inert conducting surface for electron transfer and hydrogen
 - Galvanic cell: anode negative, cathode positive.
 - Electrolytic cell: anode positive, cathode negative.
 - Standard reduction potentials are measured relative to SHE.
-- \(E^\\circ_{SHE}=0\\) V.
+- \(E^\circ_{SHE}=0\) V.
