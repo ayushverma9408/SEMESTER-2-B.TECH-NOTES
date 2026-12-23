@@ -242,3 +242,15 @@ This batch develops pin-supported rigid-body equilibrium, rolling-spool dynamics
 | 92 | [Integrated Engineering Mechanics Mock: Beam, Massive Pulley and Oblique Impact](All-Units-Revision-and-Mock/92-Integrated-Mechanics-Mock-Beams-Pulley-Impact.md) |
 
 This set extends beam equilibrium to applied couples, derives unequal tensions in massive-pulley systems, and separates normal and tangential components in oblique impact. Lesson 92 combines the three themes in a 40-mark mock paper.
+
+
+## Advanced Multi-Step Problem Set — Lessons 93–96
+
+| Lesson | Topic |
+|---|---|
+| 93 | [Overhanging Beam: Combined Loading, Shear and Bending Moment](All-Units-Revision-and-Mock/93-Overhanging-Beam-Combined-Loading-Shear-Moment.md) |
+| 94 | [Sliding Rod Between Perpendicular Walls: Constraint Kinematics](All-Units-Revision-and-Mock/94-Sliding-Rod-Perpendicular-Walls-Constraint-Kinematics.md) |
+| 95 | [Rolling Cylinder with an Applied Force: Dynamics, Energy and Friction](All-Units-Revision-and-Mock/95-Rolling-Cylinder-Applied-Force-Work-Energy-Friction.md) |
+| 96 | [Integrated Engineering Mechanics Mock: Beam, Sliding Rod and Rolling Cylinder](All-Units-Revision-and-Mock/96-Integrated-Mechanics-Mock-Beam-Sliding-Rod-Rolling.md) |
+
+This batch develops discontinuities in shear and bending-moment diagrams, second-derivative constraints for a sliding rigid rod, and rolling-cylinder dynamics checked independently using work-energy. Lesson 96 combines the three themes in a 40-mark practice mock. All problems are original.
