@@ -130,7 +130,7 @@ Horizontal first moment:
 $$\sum A_ix_i=6000(50)-100\pi(70)$$
 
 $$\bar x=\frac{300000-7000\pi}{6000-100\pi}
-\approx49.64\text{ mm}$$
+\approx48.895\text{ mm}$$
 
 Both regions are symmetric about $y=30$ mm, so:
 
@@ -138,7 +138,7 @@ $$\boxed{\bar y=30\text{ mm}}$$
 
 Thus:
 
-$$\boxed{(\bar x,\bar y)\approx(49.64,30)\text{ mm}}$$
+$$\boxed{(\bar x,\bar y)\approx(48.895,30)\text{ mm}}$$
 
 ## Q7. Pappus theorem
 
@@ -233,7 +233,7 @@ $$I_{G1}=\frac{100(20)^3}{12}
 $$d_1=31.818-10=21.818\text{ mm}$$
 
 $$I_1=66,666.67+2000(21.818)^2
-\approx1,019,504\text{ mm}^4$$
+\approx1,018,733\text{ mm}^4$$
 
 Upper rectangle:
 
@@ -249,9 +249,9 @@ Add:
 
 $$I_x=I_1+I_2$$
 
-$$\boxed{I_x\approx2.533\times10^6\text{ mm}^4}$$
+$$\boxed{I_x\approx2.5321\times10^6\text{ mm}^4}$$
 
-The displayed value is rounded; using the exact centroid $140000/4400$ gives approximately $2.533\times10^6$ mm⁴.
+The displayed value is rounded; using the exact centroid $140000/4400$ gives approximately $2.5321\times10^6$ mm⁴.
 
 ---
 
