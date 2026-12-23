@@ -117,7 +117,7 @@ Tight-side tension:
 
 $$T_1=80e^{0.30(5\pi/6)}$$
 
-$$T_1\approx175.1\text{ N}$$
+$T_1\approx175.5\text{ N}$
 
 Tension difference:
 
