@@ -121,6 +121,18 @@ These original, multi-stage problems extend the integrated revision sequence. Th
 | 59 | [T-Section Centroid and Moment of Inertia Challenge](All-Units-Revision-and-Mock/59-T-Section-Centroid-and-Moment-of-Inertia-Challenge.md) |
 | 60 | [Rolling Cylinder Incline Kinetics Challenge](All-Units-Revision-and-Mock/60-Rolling-Cylinder-Incline-Kinetics-Challenge.md) |
 
+
+## Advanced Multi-Step Problem Set — Lessons 61–64
+
+| Lesson | Topic |
+|---|---|
+| 61 | [Two-Block Friction and Impending Slip Challenge](All-Units-Revision-and-Mock/61-Two-Block-Friction-and-Impending-Slip-Challenge.md) |
+| 62 | [Method of Sections: Truss Cut and Moment Strategy](All-Units-Revision-and-Mock/62-Method-of-Sections-Truss-Cut-and-Moment-Strategy.md) |
+| 63 | [Composite Area with Triangular Cut-out: Centroid and MOI](All-Units-Revision-and-Mock/63-Composite-Rectangle-Triangular-Cutout-Centroid-and-MOI.md) |
+| 64 | [Slender-Rod Rotation: Angular Acceleration, Energy and Pin Reactions](All-Units-Revision-and-Mock/64-Slender-Rod-Rotation-Pin-Reactions-Energy.md) |
+
+These lessons extend the original problem-solving sequence through slip-condition testing, truss section selection, signed-area calculations and rigid-body rotational dynamics.
+
 ## Problem-solving standard
 
 Mechanics questions in this repository should train reasoning, not just formula substitution. Lessons use original, challenging problems inspired by classical engineering-mechanics problem-solving methods, with emphasis on:
