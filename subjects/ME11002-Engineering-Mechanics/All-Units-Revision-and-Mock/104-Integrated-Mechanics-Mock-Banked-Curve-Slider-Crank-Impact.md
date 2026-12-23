@@ -20,17 +20,17 @@ Find the design speed (no friction) and the maximum speed before outward slippin
 
 At design speed, friction is zero:
 
-$$v_0=\\sqrt{rg\\tan\\theta}.$$
+$$v_0=\sqrt{rg\tan\theta}.$$
 
-$$v_0=\\sqrt{50(9.81)\\tan15^\\circ}.$$
+$$v_0=\sqrt{50(9.81)\tan15^\circ}.$$
 
-$$\\boxed{v_0\\approx11.46\\text{ m/s}.}$$
+$$\boxed{v_0\approx11.46\text{ m/s}.}$$
 
 At maximum speed, friction acts down the bank:
 
-$$v_{max}=\\sqrt{rg\\frac{\\sin\\theta+\\mu\\cos\\theta}{\\cos\\theta-\\mu\\sin\\theta}}.$$
+$$v_{max}=\sqrt{rg\frac{\sin\theta+\mu\cos\theta}{\cos\theta-\mu\sin\theta}}.$$
 
-$$\\boxed{v_{max}\\approx15.57\\text{ m/s}.}$$
+$$\boxed{v_{max}\approx15.57\text{ m/s}.}$$
 
 ## 3. Question 2 — slider-crank kinematics (14 marks)
 
@@ -42,29 +42,29 @@ Find slider velocity and acceleration.
 
 Slider position:
 
-$$x=r\\cos\\theta+\\sqrt{l^2-r^2\\sin^2\\theta}.$$
+$$x=r\cos\theta+\sqrt{l^2-r^2\sin^2\theta}.$$
 
 Differentiate:
 
-$$v_B=\\frac{dx}{d\\theta}\\omega.$$
+$$v_B=\frac{dx}{d\theta}\omega.$$
 
 At the given instant,
 
-$$\\frac{dx}{d\\theta}\\approx-0.09769\\text{ m/rad}.$$
+$$\frac{dx}{d\theta}\approx-0.09769\text{ m/rad}.$$
 
 Thus,
 
-$$\\boxed{v_B\\approx-0.977\\text{ m/s}.}$$
+$$\boxed{v_B\approx-0.977\text{ m/s}.}$$
 
 For acceleration:
 
-$$a_B=\\frac{d^2x}{d\\theta^2}\\omega^2+\\frac{dx}{d\\theta}\\alpha.$$
+$$a_B=\frac{d^2x}{d\theta^2}\omega^2+\frac{dx}{d\theta}\alpha.$$
 
 Using d²x/dθ²≈−0.03751 m/rad²,
 
 $$a_B=(-0.03751)(100)+(-0.09769)(4).$$
 
-$$\\boxed{a_B\\approx-4.142\\text{ m/s}^2.}$$
+$$\boxed{a_B\approx-4.142\text{ m/s}^2.}$$
 
 Both velocity and acceleration are directed left at this instant.
 
@@ -76,25 +76,25 @@ A 0.020 kg projectile embeds in a stationary 2.00 kg suspended block. The combin
 
 First use energy for the upward swing:
 
-$$V=\\sqrt{2gh}=\\sqrt{2(9.81)(0.10)}.$$
+$$V=\sqrt{2gh}=\sqrt{2(9.81)(0.10)}.$$
 
-$$V\\approx1.401\\text{ m/s}.$$
+$$V\approx1.401\text{ m/s}.$$
 
 Then use momentum during impact:
 
 $$mu=(M+m)V.$$
 
-$$u=\\frac{2.020}{0.020}(1.401).$$
+$$u=\frac{2.020}{0.020}(1.401).$$
 
-$$\\boxed{u\\approx141.5\\text{ m/s}.}$$
+$$\boxed{u\approx141.5\text{ m/s}.}$$
 
 Initial projectile kinetic energy is approximately 200.2 J. Post-impact kinetic energy is
 
-$$T_2=(M+m)gh\\approx1.982\\text{ J}.$$
+$$T_2=(M+m)gh\approx1.982\text{ J}.$$
 
 Therefore,
 
-$$\\boxed{\\Delta T\\approx198.2\\text{ J}.}$$
+$$\boxed{\Delta T\approx198.2\text{ J}.}$$
 
 ## 5. Question 4 — conceptual checks (4 marks)
 
