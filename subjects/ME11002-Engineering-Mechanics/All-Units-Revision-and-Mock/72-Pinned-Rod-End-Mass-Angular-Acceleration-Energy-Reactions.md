@@ -13,7 +13,7 @@ We will calculate the reactions at two distinct instants:
 
 ## 2. Worked problem
 
-A uniform slender rod of length \(L=2\) m and mass 8 kg is pinned at one end O. A 4 kg particle is fixed to the rod at its free end. The system is released from rest from the horizontal position.
+A uniform slender rod of length $L=2$ m and mass 8 kg is pinned at one end O. A 4 kg particle is fixed to the rod at its free end. The system is released from rest from the horizontal position.
 
 Find:
 
@@ -22,7 +22,7 @@ Find:
 3. the angular speed when the rod reaches the vertically downward position;
 4. the pin reaction at that bottom position.
 
-Take \(g=9.81\text{ m/s}^2\). Neglect air resistance.
+Take $g=9.81\text{ m/s}^2$. Neglect air resistance.
 
 ## 3. Step 1 — moment of inertia about the pin
 
@@ -133,8 +133,8 @@ The pin reaction is not equal to the total weight because the centre of mass is 
 
 As the rod falls from horizontal to vertically downward:
 
-- the rod's centre of mass drops by \(L/2=1\) m;
-- the end particle drops by \(L=2\) m.
+- the rod's centre of mass drops by $L/2=1$ m;
+- the end particle drops by $L=2$ m.
 
 Loss in gravitational potential energy:
 
@@ -174,7 +174,7 @@ a_G=(3.431)^2\left(\frac43\right)
 \approx15.696\text{ m/s}^2\text{ upward}.
 $$
 
-Horizontal acceleration is zero, so \(O_x=0\).
+Horizontal acceleration is zero, so $O_x=0$.
 
 Vertical force equation:
 
@@ -200,33 +200,33 @@ The reaction is much larger at the bottom because the pin must provide the centr
 |---|---:|---:|
 | Angular speed | 0 | 3.431 rad/s |
 | Angular acceleration | 5.886 rad/s² clockwise | 0 |
-| \(O_x\) | 0 | 0 |
-| \(O_y\) | 23.544 N upward | 306.07 N upward |
+| $O_x$ | 0 | 0 |
+| $O_y$ | 23.544 N upward | 306.07 N upward |
 
 The two instants have different acceleration patterns. At release, acceleration is tangential; at the bottom, it is normal.
 
 ## 9. Common exam traps
 
-1. Using \(I_G\) instead of \(I_O\) in the moment equation about the pin.
-2. Forgetting the end particle's contribution \(m_pL^2\).
+1. Using $I_G$ instead of $I_O$ in the moment equation about the pin.
+2. Forgetting the end particle's contribution $m_pL^2$.
 3. Treating the pin reaction as equal to total weight.
 4. Assuming angular acceleration is constant throughout the fall. It is not; the gravitational moment changes with angle.
-5. At the bottom, forgetting the centripetal acceleration \(\omega^2r_G\).
+5. At the bottom, forgetting the centripetal acceleration $\omega^2r_G$.
 6. Using the rod's centre of mass location for the entire rod-particle system.
 
 ## 10. Challenge practice
 
 ### Problem A
 
-For the same rod and end particle, calculate the initial angular acceleration if the rod is released from an angle of \(30^\circ\) below the horizontal.
+For the same rod and end particle, calculate the initial angular acceleration if the rod is released from an angle of $30^\circ$ below the horizontal.
 
-**Answer check:** The gravitational moment is multiplied by \(\cos30^\circ\), so \(\alpha=5.099\text{ rad/s}^2\) clockwise.
+**Answer check:** The gravitational moment is multiplied by $\cos30^\circ$, so $\alpha=5.099\text{ rad/s}^2$ clockwise.
 
 ### Problem B
 
 If the end particle's mass is doubled to 8 kg, what happens to the total moment of inertia about O?
 
-**Answer:** \(I_O=(1/3)(8)(2^2)+8(2^2)=42.667\text{ kg m}^2\).
+**Answer:** $I_O=(1/3)(8)(2^2)+8(2^2)=42.667\text{ kg m}^2$.
 
 ### Problem C
 
@@ -236,4 +236,4 @@ Why is the angular acceleration zero at the vertically downward position even th
 
 ## 11. Final method
 
-**Find \(I_O\) → take moments about the pin → locate the system centre of mass → use \(\sum F=Ma_G\) for reactions → use energy for angular speed → include centripetal acceleration at the bottom.**
+**Find $I_O$ → take moments about the pin → locate the system centre of mass → use $\sum F=Ma_G$ for reactions → use energy for angular speed → include centripetal acceleration at the bottom.**
