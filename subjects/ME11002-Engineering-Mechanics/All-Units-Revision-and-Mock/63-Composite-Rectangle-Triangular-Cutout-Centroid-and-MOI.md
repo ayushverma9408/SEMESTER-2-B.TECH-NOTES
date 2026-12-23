@@ -85,7 +85,7 @@ Because the triangle is removed, subtract its contribution:
 $$I_x=I_{x1,c}+16000d_1^2-
 \left(I_{x2,c}+1800d_2^2\right)$$
 
-$$\boxed{I_x\approx1.230\times10^7\text{ mm}^4}$$
+$\boxed{I_x\approx1.115\times10^7\text{ mm}^4}$
 
 ## Checks and interpretation
 
