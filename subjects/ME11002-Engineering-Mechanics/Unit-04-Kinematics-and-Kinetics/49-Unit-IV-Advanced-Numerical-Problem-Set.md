@@ -171,9 +171,9 @@ $$v_2-v_1=0.5(8)=4$$
 
 Substitute $v_2=v_1+4$:
 
-$$16=2v_1+3(v_1+4)$$
+$16=2v_1+3(v_1+4)$
 
-$$\boxed{v_1=2\text{ m/s},\quad v_2=6\text{ m/s}}$$
+$5v_1=4\Rightarrow\boxed{v_1=0.8\text{ m/s},\quad v_2=4.8\text{ m/s}}$
 
 Reduced mass:
 
