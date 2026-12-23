@@ -12,13 +12,13 @@ The circular hole is treated as negative area. The semicircle requires a centroi
 
 ## 2. Geometry
 
-A rectangle is 100 mm wide and 80 mm high, with lower-left corner at \((0,0)\).
+A rectangle is 100 mm wide and 80 mm high, with lower-left corner at $(0,0)$.
 
-A semicircle of radius 40 mm is attached to the rectangle's right vertical edge. Its vertical diameter lies on \(x=100\), and it extends to the right. A circular hole of radius 15 mm is centred at \((40,40)\).
+A semicircle of radius 40 mm is attached to the rectangle's right vertical edge. Its vertical diameter lies on $x=100$, and it extends to the right. A circular hole of radius 15 mm is centred at $(40,40)$.
 
-Find the centroid and the centroidal moments of area \(I_x\) and \(I_y\) of the remaining plate.
+Find the centroid and the centroidal moments of area $I_x$ and $I_y$ of the remaining plate.
 
-The shape is symmetric about the horizontal line \(y=40\), so immediately:
+The shape is symmetric about the horizontal line $y=40$, so immediately:
 
 $$
 \boxed{\bar y=40\text{ mm}}.
@@ -26,13 +26,13 @@ $$
 
 ## 3. Step 1 — signed-area table
 
-For a semicircle, the centroid lies a distance \(4r/(3\pi)\) from its straight diameter, measured towards the curved part.
+For a semicircle, the centroid lies a distance $4r/(3\pi)$ from its straight diameter, measured towards the curved part.
 
-| Component | Signed area (mm²) | \(x_i\) (mm) | \(y_i\) (mm) |
+| Component | Signed area (mm²) | $x_i$ (mm) | $y_i$ (mm) |
 |---|---:|---:|---:|
-| Rectangle | \(+8000\) | 50 | 40 |
-| Semicircle | \(+800\pi\) | \(100+160/(3\pi)\) | 40 |
-| Circular hole | \(-225\pi\) | 40 | 40 |
+| Rectangle | $+8000$ | 50 | 40 |
+| Semicircle | $+800\pi$ | $100+160/(3\pi)$ | 40 |
+| Circular hole | $-225\pi$ | 40 | 40 |
 
 The semicircle centroid coordinate is
 
@@ -79,7 +79,7 @@ The centroid lies to the right of the rectangle's centre because the semicircula
 
 ### Rectangle
 
-For width \(b=100\) mm and height \(h=80\) mm:
+For width $b=100$ mm and height $h=80$ mm:
 
 $$
 I_{x,r}=\frac{bh^3}{12}
@@ -95,19 +95,19 @@ $$
 
 ### Semicircle
 
-For a semicircle of radius \(r\), its moment about the horizontal symmetry axis through its centroid is
+For a semicircle of radius $r$, its moment about the horizontal symmetry axis through its centroid is
 
 $$
 I_{x,s}=\frac{\pi r^4}{8}.
 $$
 
-For \(r=40\) mm:
+For $r=40$ mm:
 
 $$
 I_{x,s}=1.00531\times10^6\text{ mm}^4.
 $$
 
-About its vertical diameter, the semicircle has moment \(\pi r^4/8\). Shift this axis to the semicircle centroid using the parallel-axis theorem:
+About its vertical diameter, the semicircle has moment $\pi r^4/8$. Shift this axis to the semicircle centroid using the parallel-axis theorem:
 
 $$
 I_{y,s}=\frac{\pi r^4}{8}
@@ -143,7 +143,7 @@ $$
 I_x=\sum\left(I_{x,i}+A_i(y_i-\bar y)^2\right).
 $$
 
-All component centroids lie on \(y=40\), and \(\bar y=40\). Hence there are no vertical shift terms:
+All component centroids lie on $y=40$, and $\bar y=40$. Hence there are no vertical shift terms:
 
 $$
 I_x=I_{x,r}+I_{x,s}-I_{x,h}.
@@ -169,39 +169,39 @@ $$
 
 ## 7. Checks and interpretation
 
-- The centroid has \(\bar x=67.886\) mm, between the rectangle and semicircular extension.
+- The centroid has $\bar x=67.886$ mm, between the rectangle and semicircular extension.
 - The horizontal centroid remains at 40 mm because the entire geometry is symmetric about that line.
-- \(I_y>I_x\), which is reasonable for a shape whose overall horizontal spread exceeds its vertical spread.
+- $I_y>I_x$, which is reasonable for a shape whose overall horizontal spread exceeds its vertical spread.
 - Both moments have units mm⁴.
 - The hole's parallel-axis contribution is subtracted as well as its own centroidal moment.
 
 ## 8. Common exam traps
 
-1. Using \(r/2\) as the semicircle centroid offset. The correct offset is \(4r/(3\pi)\).
+1. Using $r/2$ as the semicircle centroid offset. The correct offset is $4r/(3\pi)$.
 2. Forgetting that the semicircle's vertical centroidal MOI requires an axis shift from its diameter.
 3. Subtracting the hole area but adding its MOI.
 4. Shifting the semicircle from the wrong reference axis.
-5. Recomputing \(\bar y\) despite obvious horizontal symmetry.
+5. Recomputing $\bar y$ despite obvious horizontal symmetry.
 
 ## 9. Challenge practice
 
 ### Problem A
 
-If the circular hole is moved to \((40,20)\) mm, is \(\bar y=40\) still valid?
+If the circular hole is moved to $(40,20)$ mm, is $\bar y=40$ still valid?
 
-**Answer:** No. The symmetry about \(y=40\) is broken, so both centroid coordinates must be recalculated.
+**Answer:** No. The symmetry about $y=40$ is broken, so both centroid coordinates must be recalculated.
 
 ### Problem B
 
 What is the polar area moment about the composite centroid?
 
-**Answer check:** \(J_G=I_x+I_y\approx2.0206\times10^7\text{ mm}^4\).
+**Answer check:** $J_G=I_x+I_y\approx2.0206\times10^7\text{ mm}^4$.
 
 ### Problem C
 
-Why is the semicircle's \(I_y\) about its centroid smaller than \(\pi r^4/8\)?
+Why is the semicircle's $I_y$ about its centroid smaller than $\pi r^4/8$?
 
-**Answer:** The diameter axis is offset from the semicircle centroid. The parallel-axis theorem subtracts \(A d^2\) when moving from the diameter to the centroidal parallel axis.
+**Answer:** The diameter axis is offset from the semicircle centroid. The parallel-axis theorem subtracts $A d^2$ when moving from the diameter to the centroidal parallel axis.
 
 ## 10. Reliable workflow
 
