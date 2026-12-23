@@ -12,14 +12,14 @@ This is a rigid-body equilibrium problem. The pin can exert two force components
 
 Isolate the rod. The external forces are:
 
-- pin reactions \(A_x\) and \(A_y\);
-- cable tension \(T\), horizontally left at the free end;
+- pin reactions $A_x$ and $A_y$;
+- cable tension $T$, horizontally left at the free end;
 - rod weight 200 N, vertically downward at the midpoint;
 - applied load 300 N, vertically downward at 3 m from A.
 
 The rod length is 4 m and its angle is 30°.
 
-For a point a distance \(s\) along the rod:
+For a point a distance $s$ along the rod:
 
 $
 x=s\cos30^\circ,\qquad y=s\sin30^\circ.
@@ -27,9 +27,9 @@ $
 
 Therefore:
 
-- free end B: \(x_B=4\cos30^\circ=3.464\) m, \(y_B=2\) m;
-- rod centre: \(x_G=2\cos30^\circ=1.732\) m;
-- 300 N load: \(x_P=3\cos30^\circ=2.598\) m.
+- free end B: $x_B=4\cos30^\circ=3.464$ m, $y_B=2$ m;
+- rod centre: $x_G=2\cos30^\circ=1.732$ m;
+- 300 N load: $x_P=3\cos30^\circ=2.598$ m.
 
 ## 3. Use moments first
 
