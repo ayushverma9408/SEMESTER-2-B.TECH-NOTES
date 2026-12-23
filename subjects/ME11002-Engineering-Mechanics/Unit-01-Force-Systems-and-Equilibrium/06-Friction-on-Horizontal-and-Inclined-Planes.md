@@ -196,7 +196,7 @@ A 750 N block is on a $20^\circ$ incline. The coefficient of static friction is 
 
 $$P=750(\sin20^\circ+0.25\cos20^\circ)$$
 
-$$P\approx442.4\text{ N}$$
+$P\approx432.7\text{ N}$
 
 ### Problem C — Is equilibrium possible?
 
