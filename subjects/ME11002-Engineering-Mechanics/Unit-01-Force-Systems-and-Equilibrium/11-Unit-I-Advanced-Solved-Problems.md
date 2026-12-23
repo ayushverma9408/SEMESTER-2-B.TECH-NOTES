@@ -32,13 +32,13 @@ $$P(\cos20^\circ+0.30\sin20^\circ)=150$$
 
 $$P=\frac{150}{\cos20^\circ+0.30\sin20^\circ}$$
 
-$$P\approx145.8\text{ N}$$
+$P\approx143.9\text{ N}$
 
 **Check:** The normal reaction is positive:
 
-$$N=500-145.8\sin20^\circ\approx450.1\text{ N}$$
+$N=500-143.9\sin20^\circ\approx450.8\text{ N}$
 
-The limiting friction is about 135.0 N, matching the horizontal component of P.
+The limiting friction is about 135.2 N, matching the horizontal component of P.
 
 ## Problem 2 — A block on an incline with a horizontal pull
 
