@@ -14,7 +14,7 @@ The overlap square must be subtracted once. This avoids counting the same materi
 
 ## 2. Step 1 — signed-area table
 
-| Part | Area \(A_i\) (mm²) | \(x_i\) (mm) | \(y_i\) (mm) |
+| Part | Area $A_i$ (mm²) | $x_i$ (mm) | $y_i$ (mm) |
 |---|---:|---:|---:|
 | Vertical rectangle | +2000 | 10 | 50 |
 | Horizontal rectangle | +2400 | 60 | 10 |
@@ -61,7 +61,7 @@ $$
 
 The centroid is measured from the outer lower-left corner, not from the inside corner of the L.
 
-## 4. Step 3 — calculate \(I_x\) about the centroidal horizontal axis
+## 4. Step 3 — calculate $I_x$ about the centroidal horizontal axis
 
 Use the parallel-axis theorem for each signed component:
 
@@ -79,7 +79,7 @@ I_{x,v}^{(c)}=\frac{bh^3}{12}
 =1.6667\times10^6\text{ mm}^4.
 $$
 
-Its shift is \(50-30=20\) mm:
+Its shift is $50-30=20$ mm:
 
 $$
 I_{x,v}=1.6667\times10^6+2000(20)^2
@@ -93,7 +93,7 @@ I_{x,h}^{(c)}=\frac{120(20)^3}{12}
 =0.0800\times10^6\text{ mm}^4.
 $$
 
-Its shift is \(10-30=-20\) mm:
+Its shift is $10-30=-20$ mm:
 
 $$
 I_{x,h}=0.0800\times10^6+2400(20)^2
@@ -127,7 +127,7 @@ $$
 \boxed{I_x=3.3333\times10^6\text{ mm}^4}.
 $$
 
-## 5. Step 4 — calculate \(I_y\)
+## 5. Step 4 — calculate $I_y$
 
 Use
 
@@ -188,10 +188,10 @@ $$
 | Property | Result |
 |---|---:|
 | Area | 4000 mm² |
-| \(\bar x\) | 40 mm |
-| \(\bar y\) | 30 mm |
-| \(I_x\) | \(3.3333\times10^6\) mm⁴ |
-| \(I_y\) | \(5.3333\times10^6\) mm⁴ |
+| $\bar x$ | 40 mm |
+| $\bar y$ | 30 mm |
+| $I_x$ | $3.3333\times10^6$ mm⁴ |
+| $I_y$ | $5.3333\times10^6$ mm⁴ |
 
 The polar second moment about the centroid is
 
@@ -204,7 +204,7 @@ $$
 
 1. Counting the overlap square twice.
 2. Subtracting the overlap area but forgetting to subtract its moment contribution.
-3. Using the wrong rectangle formula: \(I_x=bh^3/12\), \(I_y=hb^3/12\).
+3. Using the wrong rectangle formula: $I_x=bh^3/12$, $I_y=hb^3/12$.
 4. Using distances from the origin instead of distances from the final centroid in the parallel-axis theorem.
 5. Reporting area moments in mm² rather than mm⁴.
 
@@ -226,7 +226,7 @@ Why can the overlap square be treated as negative area?
 
 Calculate the radius of gyration about the centroidal x-axis.
 
-**Answer check:** \(k_x=\sqrt{I_x/A}\approx28.87\) mm.
+**Answer check:** $k_x=\sqrt{I_x/A}\approx28.87$ mm.
 
 ## 9. Exam workflow
 
