@@ -109,6 +109,18 @@ The unit-wise lessons are followed by integrated practice that revisits the comp
 
 **Revision coverage:** Lessons 53–55 revisit Units I–III with original worked problems; Lesson 56 is a 100-mark, three-hour practice examination covering all four units.
 
+
+## Advanced Timoshenko-Style Problem-Solving Challenges
+
+These original, multi-stage problems extend the integrated revision sequence. They focus on careful FBDs, non-symmetric geometry, limiting friction, composite-section calculations and linked translation-rotation equations.
+
+| Lesson | Topic |
+|---|---|
+| 57 | [Ladder and Multi-Contact Friction Challenge](All-Units-Revision-and-Mock/57-Unit-I-Ladder-and-Multi-Contact-Friction-Challenge.md) |
+| 58 | [Non-Symmetric Truss Analysis Challenge](All-Units-Revision-and-Mock/58-Unit-II-Non-Symmetric-Truss-Analysis-Challenge.md) |
+| 59 | [T-Section Centroid and Moment of Inertia Challenge](All-Units-Revision-and-Mock/59-T-Section-Centroid-and-Moment-of-Inertia-Challenge.md) |
+| 60 | [Rolling Cylinder Incline Kinetics Challenge](All-Units-Revision-and-Mock/60-Rolling-Cylinder-Incline-Kinetics-Challenge.md) |
+
 ## Problem-solving standard
 
 Mechanics questions in this repository should train reasoning, not just formula substitution. Lessons use original, challenging problems inspired by classical engineering-mechanics problem-solving methods, with emphasis on:
