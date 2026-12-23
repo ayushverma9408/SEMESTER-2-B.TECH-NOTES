@@ -21,11 +21,11 @@ Let:
 
 For the usual in-line slider-crank geometry,
 
-$$x=r\\cos\\theta+\\sqrt{l^2-r^2\\sin^2\\theta}. \\tag{1}$$
+$$x=r\cos\theta+\sqrt{l^2-r^2\sin^2\theta}. \tag{1}$$
 
 The rod angle β below the line of slider motion is
 
-$$\\beta=-\\sin^{-1}\\left(\\frac{r\\sin\\theta}{l}\\right). \\tag{2}$$
+$$\beta=-\sin^{-1}\left(\frac{r\sin\theta}{l}\right). \tag{2}$$
 
 ## 3. Worked problem
 
@@ -42,19 +42,19 @@ Find the slider velocity and acceleration, and the angular velocity and angular 
 
 Differentiate Equation (1) with respect to θ:
 
-$$\\frac{dx}{d\\theta}=-r\\sin\\theta-\\frac{r^2\\sin\\theta\\cos\\theta}{\\sqrt{l^2-r^2\\sin^2\\theta}}.$$
+$$\frac{dx}{d\theta}=-r\sin\theta-\frac{r^2\sin\theta\cos\theta}{\sqrt{l^2-r^2\sin^2\theta}}.$$
 
 Since θ changes with time,
 
-$$v_B=\\dot x=\\frac{dx}{d\\theta}\\omega.$$
+$$v_B=\dot x=\frac{dx}{d\theta}\omega.$$
 
 At θ=60°,
 
-$$\\frac{dx}{d\\theta}\\approx-0.09769\\text{ m/rad}.$$
+$$\frac{dx}{d\theta}\approx-0.09769\text{ m/rad}.$$
 
 Therefore,
 
-$$\\boxed{v_B\\approx-0.977\\text{ m/s}.}$$
+$$\boxed{v_B\approx-0.977\text{ m/s}.}$$
 
 The negative sign means the slider is moving left.
 
@@ -62,17 +62,17 @@ The negative sign means the slider is moving left.
 
 Differentiate again:
 
-$$a_B=\\ddot x=\\frac{d^2x}{d\\theta^2}\\omega^2+\\frac{dx}{d\\theta}\\alpha.$$
+$$a_B=\ddot x=\frac{d^2x}{d\theta^2}\omega^2+\frac{dx}{d\theta}\alpha.$$
 
 At the given position,
 
-$$\\frac{d^2x}{d\\theta^2}\\approx-0.03751\\text{ m/rad}^2.$$
+$$\frac{d^2x}{d\theta^2}\approx-0.03751\text{ m/rad}^2.$$
 
 Thus,
 
 $$a_B=(-0.03751)(10^2)+(-0.09769)(4).$$
 
-$$\\boxed{a_B\\approx-4.142\\text{ m/s}^2.}$$
+$$\boxed{a_B\approx-4.142\text{ m/s}^2.}$$
 
 The slider acceleration is towards the left.
 
@@ -82,11 +82,11 @@ The slider acceleration is towards the left.
 
 Differentiate Equation (2):
 
-$$\\dot\\beta=-\\frac{r\\cos\\theta}{\\sqrt{l^2-r^2\\sin^2\\theta}}\\omega.$$
+$$\dot\beta=-\frac{r\cos\theta}{\sqrt{l^2-r^2\sin^2\theta}}\omega.$$
 
 At θ=60°,
 
-$$\\boxed{\\omega_{rod}\\approx-1.280\\text{ rad/s}.}$$
+$$\boxed{\omega_{rod}\approx-1.280\text{ rad/s}.}$$
 
 The rod rotates clockwise at this instant.
 
@@ -94,19 +94,19 @@ The rod rotates clockwise at this instant.
 
 Differentiate β twice:
 
-$$\\ddot\\beta=\\frac{d^2\\beta}{d\\theta^2}\\omega^2+\\frac{d\\beta}{d\\theta}\\alpha.$$
+$$\ddot\beta=\frac{d^2\beta}{d\theta^2}\omega^2+\frac{d\beta}{d\theta}\alpha.$$
 
 For the given geometry at 60°,
 
-$$\\frac{d\\beta}{d\\theta}\\approx-0.12804,$$
+$$\frac{d\beta}{d\theta}\approx-0.12804,$$
 
-$$\\frac{d^2\\beta}{d\\theta^2}\\approx0.21813.$$
+$$\frac{d^2\beta}{d\theta^2}\approx0.21813.$$
 
 Therefore,
 
-$$\\ddot\\beta=(0.21813)(100)+(-0.12804)(4).$$
+$$\ddot\beta=(0.21813)(100)+(-0.12804)(4).$$
 
-$$\\boxed{\\alpha_{rod}\\approx21.30\\text{ rad/s}^2\\text{ anticlockwise}.}$$
+$$\boxed{\alpha_{rod}\approx21.30\text{ rad/s}^2\text{ anticlockwise}.}$$
 
 The connecting rod's angular acceleration is anticlockwise even though its instantaneous angular velocity is clockwise. Angular velocity and angular acceleration need not have the same direction.
 
@@ -118,11 +118,11 @@ A slider-crank has r=0.08 m, l=0.32 m and crank angle 45°. The crank rotates an
 
 For constant crank speed, use
 
-$$v_B=\\left[-r\\sin\\theta-\\frac{r^2\\sin\\theta\\cos\\theta}{\\sqrt{l^2-r^2\\sin^2\\theta}}\\right]\\omega.$$
+$$v_B=\left[-r\sin\theta-\frac{r^2\sin\theta\cos\theta}{\sqrt{l^2-r^2\sin^2\theta}}\right]\omega.$$
 
 Substitution gives
 
-$$\\boxed{v_B\\approx-0.616\\text{ m/s}.}$$
+$$\boxed{v_B\approx-0.616\text{ m/s}.}$$
 
 The slider moves left.
 
