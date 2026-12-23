@@ -124,7 +124,7 @@ Take counterclockwise positive, so $\omega=-5$ rad/s and $\mathbf r_{B/A}=1.2\ma
 
 $$\mathbf v_B=1\mathbf j+(-5\mathbf k)\times(1.2\mathbf i)$$
 
-$$\boxed{\mathbf v_B=-6\mathbf j+1\mathbf j=-5\mathbf j\text{ m/s}}$$
+$\boxed{\mathbf v_B=1\mathbf j-6\mathbf j=-5\mathbf j\text{ m/s}}$
 
 B moves downward at 5 m/s.
 
