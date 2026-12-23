@@ -12,7 +12,7 @@ Molecules have quantised electronic energy levels. When a photon has the correct
 
 The energy difference is:
 
-$$\\Delta E=h\\nu=\\frac{hc}{\\lambda}$$
+$$\Delta E=h\nu=\frac{hc}{\lambda}$$
 
 The instrument measures how much light is absorbed at different wavelengths.
 
@@ -22,25 +22,25 @@ A plot of absorbance against wavelength is called an absorption spectrum.
 
 Common transitions in organic molecules include:
 
-### A. Sigma to sigma-star (\(\\sigma\\rightarrow\\sigma^*\\))
+### A. Sigma to sigma-star (\(\sigma\rightarrow\sigma^*\))
 
 An electron from a sigma-bonding orbital is promoted to an antibonding sigma-star orbital.
 
 - Usually requires high energy.
 - Often occurs in the far-UV region.
 
-### B. n to sigma-star (\(n\\rightarrow\\sigma^*\\))
+### B. n to sigma-star (\(n\rightarrow\sigma^*\))
 
 A non-bonding electron, often on oxygen, nitrogen or a halogen, is promoted to a sigma-star orbital.
 
-### C. Pi to pi-star (\(\\pi\\rightarrow\\pi^*\\))
+### C. Pi to pi-star (\(\pi\rightarrow\pi^*\))
 
 An electron in a pi bond is promoted to an antibonding pi-star orbital.
 
 - Common in unsaturated and conjugated compounds.
 - Often gives relatively strong absorption.
 
-### D. n to pi-star (\(n\\rightarrow\\pi^*\\))
+### D. n to pi-star (\(n\rightarrow\pi^*\))
 
 A non-bonding electron is promoted to a pi-star orbital.
 
@@ -63,17 +63,17 @@ A shift towards a shorter wavelength is called a **hypsochromic shift** or blue 
 
 For a suitable dilute absorbing solution, absorbance is proportional to concentration and path length.
 
-$$A=\\varepsilon lc$$
+$$A=\varepsilon lc$$
 
 where:
 - \(A\) = absorbance (no unit),
-- \(\\varepsilon\) = molar absorptivity (L mol\(^{-1}\) cm\(^{-1}\)),
+- \(\varepsilon\) = molar absorptivity (L mol\(^{-1}\) cm\(^{-1}\)),
 - \(l\) = path length (cm),
 - \(c\) = concentration (mol/L).
 
 Absorbance is also related to incident and transmitted light:
 
-$$A=\\log_{10}\\left(\\frac{I_0}{I}\\right)$$
+$$A=\log_{10}\left(\frac{I_0}{I}\right)$$
 
 where:
 - \(I_0\) = incident light intensity,
@@ -81,29 +81,29 @@ where:
 
 Transmittance is:
 
-$$T=\\frac{I}{I_0}$$
+$$T=\frac{I}{I_0}$$
 
 Percentage transmittance is:
 
-$$\\%T=100T$$
+$$\%T=100T$$
 
 Thus:
 
-$$A=-\\log_{10}(T)$$
+$$A=-\log_{10}(T)$$
 
 Here \(T\) is used as a fraction, not a percentage.
 
 ## 6. Solved numerical — Beer-Lambert law
 
-A solution has molar absorptivity \(\\varepsilon=200\\text{ L mol}^{-1}\\text{ cm}^{-1}\), path length \(l=1\\text{ cm}\) and concentration \(c=0.005\\text{ mol/L}\). Find absorbance.
+A solution has molar absorptivity \(\varepsilon=200\text{ L mol}^{-1}\text{ cm}^{-1}\), path length \(l=1\text{ cm}\) and concentration \(c=0.005\text{ mol/L}\). Find absorbance.
 
 Using:
 
-$$A=\\varepsilon lc$$
+$$A=\varepsilon lc$$
 
-$$A=200\\times1\\times0.005$$
+$$A=200\times1\times0.005$$
 
-$$\\boxed{A=1.0}$$
+$$\boxed{A=1.0}$$
 
 ## 7. Instrumentation of a UV-Visible spectrophotometer
 
@@ -146,7 +146,7 @@ Molecules absorb UV or visible radiation and undergo electronic transitions betw
 
 **Q2. State Beer-Lambert law. (2 marks)**
 
-$$A=\\varepsilon lc$$
+$$A=\varepsilon lc$$
 
 Absorbance is proportional to concentration and path length for suitable conditions.
 
@@ -168,17 +168,17 @@ Quartz transmits UV radiation much better than ordinary glass, which absorbs str
 5. A sample has \(I_0=100\) units and \(I=10\) units. Calculate absorbance.
 
 **Answers:**
-1. \(A=\\varepsilon lc\).
+1. \(A=\varepsilon lc\).
 2. Absorbance doubles.
-3. \(\\pi\\rightarrow\\pi^*\).
+3. \(\pi\rightarrow\pi^*\).
 4. It selects a narrow band of wavelengths.
-5. \(A=\\log_{10}(100/10)=1\).
+5. \(A=\log_{10}(100/10)=1\).
 
 ## 12. One-minute revision
 
 - UV-Visible spectroscopy studies electronic transitions.
 - Conjugation often shifts absorption towards longer wavelength.
-- Beer-Lambert law: \(A=\\varepsilon lc\).
-- \(A=\\log_{10}(I_0/I)=-\\log_{10}(T)\).
+- Beer-Lambert law: \(A=\varepsilon lc\).
+- \(A=\log_{10}(I_0/I)=-\log_{10}(T)\).
 - Main instrument parts: source, monochromator, sample holder, detector and display.
 - Quartz cuvettes are suitable for UV measurements.
