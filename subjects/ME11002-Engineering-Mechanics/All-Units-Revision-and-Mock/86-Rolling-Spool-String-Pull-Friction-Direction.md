@@ -160,8 +160,8 @@ $$
 The equations give approximately
 
 $$
-a=1.67\text{ m/s}^2\text{ right},\qquad
-f\approx-9.96\text{ N}.
+a\approx2.426\text{ m/s}^2\text{ right},\qquad
+f\approx-0.882\text{ N}.
 $$
 
 The friction acts left. The minimum coefficient is approximately $0.00749$.
