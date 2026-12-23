@@ -62,6 +62,19 @@
 
 **Progress:** Lessons 21–28 complete the Unit III learning sequence: centroid fundamentals, composite areas and cut-outs, Pappus's theorems, area second moments, composite-section calculations, integrated problems and a 40-mark practice mock test.
 
+## Unit IV — Kinematics and Kinetics
+
+**Syllabus focus:** Particle rectilinear and curvilinear motion; constrained motion; rigid-body translation and fixed-axis rotation; Newton's laws; D'Alembert's principle; work-energy and impulse-momentum; central impact; plane kinetics and work-energy of rigid bodies.
+
+| Lesson | Topic |
+|---|---|
+| 29 | [Rectilinear Particle Kinematics](Unit-04-Kinematics-and-Kinetics/29-Rectilinear-Particle-Kinematics.md) |
+| 30 | [Curvilinear Motion in Cartesian Coordinates](Unit-04-Kinematics-and-Kinetics/30-Curvilinear-Motion-Cartesian-Coordinates.md) |
+| 31 | [Tangential and Normal Components of Acceleration](Unit-04-Kinematics-and-Kinetics/31-Tangential-and-Normal-Components-of-Acceleration.md) |
+| 32 | [Constrained Motion of Connected Particles](Unit-04-Kinematics-and-Kinetics/32-Constrained-Motion-of-Connected-Particles.md) |
+
+**Progress:** Lessons 29–32 introduce rectilinear kinematics, Cartesian curvilinear motion, tangential-normal acceleration and rope-length constraints. Rigid-body kinematics and particle/rigid-body kinetics remain.
+
 ## Problem-solving standard
 
 Mechanics questions in this repository should train reasoning, not just formula substitution. Lessons use original, challenging problems inspired by classical engineering-mechanics problem-solving methods, with emphasis on:
@@ -81,7 +94,7 @@ The target difficulty will progress from concept checks to multi-step university
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
 - [x] Unit III — Centroid and Moment of Inertia (Lessons 21–28 published)
-- [ ] Unit IV — Kinematics and Kinetics
+- [ ] Unit IV — Kinematics and Kinetics (Lessons 29–32 published; remaining topics in progress)
 
 ## Learning approach
 
