@@ -45,7 +45,7 @@ At impending sliding, the resultant contact reaction is inclined at angle $\phi$
 
 ## 4. Worked problem — driving a wedge under a vertical load
 
-A wedge has a top surface inclined at $\alpha=10^\circ$ to the horizontal. It is driven horizontally to the right beneath a 5 kN vertical load. The floor under the wedge is smooth. The coefficient of friction between the wedge and load is $\mu=0.20$. Find the horizontal force required for impending upward movement of the load. Neglect the wedge's weight and assume the load is guided so that it moves vertically.
+A wedge has a top surface inclined at $\alpha=10^\circ$ to the horizontal and **descending toward the right**. It is driven horizontally to the right beneath a 5 kN vertical load. With this orientation, translating the wedge right raises the guided load. The floor under the wedge is smooth. The coefficient of friction between the wedge and load is $\mu=0.20$. Find the horizontal force required for impending upward movement of the load. Neglect the wedge's weight and assume the load is guided so that it moves vertically.
 
 ### Step 1: Identify relative motion
 
