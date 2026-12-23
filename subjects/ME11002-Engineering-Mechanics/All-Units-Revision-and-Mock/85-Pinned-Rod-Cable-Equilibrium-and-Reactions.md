@@ -21,9 +21,9 @@ The rod length is 4 m and its angle is 30°.
 
 For a point a distance $s$ along the rod:
 
-$
+$$
 x=s\cos30^\circ,\qquad y=s\sin30^\circ.
-$
+$$
 
 Therefore:
 
@@ -37,81 +37,81 @@ Take anticlockwise moments about A as positive. The pin reactions pass through A
 
 The horizontal cable force acts at height 2 m. Its moment is anticlockwise:
 
-$
+$$
 +2T.
-$
+$$
 
 The two downward loads create clockwise moments:
 
-$
+$$
 -200(1.732)-300(2.598).
-$
+$$
 
 Equilibrium gives
 
-$
+$$
 2T-200(1.732)-300(2.598)=0.
-$
+$$
 
 Hence,
 
-$
+$$
 T=\frac{200(1.732)+300(2.598)}{2}.
-$
+$$
 
-$
+$$
 \boxed{T\approx562.9\text{ N}}
-$
+$$
 
 ## 4. Find the pin reactions
 
 Horizontal equilibrium:
 
-$
+$$
 \sum F_x=0:\quad A_x-T=0.
-$
+$$
 
-$
+$$
 \boxed{A_x=562.9\text{ N to the right}}
-$
+$$
 
 Vertical equilibrium:
 
-$
+$$
 \sum F_y=0:\quad A_y-200-300=0.
-$
+$$
 
-$
+$$
 \boxed{A_y=500\text{ N upward}}
-$
+$$
 
 The pin reaction magnitude is
 
-$
+$$
 R_A=\sqrt{A_x^2+A_y^2}
 \approx752.9\text{ N}.
-$
+$$
 
 Its direction above the horizontal is
 
-$
+$$
 \theta=\tan^{-1}\left(\frac{500}{562.9}\right)
 \approx41.6^\circ.
-$
+$$
 
 ## 5. Independent equilibrium check
 
 The cable's anticlockwise moment is approximately
 
-$
+$$
 2(562.9)=1125.8\text{ N m}.
-$
+$$
 
 The clockwise moments are
 
-$
+$$
 200(1.732)+300(2.598)\approx1125.8\text{ N m}.
-$
+$$
 
 The moments balance. The horizontal and vertical force equations also balance.
 
@@ -130,14 +130,14 @@ Find the cable tension and pin reactions.
 
 **Answer check:**
 
-$
+$$
 T=\frac{250(2.5\cos40^\circ)+400(4\cos40^\circ)}{5\sin40^\circ}
 \approx 530.3\text{ N}.
-$
+$$
 
-$
+$$
 A_x\approx530.3\text{ N},\qquad A_y=650\text{ N}.
-$
+$$
 
 ## 8. Exam workflow
 
