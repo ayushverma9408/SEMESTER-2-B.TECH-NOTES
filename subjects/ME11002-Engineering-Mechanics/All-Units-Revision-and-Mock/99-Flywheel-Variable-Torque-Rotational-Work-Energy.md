@@ -4,15 +4,15 @@
 
 When torque varies with angular position, the angular-acceleration equation may not be constant. Rotational work-energy is often more direct:
 
-$$T_1+U_{1\\to2}=T_2.$$
+$$T_1+U_{1\to2}=T_2.$$
 
 For a rigid body rotating about a fixed axis,
 
-$$T=\\frac12I\\omega^2.$$
+$$T=\frac12I\omega^2.$$
 
 The work done by a torque is
 
-$$U=\\int_{\\theta_1}^{\\theta_2}M(\\theta)\\,d\\theta.$$
+$$U=\int_{\theta_1}^{\theta_2}M(\theta)\,d\theta.$$
 
 The integral is the area under the torque-versus-angle graph.
 
@@ -20,7 +20,7 @@ The integral is the area under the torque-versus-angle graph.
 
 A flywheel has constant mass moment of inertia 2 kg m² and initial angular speed 3 rad/s. A driving torque acts in the direction of rotation and varies with angular displacement according to
 
-$$M(\\theta)=8+2\\theta\\text{ N m},$$
+$$M(\theta)=8+2\theta\text{ N m},$$
 
 where θ is measured in radians from the initial position.
 
@@ -32,43 +32,43 @@ Neglect resistance.
 
 ## 3. Calculate the work done by torque
 
-$$U=\\int_0^4(8+2\\theta)\\,d\\theta.$$
+$$U=\int_0^4(8+2\theta)\,d\theta.$$
 
-$$U=\\left[8\\theta+\\theta^2\\right]_0^4.$$
+$$U=\left[8\theta+\theta^2\right]_0^4.$$
 
-$$U=32+16=48\\text{ J}.$$
+$$U=32+16=48\text{ J}.$$
 
 ## 4. Apply rotational work-energy
 
 Initial kinetic energy:
 
-$$T_1=\\frac12(2)(3^2)=9\\text{ J}.$$
+$$T_1=\frac12(2)(3^2)=9\text{ J}.$$
 
 Final kinetic energy:
 
-$$T_2=T_1+U=9+48=57\\text{ J}.$$
+$$T_2=T_1+U=9+48=57\text{ J}.$$
 
 Therefore,
 
-$$\\frac12(2)\\omega_2^2=57.$$
+$$\frac12(2)\omega_2^2=57.$$
 
-$$\\boxed{\\omega_2=\\sqrt{57}=7.55\\text{ rad/s}.}$$
+$$\boxed{\omega_2=\sqrt{57}=7.55\text{ rad/s}.}$$
 
 ## 5. Angular acceleration at θ = 4 rad
 
 For rotation about a fixed axis,
 
-$$\\sum M=I\\alpha.$$
+$$\sum M=I\alpha.$$
 
 At θ=4 rad,
 
-$$M(4)=8+2(4)=16\\text{ N m}.$$
+$$M(4)=8+2(4)=16\text{ N m}.$$
 
 Thus,
 
-$$\\alpha_2=\\frac{16}{2}.$$
+$$\alpha_2=\frac{16}{2}.$$
 
-$$\\boxed{\\alpha_2=8\\text{ rad/s}^2.}$$
+$$\boxed{\alpha_2=8\text{ rad/s}^2.}$$
 
 Notice that angular acceleration is not constant: it increases as θ increases.
 
@@ -76,15 +76,15 @@ Notice that angular acceleration is not constant: it increases as θ increases.
 
 From
 
-$$\\frac12I\\omega^2=\\frac12I\\omega_0^2+\\int_0^\\theta M(\\phi)\\,d\\phi,$$
+$$\frac12I\omega^2=\frac12I\omega_0^2+\int_0^\theta M(\phi)\,d\phi,$$
 
 differentiate with respect to time:
 
-$$I\\omega\\alpha=M(\\theta)\\omega.$$
+$$I\omega\alpha=M(\theta)\omega.$$
 
 For non-zero ω,
 
-$$I\\alpha=M(\\theta),$$
+$$I\alpha=M(\theta),$$
 
 which is exactly the rotational equation of motion.
 
@@ -96,21 +96,21 @@ A rotor has I=5 kg m² and initial angular speed 2 rad/s. A torque M(θ)=10+θ N
 
 **Answer check**
 
-$$U=\\int_0^3(10+\\theta)d\\theta=30+4.5=34.5\\text{ J}.$$
+$$U=\int_0^3(10+\theta)d\theta=30+4.5=34.5\text{ J}.$$
 
 Initial kinetic energy:
 
-$$T_1=\\frac12(5)(2^2)=10\\text{ J}.$$
+$$T_1=\frac12(5)(2^2)=10\text{ J}.$$
 
 Thus T₂=44.5 J:
 
-$$\\frac12(5)\\omega_2^2=44.5.$$
+$$\frac12(5)\omega_2^2=44.5.$$
 
-$$\\boxed{\\omega_2=\\sqrt{17.8}=4.22\\text{ rad/s}.}$$
+$$\boxed{\omega_2=\sqrt{17.8}=4.22\text{ rad/s}.}$$
 
 At θ=3 rad, M=13 N m:
 
-$$\\boxed{\\alpha_2=\\frac{13}{5}=2.6\\text{ rad/s}^2.}$$
+$$\boxed{\alpha_2=\frac{13}{5}=2.6\text{ rad/s}^2.}$$
 
 ## 8. Common exam traps
 
