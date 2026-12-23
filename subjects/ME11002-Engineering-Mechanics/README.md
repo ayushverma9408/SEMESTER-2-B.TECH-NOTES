@@ -38,13 +38,25 @@
 | 14 | [Zero-Force Members and Truss Inspection](Unit-02-Trusses-and-Virtual-Work/14-Zero-Force-Members-and-Truss-Inspection.md) |
 | 15 | [Method of Joints for Truss Analysis](Unit-02-Trusses-and-Virtual-Work/15-Method-of-Joints-Truss-Analysis.md) |
 | 16 | [Method of Sections: Advanced Truss Analysis](Unit-02-Trusses-and-Virtual-Work/16-Method-of-Sections-Advanced-Truss-Analysis.md) |
-
 | 17 | [Advanced Truss Strategy and Integrated Analysis](Unit-02-Trusses-and-Virtual-Work/17-Advanced-Truss-Strategy-and-Integrated-Analysis.md) |
 | 18 | [Principle of Virtual Work: Fundamentals](Unit-02-Trusses-and-Virtual-Work/18-Principle-of-Virtual-Work-Fundamentals.md) |
 | 19 | [Virtual Work for Connected Bodies and Constraints](Unit-02-Trusses-and-Virtual-Work/19-Virtual-Work-Connected-Bodies-and-Constraints.md) |
 | 20 | [Unit II Advanced Problems and Mock Test](Unit-02-Trusses-and-Virtual-Work/20-Unit-II-Advanced-Problems-and-Mock-Test.md) |
 
 **Progress:** Lessons 13–20 introduce truss foundations, support reactions, zero-force members, joints, sections, virtual-work fundamentals and connected-body constraints. Continue practising full truss diagrams and displacement constraints before attempting the mock test.
+
+## Unit III — Centroid and Moment of Inertia
+
+**Syllabus focus:** Centroids of simple and composite plane figures; Pappus theorem; area moment of inertia; parallel and perpendicular axis theorems; polar moment of inertia.
+
+| Lesson | Topic |
+|---|---|
+| 21 | [Centroid and First Moments of Area](Unit-03-Centroid-and-Moment-of-Inertia/21-Centroid-and-First-Moments-of-Area.md) |
+| 22 | [Centroid of Composite Areas and Cut-outs](Unit-03-Centroid-and-Moment-of-Inertia/22-Centroid-of-Composite-Areas-and-Cutouts.md) |
+| 23 | [Pappus's Centroid Theorems](Unit-03-Centroid-and-Moment-of-Inertia/23-Pappus-Centroid-Theorems.md) |
+| 24 | [Area Moment of Inertia and Axis Theorems](Unit-03-Centroid-and-Moment-of-Inertia/24-Area-Moment-of-Inertia-and-Axis-Theorems.md) |
+
+**Progress:** Lessons 21–24 introduce centroid fundamentals, composite areas and cut-outs, Pappus's theorems, area second moments, and the parallel/perpendicular-axis and polar-moment relations. Advanced composite-section problems and Unit III revision remain.
 
 ## Problem-solving standard
 
@@ -64,7 +76,7 @@ The target difficulty will progress from concept checks to multi-step university
 ## Remaining units
 
 - [ ] Unit II — Trusses and Virtual Work (Lessons 13–20 published; revision and advanced practice remain)
-- [ ] Unit III — Centroid and Moment of Inertia
+- [ ] Unit III — Centroid and Moment of Inertia (Lessons 21–24 published; advanced practice and revision remain)
 - [ ] Unit IV — Kinematics and Kinetics
 
 ## Learning approach
