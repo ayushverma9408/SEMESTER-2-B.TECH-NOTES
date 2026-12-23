@@ -23,7 +23,7 @@ Combining independent evidence makes a proposed structure more reliable.
 
 For a neutral formula containing carbon, hydrogen, nitrogen and halogens:
 
-$$DBE=\\frac{2C+2+N-H-X}{2}$$
+$$DBE=\frac{2C+2+N-H-X}{2}$$
 
 - $DBE$ = degree of unsaturation.
 - $C$ = number of carbon atoms.
@@ -43,7 +43,7 @@ Suppose a compound has molecular formula $C_3H_6O_2$ and the following simplifie
 
 ### Step 1: Calculate DBE
 
-$$DBE=\\frac{2(3)+2-6}{2}=1$$
+$$DBE=\frac{2(3)+2-6}{2}=1$$
 
 One degree of unsaturation is consistent with one carbonyl group.
 
