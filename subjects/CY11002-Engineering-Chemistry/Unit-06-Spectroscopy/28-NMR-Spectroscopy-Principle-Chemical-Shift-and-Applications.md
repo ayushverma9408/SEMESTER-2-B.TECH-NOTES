@@ -8,7 +8,7 @@ It is especially useful for determining the structures of organic molecules.
 
 Commonly studied nuclei include:
 - hydrogen-1 ($^1H$),
-- carbon-13 ($^{13}C$.
+- carbon-13 ($^{13}C$).
 
 NMR provides information about the number and types of chemically distinct nuclei and their surroundings.
 
