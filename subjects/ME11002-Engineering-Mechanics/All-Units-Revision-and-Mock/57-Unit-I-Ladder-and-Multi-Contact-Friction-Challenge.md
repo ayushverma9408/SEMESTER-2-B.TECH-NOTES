@@ -86,7 +86,7 @@ A system can have one contact at limiting friction while another contact remains
 2. A 400 N block is pulled at 25° above horizontal. If $\mu_s=0.25$, find P at impending motion and the normal reaction.
 3. Explain why a smooth wall does not mean the ladder has no horizontal reaction.
 
-**Answers:** 1. Geometry gives height 3.2 m. Taking moments about the foot, $H(3.2)=180(1.2)+600(1.2)$, so $H=292.5$ N; $N=780$ N and $\mu_{min}=0.375$. 2. Use $P(\cos25^\circ)=0.25(400-P\sin25^\circ)$, giving $P\approx93.6$ N and $N\approx360.4$ N. 3. Smooth means zero tangential contact force, not zero normal reaction.
+**Answers:** 1. Geometry gives height 3.2 m. Taking moments about the foot, $H(3.2)=180(1.2)+600(1.2)$, so $H=292.5$ N; $N=780$ N and $\mu_{min}=0.375$. 2. Use $P(\cos25^\circ)=0.25(400-P\sin25^\circ)$, giving $P\approx98.8$ N and $N\approx358.3$ N. 3. Smooth means zero tangential contact force, not zero normal reaction.
 
 ## Exam checklist
 
