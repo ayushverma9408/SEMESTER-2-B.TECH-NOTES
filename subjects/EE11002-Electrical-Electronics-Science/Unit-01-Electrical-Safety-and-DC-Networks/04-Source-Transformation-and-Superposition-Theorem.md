@@ -138,16 +138,16 @@ This example also shows how KCL can be used directly with a chosen reference nod
 
 ## 8. Practice problems
 
-1. Transform a 20 V source in series with 10 $\Omega into an equivalent current source.
-2. Transform a 1.5 A source in parallel with 8 $\Omega into an equivalent voltage source.
-3. A 10 $\Omega resistor is in a loop with two opposing sources of 30 V and 10 V. Find the current using superposition.
+1. Transform a 20 V source in series with 10 $\Omega$ into an equivalent current source.
+2. Transform a 1.5 A source in parallel with 8 $\Omega$ into an equivalent voltage source.
+3. A 10 $\Omega$ resistor is in a loop with two opposing sources of 30 V and 10 V. Find the current using superposition.
 4. State how an ideal independent voltage source and an ideal independent current source are deactivated in superposition.
 5. Can power contributions be added directly using superposition? Explain.
 
 ### Answers
 
-1. $I_s=20/10=\boxed{2\text{ A}}$ in parallel with 10 $\Omega.
-2. $V_s=1.5(8)=\boxed{12\text{ V}}$ in series with 8 $\Omega.
+1. $I_s=20/10=\boxed{2\text{ A}}$ in parallel with 10 $\Omega$.
+2. $V_s=1.5(8)=\boxed{12\text{ V}}$ in series with 8 $\Omega$.
 3. $I_{30}=30/10=3$ A; $I_{10}=-10/10=-1$ A; total $\boxed{2\text{ A}}$.
 4. Independent voltage source: short circuit. Independent current source: open circuit.
 5. No. Power is nonlinear. Find total voltage/current first, then calculate power.
