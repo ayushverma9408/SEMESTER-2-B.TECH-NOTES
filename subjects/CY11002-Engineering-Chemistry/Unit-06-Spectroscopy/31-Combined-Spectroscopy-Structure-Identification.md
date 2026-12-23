@@ -33,13 +33,13 @@ $$DBE=\frac{2C+2+N-H-X}{2}$$
 
 Oxygen and sulfur are omitted from this expression. A DBE of 1 can indicate one ring or one double bond; a triple bond contributes 2. The formula assumes a conventional neutral organic molecule.
 
-## 3. Worked example — A simple ester
+## 3. Worked example — Methyl ethanoate
 
 Suppose a compound has molecular formula $C_3H_6O_2$ and the following simplified observations:
 
-- IR: a strong carbonyl absorption and strong C–O-region absorptions.
-- $^1H$ NMR: a three-proton signal near the alkyl region and a two-proton signal in a region consistent with a carbon attached to oxygen.
-- No aldehyde proton signal is observed.
+- IR: a strong carbonyl absorption and C–O-region absorptions, consistent with an ester.
+- $^1H$ NMR: two signals with relative integration $3:3$.
+- One signal is in the region expected for a methyl group attached to oxygen; the other is in the region expected for a methyl group next to a carbonyl.
 
 ### Step 1: Calculate DBE
 
@@ -49,17 +49,26 @@ One degree of unsaturation is consistent with one carbonyl group.
 
 ### Step 2: Read the IR evidence
 
-A strong carbonyl band suggests a C=O group. C–O-region absorptions support an oxygen-containing functional group such as an ester, although IR evidence should be considered as a pattern.
+A strong carbonyl band supports a C=O group. C–O-region absorptions support an ester functional group when considered together with the other evidence.
 
 ### Step 3: Read the NMR evidence
 
-A three-proton environment and a two-proton environment suggest two different carbon-bound proton groups. A two-proton group attached to a carbon next to oxygen is consistent with an $O-CH_2$ environment.
+Two proton environments with integration $3:3$ indicate two distinct groups, each contributing three equivalent hydrogens in the simple interpretation:
+
+- $OCH_3$: three hydrogens attached to a carbon bonded to oxygen.
+- $CH_3CO-$: three hydrogens on a methyl group next to a carbonyl.
+
+In the introductory spectrum, both groups are commonly represented by singlets because the adjacent atoms do not provide the usual neighbouring proton coupling.
 
 ### Step 4: Propose and check a structure
 
-A structure consistent with the simplified evidence is ethyl formate? No: that would have a formyl proton and a different proton count pattern. A more suitable three-carbon ester candidate is **methyl propanoate**, $CH_3CH_2COOCH_3$, but its proton environments are 3:2:3, not 3:2.
+A structure consistent with the formula and simplified spectral clues is **methyl ethanoate (methyl acetate)**:
 
-Therefore the stated 3H and 2H data are incomplete for a formula $C_3H_6O_2$ and cannot uniquely establish an ester structure. This is an important lesson: never force a structure when the supplied data do not account for all atoms and protons.
+$$CH_3COOCH_3$$
+
+It contains one carbonyl group, one ester linkage and two distinct methyl environments. Its total hydrogen count is six, matching $C_3H_6O_2$.
+
+This is a plausible identification from the simplified evidence; real spectra should be checked for exact peak positions, shapes and any additional signals.
 
 ## 4. A complete illustrative example — Ethyl ethanoate
 
