@@ -21,6 +21,7 @@
 - [Lesson 02 — Kirchhoff's Current Law (KCL) and Voltage Law (KVL)](Unit-01-Electrical-Safety-and-DC-Networks/02-Kirchhoffs-Laws-KCL-and-KVL.md)
 - [Lesson 03 — Series and Parallel Networks; Voltage and Current Division](Unit-01-Electrical-Safety-and-DC-Networks/03-Series-Parallel-Networks-and-Division-Rules.md)
 - [Lesson 04 — Source Transformation and Superposition Theorem](Unit-01-Electrical-Safety-and-DC-Networks/04-Source-Transformation-and-Superposition-Theorem.md)
+- [Lesson 05 — Thevenin's Theorem, Norton's Theorem and Maximum Power Transfer](Unit-01-Electrical-Safety-and-DC-Networks/05-Thevenin-Norton-and-Maximum-Power-Transfer.md)
 
 ## Study material
 
