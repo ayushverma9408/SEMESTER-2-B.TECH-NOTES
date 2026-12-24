@@ -42,6 +42,17 @@
 - [Lesson 16 — Transformer Construction, Types and Working Principle](Unit-04-Electrical-Machines/16-Transformer-Construction-Types-and-Principle.md)
 - [Lesson 17 — Transformer EMF Equation, Losses and Efficiency](Unit-04-Electrical-Machines/17-Transformer-EMF-Equation-Losses-and-Efficiency.md)
 - [Lesson 18 — Three-Phase Induction Motor](Unit-04-Electrical-Machines/18-Three-Phase-Induction-Motor.md)
+### Unit V — Electronic Devices and Diodes
+- [Lesson 19 — Semiconductor Basics and PN Junction Diode](Unit-05-Electronic-Devices-and-Diodes/19-Semiconductor-Basics-and-PN-Junction-Diode.md)
+- [Lesson 20 — Diode V-I Characteristics and Models](Unit-05-Electronic-Devices-and-Diodes/20-Diode-VI-Characteristics-and-Models.md)
+- [Lesson 21 — Half-Wave Rectifier](Unit-05-Electronic-Devices-and-Diodes/21-Half-Wave-Rectifier.md)
+- [Lesson 22 — Full-Wave Rectifiers](Unit-05-Electronic-Devices-and-Diodes/22-Full-Wave-Rectifiers.md)
+- [Lesson 23 — Zener Diode and Voltage Regulation](Unit-05-Electronic-Devices-and-Diodes/23-Zener-Diode-and-Voltage-Regulation.md)
+- [Lesson 24 — Diode Clippers and Clampers](Unit-05-Electronic-Devices-and-Diodes/24-Diode-Clippers-and-Clampers.md)
+
+### Unit VI — BJT and MOSFET
+- [Lesson 25 — BJT Structure, Operation and Configurations](Unit-06-BJT-and-MOSFET/25-BJT-Structure-Operation-and-Configurations.md)
+- [Lesson 26 — BJT DC Analysis and MOSFET Fundamentals](Unit-06-BJT-and-MOSFET/26-BJT-DC-Analysis-and-MOSFET-Fundamentals.md)
 
 ## Study material
 
