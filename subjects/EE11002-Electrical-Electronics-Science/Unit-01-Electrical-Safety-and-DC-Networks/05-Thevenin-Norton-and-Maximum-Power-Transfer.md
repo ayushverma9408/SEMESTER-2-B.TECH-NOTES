@@ -14,9 +14,6 @@ The key idea: simplify the network **as seen from the load terminals**.
 
 **Statement:** Any linear two-terminal network containing independent sources and resistances can be represented, at its terminals, by an equivalent ideal voltage source $V_{th}$ in series with an equivalent resistance $R_{th}$.
 
-<text>
-
-</text>
 
 The equivalent circuit is:
 
