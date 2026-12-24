@@ -23,6 +23,10 @@
 - [Lesson 04 — Source Transformation and Superposition Theorem](Unit-01-Electrical-Safety-and-DC-Networks/04-Source-Transformation-and-Superposition-Theorem.md)
 - [Lesson 05 — Thevenin's Theorem, Norton's Theorem and Maximum Power Transfer](Unit-01-Electrical-Safety-and-DC-Networks/05-Thevenin-Norton-and-Maximum-Power-Transfer.md)
 
+### Unit II — AC Circuits
+
+- [Lesson 06 — AC Fundamentals and Sinusoidal Waveforms](Unit-02-AC-Circuits/06-AC-Fundamentals-Sinusoidal-Waveforms.md)
+
 ## Study material
 
 - [ ] Unit notes
