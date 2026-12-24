@@ -30,6 +30,18 @@
 - [Lesson 08 — AC Behaviour of Resistors, Inductors and Capacitors](Unit-02-AC-Circuits/08-AC-Behaviour-of-Resistors-Inductors-and-Capacitors.md)
 - [Lesson 09 — Series RL, RC and RLC Circuits](Unit-02-AC-Circuits/09-Series-RL-RC-and-RLC-Circuits.md)
 - [Lesson 10 — AC Power and Power Factor](Unit-02-AC-Circuits/10-AC-Power-and-Power-Factor.md)
+- [Lesson 11 — Balanced Three-Phase Star and Delta Connections](Unit-02-AC-Circuits/11-Balanced-Three-Phase-Star-and-Delta-Connections.md)
+
+### Unit III — Measuring Instruments
+- [Lesson 12 — Ammeter and Voltmeter](Unit-03-Measuring-Instruments/12-Ammeter-and-Voltmeter.md)
+- [Lesson 13 — Wattmeter and Energy Meter](Unit-03-Measuring-Instruments/13-Wattmeter-and-Energy-Meter.md)
+- [Lesson 14 — Grounding, Earthing and Electrical Safety](Unit-03-Measuring-Instruments/14-Grounding-Earthing-and-Electrical-Safety.md)
+
+### Unit IV — Electrical Machines
+- [Lesson 15 — DC Machine Fundamentals](Unit-04-Electrical-Machines/15-DC-Machine-Fundamentals.md)
+- [Lesson 16 — Transformer Construction, Types and Working Principle](Unit-04-Electrical-Machines/16-Transformer-Construction-Types-and-Principle.md)
+- [Lesson 17 — Transformer EMF Equation, Losses and Efficiency](Unit-04-Electrical-Machines/17-Transformer-EMF-Equation-Losses-and-Efficiency.md)
+- [Lesson 18 — Three-Phase Induction Motor](Unit-04-Electrical-Machines/18-Three-Phase-Induction-Motor.md)
 
 ## Study material
 
