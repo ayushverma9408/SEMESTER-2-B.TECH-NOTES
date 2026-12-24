@@ -53,6 +53,19 @@
 ### Unit VI — BJT and MOSFET
 - [Lesson 25 — BJT Structure, Operation and Configurations](Unit-06-BJT-and-MOSFET/25-BJT-Structure-Operation-and-Configurations.md)
 - [Lesson 26 — BJT DC Analysis and MOSFET Fundamentals](Unit-06-BJT-and-MOSFET/26-BJT-DC-Analysis-and-MOSFET-Fundamentals.md)
+- [Lesson 27 — MOSFET Characteristics and Biasing](Unit-06-BJT-and-MOSFET/27-MOSFET-Characteristics-and-Biasing.md)
+
+
+### Unit VII — Operational Amplifiers
+- [Lesson 28 — Operational Amplifier Basics and Ideal Op-Amp](Unit-07-Operational-Amplifiers/28-Operational-Amplifier-Basics-and-Ideal-Op-Amp.md)
+- [Lesson 29 — Op-Amp Open-Loop and Transfer Characteristics](Unit-07-Operational-Amplifiers/29-Op-Amp-Open-Loop-and-Transfer-Characteristics.md)
+- [Lesson 30 — Inverting and Non-Inverting Op-Amp Amplifiers](Unit-07-Operational-Amplifiers/30-Inverting-and-Non-Inverting-Amplifiers.md)
+- [Lesson 31 — Summing and Difference Op-Amp Amplifiers](Unit-07-Operational-Amplifiers/31-Summing-and-Difference-Amplifiers.md)
+- [Lesson 32 — Op-Amp Integrator and Differentiator](Unit-07-Operational-Amplifiers/32-Op-Amp-Integrator-and-Differentiator.md)
+
+### Unit VIII — Basic Digital Electronics
+- [Lesson 33 — Logic Gates and Truth Tables](Unit-08-Basic-Digital-Electronics/33-Logic-Gates-and-Truth-Tables.md)
+- [Lesson 34 — Boolean Algebra and De Morgan's Theorems](Unit-08-Basic-Digital-Electronics/34-Boolean-Algebra-and-De-Morgans-Theorems.md)
 
 ## Study material
 
