@@ -26,6 +26,10 @@
 ### Unit II — AC Circuits
 
 - [Lesson 06 — AC Fundamentals and Sinusoidal Waveforms](Unit-02-AC-Circuits/06-AC-Fundamentals-Sinusoidal-Waveforms.md)
+- [Lesson 07 — Phasor Representation of AC Quantities](Unit-02-AC-Circuits/07-Phasor-Representation-of-AC-Quantities.md)
+- [Lesson 08 — AC Behaviour of Resistors, Inductors and Capacitors](Unit-02-AC-Circuits/08-AC-Behaviour-of-Resistors-Inductors-and-Capacitors.md)
+- [Lesson 09 — Series RL, RC and RLC Circuits](Unit-02-AC-Circuits/09-Series-RL-RC-and-RLC-Circuits.md)
+- [Lesson 10 — AC Power and Power Factor](Unit-02-AC-Circuits/10-AC-Power-and-Power-Factor.md)
 
 ## Study material
 
