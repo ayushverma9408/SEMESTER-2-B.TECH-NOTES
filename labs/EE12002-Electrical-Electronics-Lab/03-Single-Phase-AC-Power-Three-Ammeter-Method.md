@@ -41,6 +41,21 @@ P_L=(I_RR)I_L
 Thus the standard-resistor current \(I_R\) cancels during simplification. All three current symbols in this expression are RMS magnitudes; their units must be the same (all A or all mA converted to A before calculating watts).
 This expression assumes the standard resistor is effectively non-inductive and all three readings are RMS currents at the same frequency.
 
+**Numerical consistency check (illustrative only):** let \(R=100\,\Omega\), \(I_R=0.10\,A\), \(I_L=0.15\,A\), and \(\cos\phi=0.5\). Then
+\[
+I^2=0.10^2+0.15^2+2(0.10)(0.15)(0.5)=0.0475,
+\quad I\approx0.218\,A.
+\]
+The supply voltage is \(V=I_RR=10\,V\), so
+\[
+P_L=VI_L\cos\phi=10(0.15)(0.5)=0.75\,W.
+\]
+Using the three-ammeter formula gives
+\[
+P_L=\frac{100}{2}(0.0475-0.0100-0.0225)=0.75\,W.
+\]
+Both routes give the same result. These numbers are only an arithmetic check, not prescribed lab readings.
+
 ## Circuit concept
 Connect the known non-inductive resistor and unknown load in parallel across the approved single-phase AC supply. Place one ammeter in series with the supply to measure total current, and one in each parallel branch to measure \(I_R\) and \(I_L\). Follow the actual trainer diagram for terminal placement.
 
@@ -114,19 +129,17 @@ Use the actual trainer's wiring diagram and meter terminals; this is a connectio
 
 ## Phasor illustration
 
-Take the supply voltage and resistor current \(\vec I_R\) as the horizontal reference. For a lagging load, \(\vec I_L\) is below the reference axis by angle \(\phi\). The total current is the vector resultant.
+Take the supply voltage and resistor current \(\vec I_R\) as the horizontal reference. For a lagging (inductive) load, \(\vec I_L\) is below that axis. The total current \(\vec I\) is the diagonal resultant from the same origin and lies between \(\vec I_R\) and \(\vec I_L\).
 
 ```text
-                    I_R
-O────────────────────────────►
- \\                         /
-  \\  φ                    /  I (resultant)
-   \\                    /
-    ↘ I_L               ↗
-     (lagging)
-
-For a leading load, I_L is above the horizontal reference.
+O────────────────────────────► I_R
+ \\\  φ
+  \\\──────────────► I (resultant)
+   \\\
+    \\\───────────► I_L (lagging)
 ```
+
+The sloping rays are schematic: all three phasors start at O; the resultant lies between the reference current and the lagging load current. For a leading (capacitive) load, \(\vec I_L\) and the resultant are above the reference axis.
 
 Vector relation and magnitude:
 \[
@@ -134,4 +147,4 @@ Vector relation and magnitude:
 \qquad
 I^2=I_R^2+I_L^2+2I_RI_L\cos\phi.
 \]
-The sketch is qualitative, not to scale. The three-ammeter readings provide magnitudes; the cosine rule determines \(\cos\phi\), but does not by itself identify the sign of the phase angle.
+The three-ammeter readings provide magnitudes; the cosine rule determines \(\cos\phi\), but does not by itself identify whether the load is leading or lagging.
