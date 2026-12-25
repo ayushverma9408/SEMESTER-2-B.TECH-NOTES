@@ -143,3 +143,19 @@ These supplementary lessons deepen the algebraic-structure topics already listed
 | 64 | [Vector Spaces, Subspaces and Basis Problems](Unit-06-Algebraic-Structures-Problem-Solving/64-Vector-Spaces-Subspaces-and-Basis-Problems.md) |
 | 65 | [Lattices, Boolean Algebra and Identity Drills](Unit-06-Algebraic-Structures-Problem-Solving/65-Lattices-Boolean-Algebra-and-Identity-Drills.md) |
 | 66 | [Algebraic Structures Integrated Mock](Unit-06-Algebraic-Structures-Problem-Solving/66-Algebraic-Structures-Integrated-Mock.md) |
+
+
+## Unit VII — Advanced Number Theory and Modular Problem-Solving
+
+These supplementary lessons deepen the official number-theory unit with additional congruence, CRT, modular-power and Diophantine problem-solving. They extend the four official syllabus units rather than changing the official syllabus.
+
+| Lesson | Topic |
+|---|---|
+| 67 | [Linear Congruences and Solution Conditions](Unit-07-Advanced-Number-Theory/67-Linear-Congruences-and-Solution-Conditions.md) |
+| 68 | [Modular Inverses and Extended Euclid Applications](Unit-07-Advanced-Number-Theory/68-Modular-Inverses-and-Extended-Euclid-Applications.md) |
+| 69 | [Chinese Remainder Theorem: Advanced Problems](Unit-07-Advanced-Number-Theory/69-Chinese-Remainder-Theorem-Advanced-Problems.md) |
+| 70 | [Fermat's Little Theorem and Modular Powers](Unit-07-Advanced-Number-Theory/70-Fermats-Little-Theorem-and-Modular-Powers.md) |
+| 71 | [Linear Diophantine Equations and GCD](Unit-07-Advanced-Number-Theory/71-Linear-Diophantine-Equations-and-GCD.md) |
+| 72 | [Number-Theory Applications and Cryptography Concepts](Unit-07-Advanced-Number-Theory/72-Number-Theory-Applications-and-Cryptography-Concepts.md) |
+| 73 | [Advanced Number Theory: Mixed Challenge Set](Unit-07-Advanced-Number-Theory/73-Advanced-Number-Theory-Mixed-Challenge-Set.md) |
+| 74 | [CS11004 Number Theory Full-Unit Mock](Unit-07-Advanced-Number-Theory/74-CS11004-Full-Syllabus-Number-Theory-Mock.md) |
