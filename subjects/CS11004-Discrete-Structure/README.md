@@ -159,3 +159,20 @@ These supplementary lessons deepen the official number-theory unit with addition
 | 72 | [Number-Theory Applications and Cryptography Concepts](Unit-07-Advanced-Number-Theory/72-Number-Theory-Applications-and-Cryptography-Concepts.md) |
 | 73 | [Advanced Number Theory: Mixed Challenge Set](Unit-07-Advanced-Number-Theory/73-Advanced-Number-Theory-Mixed-Challenge-Set.md) |
 | 74 | [CS11004 Number Theory Full-Unit Mock](Unit-07-Advanced-Number-Theory/74-CS11004-Full-Syllabus-Number-Theory-Mock.md) |
+
+
+## Unit VIII — Full-Syllabus Integration and Examination Simulation
+
+These supplementary lessons combine all four official syllabus units. They are designed for mixed-topic problem solving, proof writing, error checking and timed examination practice.
+
+| Lesson | Topic |
+|---|---|
+| 75 | [Logic and Proof Methods: Integrated Workshop](Unit-08-Full-Syllabus-Integration/75-Logic-and-Proof-Methods-Integrated-Workshop.md) |
+| 76 | [Sets, Relations and Functions: Integrated Proofs](Unit-08-Full-Syllabus-Integration/76-Sets-Relations-Functions-Integrated-Proofs.md) |
+| 77 | [Combinatorics: Advanced Counting and Extremal Arguments](Unit-08-Full-Syllabus-Integration/77-Combinatorics-Advanced-Counting-and-Extremal-Arguments.md) |
+| 78 | [Recurrences, Generating Functions and Catalan Connections](Unit-08-Full-Syllabus-Integration/78-Recurrences-Generating-Functions-and-Catalan-Connections.md) |
+| 79 | [Algebraic Structures: Classification and Counterexamples](Unit-08-Full-Syllabus-Integration/79-Algebraic-Structures-Classification-and-Counterexamples.md) |
+| 80 | [Number Theory: Integrated Congruence and Diophantine Problems](Unit-08-Full-Syllabus-Integration/80-Number-Theory-Integrated-Congruence-and-Diophantine-Problems.md) |
+| 81 | [Cross-Unit Challenge Set with Worked Checkpoints](Unit-08-Full-Syllabus-Integration/81-Cross-Unit-Challenge-Set-with-Worked-Checkpoints.md) |
+| 82 | [CS11004 Comprehensive Full-Syllabus Mock and Solutions](Unit-08-Full-Syllabus-Integration/82-CS11004-Comprehensive-Full-Syllabus-Mock-and-Solutions.md) |
+
