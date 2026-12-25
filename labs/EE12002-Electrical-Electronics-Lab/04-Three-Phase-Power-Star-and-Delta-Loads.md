@@ -36,17 +36,17 @@ For a balanced purely resistive load, \(\cos\phi=1\) ideally (approximately 1 in
 If the three phase impedances or phase currents are unequal, the single balanced formula \(\sqrt3V_LI_L\cos\phi\) is generally not valid. Calculate the real power phase by phase:
 \[
 P_{3\phi}=P_a+P_b+P_c
-=V_{aN}I_a\cos\phi_a
-+V_{bN}I_b\cos\phi_b
-+V_{cN}I_c\cos\phi_c
+=V_{a n_L}I_a\cos\phi_a
++V_{b n_L}I_b\cos\phi_b
++V_{c n_L}I_c\cos\phi_c
 \]
-for a star load when the phase-to-neutral voltages and phase currents are known. For a delta load, use the corresponding branch voltage and branch current for each branch:
+for a star load, where \(n_L\) denotes the load star point. Use the actual voltage across each phase impedance; if the load neutral is floating, do not assume these are equal to the source phase-to-neutral voltages. For a delta load, use the corresponding branch voltage and branch current for each branch:
 \[
 P_{3\phi}=V_{ab}I_{ab}\cos\phi_{ab}
 +V_{bc}I_{bc}\cos\phi_{bc}
 +V_{ca}I_{ca}\cos\phi_{ca}.
 \]
-Use the measurement method specified by the instructor for the actual trainer. In a three-wire system, a two-wattmeter method may be used; its total real power is the algebraic sum \(P=W_1+W_2\). Do not assume that method is what this particular lab uses without checking the lab sheet.
+Use the measurement method specified by the instructor for the actual trainer. In a three-wire system, a two-wattmeter method may be used; its total real power is the algebraic sum \(P=W_1+W_2\), retaining the sign of each wattmeter reading (one reading can be negative). Do not assume that method is what this particular lab uses without checking the lab sheet.
 
 ## Circuit concept
 The load bank is configured in star or delta using the designated trainer terminals. The measurement instrument is connected according to the lab’s approved three-phase power-measurement diagram. The source must be isolated while changing the load configuration.
@@ -96,7 +96,13 @@ P_{3\phi}=W_1+W_2.
 - Star: \(V_{ph}=V_L/\sqrt3\), so \(P_Y=3V_{ph}^2/R_{ph}=V_L^2/R_{ph}\).
 - Delta: \(V_{ph}=V_L\), so \(P_\Delta=3V_L^2/R_{ph}\).
 
-This last comparison assumes the same resistance per phase and the same line voltage. Label all measured values as line or phase quantities and show units.
+This last comparison assumes the same resistance per phase and the same line voltage.
+
+**Numerical consistency check (illustrative only):** take \(V_L=12\,V\) and equal phase resistances \(R_{ph}=12\,\Omega\).
+- Star: \(V_{ph}=12/\sqrt3\,V\), so \(P_Y=3(12/\sqrt3)^2/12=12\,W\).
+- Delta: \(V_{ph}=12\,V\), so \(P_\Delta=3(12)^2/12=36\,W\).
+
+The line-quantity formula gives the same values: star \(I_L=V_L/(\sqrt3R_{ph})=0.577\,A\), hence \(P_Y=\sqrt3(12)(0.577)\approx12\,W\); delta \(I_L=\sqrt3V_L/R_{ph}=1.732\,A\), hence \(P_\Delta=\sqrt3(12)(1.732)\approx36\,W\). This verifies the line/phase conversion for equal balanced resistive phase loads. These numbers are not lab settings.
 
 ## Expected verification
 For a balanced load, the measured power should agree with the balanced line/phase relations within experimental uncertainty. For an unbalanced load, compare against the phase-by-phase or approved wattmeter calculation—not the balanced shortcut.
