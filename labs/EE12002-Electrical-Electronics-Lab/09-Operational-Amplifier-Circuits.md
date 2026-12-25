@@ -108,7 +108,7 @@ The assigned op-amp circuit(s) were constructed and tested. Compare measured gai
 The pin numbers and supply connections are intentionally omitted because they depend on the exact IC. Consult its datasheet and the instructor's circuit sheet before wiring.
 
 **Inverting amplifier**
-\`\`\`text
+```text
                  R_f
             ┌──/\/\/───┐
             │          │
@@ -117,10 +117,10 @@ V_in ─R_in──●──(−)     │
 GND ─────────(+) | \\____●── V_out
                 | /
                 |/
-\`\`\`
+```
 
 **Non-inverting amplifier**
-\`\`\`text
+```text
 V_in ─────────(+) |\\
                   | \\____ V_out
              (−)  | /
@@ -130,21 +130,21 @@ V_in ─────────(+) |\\
               │
              GND
 V_out ──[Rf]──┘
-\`\`\`
+```
 
 **Voltage follower**
-\`\`\`text
+```text
 V_in ─────────(+) |\\
                   | \\____●── V_out
              (−)  | /    │
               └───|/─────┘
-\`\`\`
+```
 
 ## Waveform illustrations
 
 For an inverting amplifier, the output is amplified and inverted (ideal linear operation):
 
-\`\`\`text
+```text
 V_in:       /‾\\      /‾\\
  0 ────────/───\\────/───\\──── time
            \\___/    \\___/
@@ -152,6 +152,6 @@ V_in:       /‾\\      /‾\\
 V_out:   \\____/    \\____/
  0 ───────\\──/──────\\──/───── time
             ‾‾        ‾‾
-\`\`\`
+```
 
 For a non-inverting amplifier, the output is amplified without phase inversion. A follower reproduces the input approximately at unity gain. If the output approaches the supply rails, clipping occurs and the linear gain equations no longer describe the waveform.
