@@ -89,3 +89,35 @@ A second pass checked assumptions and places where a correct equation could stil
 The new [Visual References and Tutorials](Visual-References-and-Tutorials.md) page links external diagrams, equipment photographs, lab manuals and demonstrations. These are **reference examples from other institutions or publishers**, not photographs of NIT Silchar's EE12002 laboratory and not proof that the same trainer, wiring or component values are used locally. Remote images remain hosted by their original publishers; source attribution and links are provided. Do not copy a reference circuit into a live setup without instructor approval.
 
 **Revised overall assessment:** the nine guides are suitable for concept revision and lab-record preparation. The highest-priority remaining dependency is the current instructor-issued circuit sheet, particularly for three-phase measurement, clipper/clamper topology, IC pinouts and actual trainer connections.
+
+
+## 8. Mathematics consistency correction — 25 December 2026
+
+A follow-up review found presentation/coverage inconsistencies that the earlier equation check did not catch. The following three guides were revised:
+
+### Experiment 2 — Superposition
+- Replaced the two-source-only calculation with the general \(n\)-source sum \(x_{predicted}=\sum_{k=1}^{n}x_k\).
+- Made the three-source example consistent with the observation table.
+- Split voltage and current observation tables so unlike physical quantities are never added together.
+- Added signed difference and a warning against percentage error when the predicted response is zero or near zero.
+- Reiterated that all source contributions must refer to the same branch, response quantity, reference direction and unit.
+
+### Experiment 3 — Three-ammeter method
+- Expanded the algebra from \(P_L=VI_L\cos\phi\) through \(V=I_RR\) and the cosine rule to the final power equation, making the cancellation explicit.
+- Clarified that all three currents are RMS magnitudes and must use consistent units; convert mA to A before calculating watts.
+- Made the power-factor equation consistent with the derived result.
+- Corrected the phasor illustration to show the resultant total current and distinguish leading from lagging. The method determines \(\cos\phi\), not the sign of the phase angle.
+
+### Experiment 4 — Three-phase power
+- Separated balanced-load line/phase equations from unbalanced-load phase-by-phase power.
+- Added the correct three-phase real-power sum for unbalanced star and delta phase branches.
+- Added the two-wattmeter total-power relation \(P=W_1+W_2\), explicitly conditional on that method being the one used.
+- Added a balanced resistive-load comparison for equal per-phase resistance:
+  \[
+  P_Y=\frac{V_L^2}{R_{ph}},\qquad
+  P_\Delta=\frac{3V_L^2}{R_{ph}}.
+  \]
+- Clarified that line and phase quantities must not be interchanged.
+
+### Remaining audit note
+The core formulas in Experiments 1, 5, 7, 8 and 9 remain mathematically consistent under their stated assumptions. Experiment 6 is primarily a topology/terminology issue rather than an algebraic one. Every result still depends on using the actual instructor-approved circuit and measured readings.
