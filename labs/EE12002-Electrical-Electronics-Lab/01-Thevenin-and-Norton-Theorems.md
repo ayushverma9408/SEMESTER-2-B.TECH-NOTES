@@ -95,3 +95,36 @@ The measured load current should be close to both equivalent-circuit predictions
 
 ## Result
 Thevenin’s and Norton’s equivalent circuits were [verified/not verified] by comparing the measured load current with the calculated values. Enter actual readings and explain any significant deviation.
+
+## Circuit diagrams — conceptual equivalents
+
+These sketches show the terminal relationships, not the exact resistor network from your lab sheet. Label the same output terminals \(a\) and \(b\) in all three cases.
+
+**Original network with load**
+\`\`\`text
+       ┌────── Linear DC network ──────┐
+ (+) ──┤                               ├── a ──[ R_L ]── b
+Source └───────────────────────────────┘
+\`\`\`
+
+**Thevenin equivalent**
+\`\`\`text
+       R_th
+  ┌───/\/\/───[ + V_th - ]───┐
+  │                          │
+  └──────────[ R_L ]─────────┘
+\`\`\`
+
+**Norton equivalent**
+\`\`\`text
+       ┌──────[ R_N ]──────┐
+       │                   │
+       │       ↑ I_N       │
+       ├──────( source )───┤
+       │                   │
+       └──────[ R_L ]──────┘
+\`\`\`
+
+For both equivalent circuits, the load is connected across the same pair of terminals. The Thevenin and Norton source symbols above are conceptual; follow the polarity and current-arrow convention used in your calculations.
+
+**Measurement reminder:** measure \(V_{th}\) with the load disconnected. Determine \(R_{th}\) only with the independent sources safely deactivated and the circuit isolated. Never use an ohmmeter on an energized network.
