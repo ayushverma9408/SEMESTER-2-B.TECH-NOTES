@@ -89,19 +89,22 @@ Positive clipped output (illustrative):
 
 The flat top represents a positive limiting level. A negative clipper produces the corresponding limitation on the negative side. A biased clipper sets the limiting level using its reference source; a real diode introduces a forward-voltage drop.
 
-**Clamper concept:** a clamper shifts the waveform vertically rather than intentionally cutting off a portion.
+**Clamper concept:** a clamper shifts a waveform vertically rather than intentionally cutting off a portion.
 
+Input (centered around zero):
 ```text
-Input (centered around 0):
-       /‾\\      /‾\\
- 0 ───/───\\────/───\\────
-     /     \\__/     \\__
-
-Positive clamper (shifted upward, idealized):
-       /‾\\      /‾\\
- 0 ───/───\\────/───\\────
-       \\___/      \\___
- (entire waveform sits above the original reference)
+       /\        /\
+      /  \      /  \
+─────/────\────/────\────
+    /      \__/      \__
 ```
 
-A negative clamper shifts the waveform downward. The exact clamp level depends on diode drop, capacitor charge, load and the \(RC/T\) ratio.
+Positive clamper (idealized upward shift; negative peaks near zero):
+```text
+        /\        /\
+       /  \      /  \
+______/────\____/────\____  reference
+     (waveform is shifted upward)
+```
+
+A negative clamper shifts the waveform downward instead. The exact clamp level depends on diode orientation, diode drop, capacitor charge, load and the \(RC/T\) ratio.
