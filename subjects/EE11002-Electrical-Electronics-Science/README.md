@@ -76,12 +76,24 @@
 - [Lesson 41 — Combinational Logic Design Using MUX and Adders](Unit-08-Basic-Digital-Electronics/41-Combinational-Logic-Design-Using-MUX-and-Adders.md)
 - [Lesson 42 — Unit VIII Revision and Solved Practice](Unit-08-Basic-Digital-Electronics/42-Unit-08-Revision-and-Solved-Practice.md)
 
+
+### Unit IX — Integrated Problem-Solving and Numericals
+
+- [Lesson 43 — DC Networks: Solved Numericals](Unit-09-Integrated-Problem-Solving/43-DC-Networks-Solved-Numericals.md)
+- [Lesson 44 — AC Circuits: Solved Numericals](Unit-09-Integrated-Problem-Solving/44-AC-Circuits-Solved-Numericals.md)
+- [Lesson 45 — Three-Phase Systems and Instrumentation Problems](Unit-09-Integrated-Problem-Solving/45-Three-Phase-and-Instrumentation-Problems.md)
+- [Lesson 46 — Electrical Machines: Solved Numericals](Unit-09-Integrated-Problem-Solving/46-Electrical-Machines-Solved-Numericals.md)
+- [Lesson 47 — Diodes and Rectifiers: Solved Problems](Unit-09-Integrated-Problem-Solving/47-Diode-and-Rectifier-Solved-Problems.md)
+- [Lesson 48 — BJT and MOSFET: Solved Problems](Unit-09-Integrated-Problem-Solving/48-BJT-and-MOSFET-Solved-Problems.md)
+- [Lesson 49 — Operational Amplifiers: Solved Numericals](Unit-09-Integrated-Problem-Solving/49-Op-Amp-Solved-Numericals.md)
+- [Lesson 50 — Digital Electronics: Solved Practice](Unit-09-Integrated-Problem-Solving/50-Digital-Electronics-Solved-Practice.md)
+
 ## Study material
 
 - [ ] Unit notes
 - [ ] Circuit diagrams
 - [ ] Formula sheet
-- [ ] Solved numericals
+- [x] Solved numericals
 - [ ] Important questions / PYQs
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, EE11002.
