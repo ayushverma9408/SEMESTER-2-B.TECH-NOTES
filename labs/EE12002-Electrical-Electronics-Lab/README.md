@@ -1,21 +1,41 @@
 # EE12002 — Electrical and Electronics Science Laboratory
 
-**Semester:** II · **L-T-P-C:** 0-0-2-1
+**Semester:** II · **L-T-P-C:** 0-0-2-1 · **Course type:** Professional Core Laboratory
 
-## Experiments listed in the syllabus
+This folder follows the nine experiments listed for EE12002 in the NIT Silchar undergraduate syllabus. Each guide is written for preparation and understanding; always follow the current lab manual, instructor's circuit diagram, component ratings and safety instructions.
 
-1. Verify Thevenin's and Norton's theorems in a DC circuit.
-2. Verify the superposition theorem in DC circuits.
-3. Measure power in a single-phase AC circuit using the three-ammeter method.
-4. Measure three-phase power with star- and delta-connected variable loads.
-5. Familiarization with components and instruments.
-6. Design positive and negative clipper and clamper circuits.
-7. Plot and compare the V-I characteristics of PN-junction and Zener diodes.
-8. Implement Boolean functions using logic gates.
-9. Design circuits using an operational amplifier.
+## Experiment index
 
-## Lab record template
+| No. | Experiment | Guide |
+|---:|---|---|
+| 1 | Thevenin’s and Norton’s theorems in DC circuits | [01 — Thevenin and Norton](01-Thevenin-and-Norton-Theorems.md) |
+| 2 | Superposition theorem in DC circuits | [02 — Superposition](02-Superposition-Theorem.md) |
+| 3 | Single-phase AC power by three-ammeter method | [03 — Three-ammeter method](03-Single-Phase-AC-Power-Three-Ammeter-Method.md) |
+| 4 | Three-phase power with star and delta loads | [04 — Three-phase power](04-Three-Phase-Power-Star-and-Delta-Loads.md) |
+| 5 | Familiarization with components and instruments | [05 — Components and instruments](05-Components-and-Measuring-Instruments.md) |
+| 6 | Positive/negative clippers and clampers | [06 — Clippers and clampers](06-Positive-Negative-Clipper-and-Clamper-Circuits.md) |
+| 7 | PN and Zener diode V–I characteristics | [07 — Diode characteristics](07-PN-and-Zener-Diode-VI-Characteristics.md) |
+| 8 | Boolean functions using logic gates | [08 — Logic gates](08-Boolean-Functions-Using-Logic-Gates.md) |
+| 9 | Operational-amplifier circuits | [09 — Op-amp circuits](09-Operational-Amplifier-Circuits.md) |
 
-For each experiment, record: **Aim · Apparatus · Circuit diagram · Theory · Procedure · Observation table · Calculations · Result · Precautions · Viva questions**.
+## Recommended lab-record structure
 
-**Official source:** NIT Silchar NEP UG syllabus, CSE department section, EE12002.
+For every experiment, complete the record with: **Aim · Apparatus · Circuit diagram · Theory · Procedure · Observation table · Sample calculations · Result · Precautions · Viva questions**.
+
+- Enter actual readings from your own lab session; blank tables are intentional.
+- Label all measured quantities with units and distinguish line quantities from phase quantities.
+- Show signed current/voltage contributions where required.
+- Draw the exact circuit supplied by your instructor; text descriptions here are conceptual, not wiring substitutes.
+- Verify equations and component ratings against the apparatus and the instructor's manual.
+
+## Safety
+
+- Mains AC and three-phase experiments must be performed only in the supervised laboratory.
+- Isolate the supply before changing any circuit connection.
+- Use current-limited supplies, rated meters and appropriate protective arrangements.
+- Never measure resistance on an energized circuit or place an ammeter directly across a source.
+- For semiconductor and op-amp circuits, check the exact device datasheet and never exceed ratings.
+
+## Official syllabus
+
+NIT Silchar, NEP Undergraduate Syllabus, course EE12002 — Electrical and Electronics Science Laboratory (0-0-2-1). See the institute's [official UG syllabus PDF](https://www.nits.ac.in/storage/files/ug-syllabus-1st-2nd-3rd-4th-final-nep-19-nov-26-uploaded-website.pdf).
