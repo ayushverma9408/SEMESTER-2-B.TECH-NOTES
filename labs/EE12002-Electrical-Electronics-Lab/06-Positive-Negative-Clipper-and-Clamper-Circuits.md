@@ -68,3 +68,40 @@ Use the circuit diagrams supplied by the instructor or textbook: a series/shunt 
 
 ## Result
 The four circuits were studied and their output waveforms recorded. State the observed clipping thresholds and DC shifts from actual oscilloscope readings.
+
+## Circuit and waveform illustrations
+
+These are idealized functional sketches. Diode orientation, series/shunt placement, bias source and output reference determine the exact circuit. Use the instructor's schematic for construction.
+
+**Clipper concept:** the diode network limits one side of the input waveform.
+
+\`\`\`text
+Input sine:       /‾\\      /‾\\
+                 /   \\    /   \\
+ 0 ─────────────/─────\\──/─────\\────
+               /       \\/       \\
+
+Positive clipped output (illustrative):
+              ────────      ────────
+             /        \\    /        \\
+ 0 ─────────/──────────\\──/──────────\\─
+\`\`\`
+
+The flat top represents a positive limiting level. A negative clipper produces the corresponding limitation on the negative side. A biased clipper sets the limiting level using its reference source; a real diode introduces a forward-voltage drop.
+
+**Clamper concept:** a clamper shifts the waveform vertically rather than intentionally cutting off a portion.
+
+\`\`\`text
+Input (centered around 0):
+       /‾\\      /‾\\
+ 0 ───/───\\────/───\\────
+     /     \\__/     \\__
+
+Positive clamper (shifted upward, idealized):
+       /‾\\      /‾\\
+ 0 ───/───\\────/───\\────
+       \\___/      \\___
+ (entire waveform sits above the original reference)
+\`\`\`
+
+A negative clamper shifts the waveform downward. The exact clamp level depends on diode drop, capacitor charge, load and the \(RC/T\) ratio.
