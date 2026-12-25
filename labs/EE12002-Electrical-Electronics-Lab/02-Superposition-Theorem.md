@@ -76,7 +76,7 @@ The superposition theorem was [verified/not verified]. Attach signed observation
 
 A generic two-source network is shown below. The resistor arrangement and values must match the circuit supplied in your lab sheet.
 
-\`\`\`text
+```text
         R1                 R3
   + ──/\/\/───●──────────/\/\/───●──
  V1           │                   │
@@ -85,16 +85,16 @@ A generic two-source network is shown below. The resistor arrangement and values
   - ──────────●───────────────────●──
                \                 /
                 \── source V2 ──/
-\`\`\`
+```
 
 When considering **V1 alone**, replace the ideal independent V2 voltage source with a short circuit. When considering **V2 alone**, short the ideal independent V1 voltage source. Keep all resistors and the selected response reference direction unchanged. The sketch is a conceptual topology; use your instructor's exact network for wiring.
 
 ## Visual check — algebraic addition
 
-\`\`\`text
+```text
 Response due to V1:       x1  ───────►
 Response due to V2:       x2  ◄────
 Algebraic total:        x1 + x2 ───►
-\`\`\`
+```
 
 The arrows illustrate signed contributions only. They are not measured waveform plots. If a contribution opposes the chosen reference direction, enter it as negative before summing.
