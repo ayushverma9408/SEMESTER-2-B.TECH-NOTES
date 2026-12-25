@@ -21,6 +21,7 @@
 15. Determine surface tension of the given organic compound using a stalagmometer.
 
 ## Experiment guides
+- [Experiment 9 — Quantitative Estimation of Cu(II) by Iodometry](./09-Estimation-of-Copper-II-Iodometry.md)
 
 - [Experiment 8 — Estimation of Fe(III) using Standard K₂Cr₂O₇](./08-Estimation-of-FeIII-K2Cr2O7.md)
 
