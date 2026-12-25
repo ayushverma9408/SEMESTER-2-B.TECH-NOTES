@@ -25,6 +25,7 @@
 - [01 — Total hardness of water by EDTA titration](01-Total-Hardness-of-Water-EDTA.md)
 - [02 — Estimation of magnesium by EDTA titration](02-Estimation-of-Magnesium-EDTA.md)
 - [03 — Estimation of calcium by EDTA titration](03-Estimation-of-Calcium-EDTA.md)
+- [04 — Determination of dissolved oxygen (Winkler method)](04-Dissolved-Oxygen-Winkler-Method.md)
 
 Each guide is written for learning and lab-record preparation. Fill observation tables with your own readings; illustrative numerical examples are explicitly labeled and are not experimental data. Follow the instructor's manual for exact reagent concentrations, sample volumes, procedures and safety requirements.
 
