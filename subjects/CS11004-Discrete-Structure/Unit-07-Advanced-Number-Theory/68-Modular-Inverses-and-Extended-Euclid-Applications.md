@@ -47,13 +47,13 @@ Solve \(17x\equiv8\pmod{43}\).
 
 Multiply both sides by 38:
 \[
-x\equiv38\cdot8=304\equiv\boxed{4}\pmod{43}.
+x\equiv38\cdot8=304\equiv304-7(43)=\boxed{3}\pmod{43}.
 \]
-Check: \(17\cdot4=68\equiv25\), not 8 — this indicates an arithmetic slip if the product is reduced incorrectly. Recalculate: \(38\cdot8=304\), and \(304-7(43)=3\). Therefore the correct solution is
+Check in the original congruence:
 \[
-\boxed{x\equiv3\pmod{43}},
+17\cdot3=51\equiv8\pmod{43}.
 \]
-and indeed \(17\cdot3=51\equiv8\pmod{43}\).
+So the solution is \(\boxed{x\equiv3\pmod{43}}\).
 
 **Lesson:** Always substitute the final residue into the original congruence.
 
