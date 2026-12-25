@@ -28,11 +28,17 @@ Thus
 \[
 \cos\phi=\frac{I^2-I_R^2-I_L^2}{2I_RI_L}.
 \]
-The load real power is
+The real power absorbed by the unknown load is
 \[
-P=VI_L\cos\phi
-=\frac{R}{2}(I^2-I_R^2-I_L^2).
+P_L=VI_L\cos\phi.
 \]
+Since \(V=I_RR\), substitute the cosine-rule result:
+\[
+P_L=(I_RR)I_L
+\left(\frac{I^2-I_R^2-I_L^2}{2I_RI_L}\right)
+=\frac{R}{2}\left(I^2-I_R^2-I_L^2\right).
+\]
+Thus the standard-resistor current \(I_R\) cancels during simplification. All three current symbols in this expression are RMS magnitudes; their units must be the same (all A or all mA converted to A before calculating watts).
 This expression assumes the standard resistor is effectively non-inductive and all three readings are RMS currents at the same frequency.
 
 ## Circuit concept
@@ -60,11 +66,12 @@ Connect the known non-inductive resistor and unknown load in parallel across the
 P=\frac{R}{2}(I^2-I_R^2-I_L^2),\qquad
 V=I_RR.
 \]
-Then
+Then calculate power factor using
 \[
-\cos\phi=\frac{P}{VI_L}.
+\cos\phi=\frac{I^2-I_R^2-I_L^2}{2I_RI_L}
+=\frac{P_L}{VI_L}.
 \]
-Check that the calculated power factor lies between 0 and 1 for an ordinary passive load, allowing for measurement uncertainty. If it does not, recheck wiring, readings, units and assumptions.
+For an ordinary passive load, the power factor magnitude should lie between 0 and 1. A value outside this range indicates inconsistent readings, units, wiring or violation of the method assumptions. The method determines \(\cos\phi\), not whether the load is leading or lagging; that requires phase information or knowledge of the load.
 
 ## Expected verification
 The calculated load power should be physically reasonable and agree with a reference measurement within experimental uncertainty.
@@ -107,18 +114,24 @@ Use the actual trainer's wiring diagram and meter terminals; this is a connectio
 
 ## Phasor illustration
 
-Take the supply voltage and standard-resistor current as the horizontal reference. The load current lags by \(\phi\) for an inductive load.
+Take the supply voltage and resistor current \(\vec I_R\) as the horizontal reference. For a lagging load, \(\vec I_L\) is below the reference axis by angle \(\phi\). The total current is the vector resultant.
 
 ```text
-                 I_R  (reference)
+                    I_R
 O────────────────────────────►
- \\
-  \\  I_L (lags by φ)
-   ↘
-    ↘
-     ↘
+ \\                         /
+  \\  φ                    /  I (resultant)
+   \\                    /
+    ↘ I_L               ↗
+     (lagging)
 
-Total current I = vector sum of I_R and I_L.
+For a leading load, I_L is above the horizontal reference.
 ```
 
-The phasor sketch is qualitative. For a leading load, the load-current phasor is above the reference axis. Use the measured RMS magnitudes in the cosine-rule equation.
+Vector relation and magnitude:
+\[
+\vec I=\vec I_R+\vec I_L,
+\qquad
+I^2=I_R^2+I_L^2+2I_RI_L\cos\phi.
+\]
+The sketch is qualitative, not to scale. The three-ammeter readings provide magnitudes; the cosine rule determines \(\cos\phi\), but does not by itself identify the sign of the phase angle.
