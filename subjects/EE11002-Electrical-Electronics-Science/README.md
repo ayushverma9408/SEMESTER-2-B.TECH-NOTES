@@ -111,6 +111,17 @@
 - [Lesson 65 — Mock Paper 7 — Conceptual and Fault-Finding Test](Unit-11-Exam-Simulation/65-Mock-Paper-7-Conceptual-and-Fault-Finding.md)
 - [Lesson 66 — Mock Paper 8 — Full-Syllabus Cumulative Test](Unit-11-Exam-Simulation/66-Mock-Paper-8-Full-Syllabus-Cumulative-Test.md)
 
+### Unit XII — Viva and Important Questions
+
+- [Lesson 67 — Electrical Safety and DC Networks — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/67-DC-Networks-Viva-and-Important-Questions.md)
+- [Lesson 68 — AC Circuits — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/68-AC-Circuits-Viva-and-Important-Questions.md)
+- [Lesson 69 — Three-Phase Systems and Instruments — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/69-Three-Phase-and-Instrumentation-Viva.md)
+- [Lesson 70 — Electrical Machines — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/70-Electrical-Machines-Viva-and-Important-Questions.md)
+- [Lesson 71 — Diodes and Rectifiers — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/71-Diodes-and-Rectifiers-Viva.md)
+- [Lesson 72 — BJT and MOSFET — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/72-BJT-and-MOSFET-Viva.md)
+- [Lesson 73 — Operational Amplifiers — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/73-Operational-Amplifiers-Viva.md)
+- [Lesson 74 — Basic Digital Electronics — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/74-Digital-Electronics-Viva-and-Important-Questions.md)
+
 ## Study material
 
 - [ ] Unit notes
