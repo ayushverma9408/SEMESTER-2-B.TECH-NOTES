@@ -111,3 +111,19 @@
 | 48 | [Applications of Number Theory in Cryptography](Unit-04-Number-Theory/48-Applications-of-Number-Theory-in-Cryptography.md) |
 | 49 | [Number Theory: Worked-Problem Workshop](Unit-04-Number-Theory/49-Number-Theory-Worked-Problem-Workshop.md) |
 | 50 | [Number Theory: Unit Revision and Practice](Unit-04-Number-Theory/50-Number-Theory-Unit-Revision-and-Practice.md) |
+
+
+## Unit V — Advanced Proofs and Integrated Problem-Solving
+
+These supplementary lessons extend the four official syllabus units through proof drills, integrated exercises and timed practice. They do not introduce a new official syllabus unit.
+
+| Lesson | Topic |
+|---|---|
+| 51 | [Logic: Proof Strategies and Equivalence Drills](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/51-Logic-Proof-Strategies-and-Equivalence-Drills.md) |
+| 52 | [Mathematical Induction and Strong-Induction Challenges](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/52-Mathematical-Induction-and-Strong-Induction-Challenges.md) |
+| 53 | [Relations: Equivalence and Poset Problem-Solving](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/53-Relations-Equivalence-and-Poset-Problem-Solving.md) |
+| 54 | [Functions: Injections, Surjections and Counting](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/54-Functions-Injections-Surjections-and-Counting.md) |
+| 55 | [Counting: Pigeonhole and Inclusion–Exclusion Masterclass](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/55-Counting-Pigeonhole-and-Inclusion-Exclusion-Masterclass.md) |
+| 56 | [Recurrences and Generating Functions Workshop](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/56-Recurrences-and-Generating-Functions-Workshop.md) |
+| 57 | [Catalan, Stirling and Fibonacci Problem Set](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/57-Catalan-Stirling-and-Fibonacci-Problem-Set.md) |
+| 58 | [Unit-Integrated Proof and Combinatorics Mock](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/58-Unit-Integrated-Proof-and-Combinatorics-Mock.md) |
