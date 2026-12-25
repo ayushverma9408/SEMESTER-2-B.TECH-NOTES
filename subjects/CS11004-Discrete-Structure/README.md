@@ -176,3 +176,20 @@ These supplementary lessons combine all four official syllabus units. They are d
 | 81 | [Cross-Unit Challenge Set with Worked Checkpoints](Unit-08-Full-Syllabus-Integration/81-Cross-Unit-Challenge-Set-with-Worked-Checkpoints.md) |
 | 82 | [CS11004 Comprehensive Full-Syllabus Mock and Solutions](Unit-08-Full-Syllabus-Integration/82-CS11004-Comprehensive-Full-Syllabus-Mock-and-Solutions.md) |
 
+
+
+## Unit IX — Advanced Examination Problem-Solving
+
+These supplementary lessons focus on proof quality, deeper counting methods, recurrence techniques, algebraic-structure tests and a longer examination simulation. They reinforce the official syllabus without adding unrelated topics.
+
+| Lesson | Topic |
+|---|---|
+| 83 | [Proof Construction and Logical Error Analysis](Unit-09-Advanced-Exam-Problem-Solving/83-Proof-Construction-and-Logical-Error-Analysis.md) |
+| 84 | [Equivalence Relations, Partitions and Posets: Deep Dive](Unit-09-Advanced-Exam-Problem-Solving/84-Equivalence-Relations-Partitions-and-Poset-Deep-Dive.md) |
+| 85 | [Advanced Counting: Restrictions and Bijection Methods](Unit-09-Advanced-Exam-Problem-Solving/85-Advanced-Counting-Restrictions-and-Bijection-Methods.md) |
+| 86 | [Inclusion–Exclusion, Derangements and Stirling Applications](Unit-09-Advanced-Exam-Problem-Solving/86-Inclusion-Exclusion-Derangements-and-Stirling-Applications.md) |
+| 87 | [Linear Recurrences: Nonhomogeneous Cases and Repeated Roots](Unit-09-Advanced-Exam-Problem-Solving/87-Linear-Recurrences-Nonhomogeneous-and-Repeated-Roots.md) |
+| 88 | [Generating Functions: Coefficient Extraction Workshop](Unit-09-Advanced-Exam-Problem-Solving/88-Generating-Functions-Coefficient-Extraction-Workshop.md) |
+| 89 | [Algebraic Structures: Operation Tables and Subgroup Tests](Unit-09-Advanced-Exam-Problem-Solving/89-Algebraic-Structures-Operation-Tables-and-Subgroup-Tests.md) |
+| 90 | [CS11004 Advanced 80-Mark Examination Mock and Solutions](Unit-09-Advanced-Exam-Problem-Solving/90-CS11004-Advanced-80-Mark-Examination-Mock-with-Solutions.md) |
+
