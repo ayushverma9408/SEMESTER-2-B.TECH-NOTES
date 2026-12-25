@@ -111,6 +111,17 @@
 - [Lesson 65 — Mock Paper 7 — Conceptual and Fault-Finding Test](Unit-11-Exam-Simulation/65-Mock-Paper-7-Conceptual-and-Fault-Finding.md)
 - [Lesson 66 — Mock Paper 8 — Full-Syllabus Cumulative Test](Unit-11-Exam-Simulation/66-Mock-Paper-8-Full-Syllabus-Cumulative-Test.md)
 
+### Unit XV — Integrated Practice and Challenge Sets
+
+- [Lesson 91 — Integrated Practice Set 1 — DC Networks and AC Fundamentals](Unit-15-Integrated-Practice-and-Challenge-Sets/91-Integrated-Practice-DC-and-AC.md)
+- [Lesson 92 — Integrated Practice Set 2 — Three-Phase and Instrumentation](Unit-15-Integrated-Practice-and-Challenge-Sets/92-Integrated-Practice-Three-Phase-and-Instruments.md)
+- [Lesson 93 — Integrated Practice Set 3 — Electrical Machines](Unit-15-Integrated-Practice-and-Challenge-Sets/93-Integrated-Practice-Electrical-Machines.md)
+- [Lesson 94 — Integrated Practice Set 4 — Diodes and Rectifiers](Unit-15-Integrated-Practice-and-Challenge-Sets/94-Integrated-Practice-Diodes-and-Rectifiers.md)
+- [Lesson 95 — Integrated Practice Set 5 — BJT and MOSFET](Unit-15-Integrated-Practice-and-Challenge-Sets/95-Integrated-Practice-BJT-and-MOSFET.md)
+- [Lesson 96 — Integrated Practice Set 6 — Operational Amplifiers](Unit-15-Integrated-Practice-and-Challenge-Sets/96-Integrated-Practice-Operational-Amplifiers.md)
+- [Lesson 97 — Integrated Practice Set 7 — Digital Electronics](Unit-15-Integrated-Practice-and-Challenge-Sets/97-Integrated-Practice-Digital-Electronics.md)
+- [Lesson 98 — Integrated Practice Set 8 — Full-Syllabus Mixed Challenge](Unit-15-Integrated-Practice-and-Challenge-Sets/98-Full-Syllabus-Mixed-Challenge.md)
+
 ### Unit XIV — Markwise Question Banks
 
 - [Lesson 83 — DC Networks — 1, 2, 5 and 10 Mark Question Bank](Unit-14-Markwise-Question-Banks/83-DC-Networks-Markwise-Question-Bank.md)
