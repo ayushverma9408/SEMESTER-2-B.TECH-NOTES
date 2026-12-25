@@ -7,11 +7,16 @@ Remote images are embedded from their original hosts; click each image or source
 ## 1. Thevenin's and Norton's theorems
 
 **Circuit diagrams and explanation**
+
+[![Example Thevenin theorem experiment circuit and measurement diagram](https://media.cheggcdn.com/media/027/0270a583-6a78-4d88-aaa6-44464458b505/phpXpOGA9)](https://www.chegg.com/homework-help/questions-and-answers/thevenin-s-theorem-objective-objective-experiment-verify-thevenin-s-theorem-theory-apparat-q94543802)
+
 - [University of Alberta — Lab 2: Circuit Theorems](https://www.ece.ualberta.ca/~terheide/ECE202-lab/lab2.html) — includes a test circuit, meter placement and a simulation demonstration.
 - [IIT Kharagpur — Experimental verification of Thevenin theorem (video)](https://www.youtube.com/watch?v=DC1RUj0cFf0) — practical demonstration of connections and measurement workflow.
 - [IIT Kharagpur Signals & Networks — Thevenin/Norton lab PDF](https://ee.iitkgp.ac.in/assets/file/TeachingLabs/SigNet/Superposition_Thevenin.pdf) — a detailed lab-manual reference; its setup is not necessarily the EE12002 setup.
 
 ## 2. Superposition theorem
+
+[![Superposition theorem circuit and single-source diagrams](https://filo-question-diagrams.cdn.askfilo.com/6734237_mwXNAb_1764838722445883206_1000052801.png)](https://askfilo.com/user-question-answers-smart-solutions/verification-of-superposition-theorem-circuit-diagram-figure-3433303831353439)
 
 - [Green University — Superposition theorem experiment (video)](https://www.youtube.com/watch?v=ezlPBZ-0WOM) — shows the source-by-source method and practical data collection.
 - [Universiti Teknologi Malaysia — Superposition, Thevenin and Norton lab sheet (PDF)](https://fke.utm.my/wp-content/uploads/2023/03/Experiment-1-SUPERPOSITION-THEVENIN-AND-NORTON-THEOREMS-1.pdf) — includes a worked circuit diagram and pre-lab analysis.
