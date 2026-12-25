@@ -110,14 +110,22 @@ For a balanced star load, \(V_L=\sqrt3V_{ph}\) and \(I_L=I_{ph}\). For a balance
 
 ## Three-phase voltage waveform illustration
 
-Balanced phase voltages have equal frequency and are displaced by \(120^\circ\).
+Balanced phase voltages have equal frequency and are displaced by \(120^\circ\). The normalized sample values below illustrate three sine waves:
+\[
+v_A=\sin\theta,\quad v_B=\sin(\theta-120^\circ),\quad
+v_C=\sin(\theta+120^\circ).
+\]
 
-```text
-Voltage
-  +       A       /\\          /\\
-  0 ─────────────/──\\────────/──\\──── time
-  -      B   \\__/    \\__/  C
-         (three equal sine waves, shifted by 120°)
-```
+| \(\theta\) | \(v_A/V_m\) | \(v_B/V_m\) | \(v_C/V_m\) |
+|---:|---:|---:|---:|
+| 0° | 0 | −0.866 | +0.866 |
+| 60° | +0.866 | −0.866 | 0 |
+| 120° | +0.866 | 0 | −0.866 |
+| 180° | 0 | +0.866 | −0.866 |
+| 240° | −0.866 | +0.866 | 0 |
+| 300° | −0.866 | 0 | +0.866 |
+| 360° | 0 | −0.866 | +0.866 |
+
+The values are normalized and rounded; they illustrate phase displacement, not measured lab readings or phase sequence.
 
 This is a phase-shift concept, not a scale-accurate plot. Do not infer phase sequence or measured values from this sketch.
