@@ -75,7 +75,7 @@ These are idealized functional sketches. Diode orientation, series/shunt placeme
 
 **Clipper concept:** the diode network limits one side of the input waveform.
 
-\`\`\`text
+```text
 Input sine:       /‾\\      /‾\\
                  /   \\    /   \\
  0 ─────────────/─────\\──/─────\\────
@@ -85,13 +85,13 @@ Positive clipped output (illustrative):
               ────────      ────────
              /        \\    /        \\
  0 ─────────/──────────\\──/──────────\\─
-\`\`\`
+```
 
 The flat top represents a positive limiting level. A negative clipper produces the corresponding limitation on the negative side. A biased clipper sets the limiting level using its reference source; a real diode introduces a forward-voltage drop.
 
 **Clamper concept:** a clamper shifts the waveform vertically rather than intentionally cutting off a portion.
 
-\`\`\`text
+```text
 Input (centered around 0):
        /‾\\      /‾\\
  0 ───/───\\────/───\\────
@@ -102,6 +102,6 @@ Positive clamper (shifted upward, idealized):
  0 ───/───\\────/───\\────
        \\___/      \\___
  (entire waveform sits above the original reference)
-\`\`\`
+```
 
 A negative clamper shifts the waveform downward. The exact clamp level depends on diode drop, capacitor charge, load and the \(RC/T\) ratio.
