@@ -72,7 +72,7 @@ Percentage difference between measured and predicted current:
 \%\text{ difference}=
 \frac{|I_{measured}-I_{predicted}|}{|I_{predicted}|}\times100\%.
 \]
-Use consistent units and state which predicted value is used.
+Use consistent units and state which predicted value is used. If the predicted current is zero (or extremely close to zero), percentage difference is undefined or misleading; report the absolute current difference instead.
 
 ## Expected verification
 The measured load current should be close to both equivalent-circuit predictions within component tolerance and instrument uncertainty. Thevenin and Norton predictions should agree algebraically.
