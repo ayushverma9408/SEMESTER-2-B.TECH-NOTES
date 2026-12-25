@@ -81,3 +81,43 @@ The readings should be consistent with the connection relationships and three-ph
 
 ## Result
 Three-phase power was measured for star and delta load configurations. Enter the measured readings and state whether the expected relations were verified.
+
+## Connection diagrams — star and delta
+
+The following show only the load-element relationships. They omit the source, protection and measuring instruments; use the instructor-approved trainer diagram for actual connections.
+
+**Star (Y) load**
+\`\`\`text
+ L1 ───[ Z1 ]───┐
+                │
+ L2 ───[ Z2 ]───┼──● N (star point)
+                │
+ L3 ───[ Z3 ]───┘
+\`\`\`
+
+**Delta (Δ) load**
+\`\`\`text
+             L1
+              ●
+             / \\
+        [Z31]   [Z12]
+           /     \\
+         ●──[Z23]──●
+        L3          L2
+\`\`\`
+
+For a balanced star load, \(V_L=\sqrt3V_{ph}\) and \(I_L=I_{ph}\). For a balanced delta load, \(V_L=V_{ph}\) and \(I_L=\sqrt3I_{ph}\).
+
+## Three-phase voltage waveform illustration
+
+Balanced phase voltages have equal frequency and are displaced by \(120^\circ\).
+
+\`\`\`text
+Voltage
+  +       A       /\\          /\\
+  0 ─────────────/──\\────────/──\\──── time
+  -      B   \\__/    \\__/  C
+         (three equal sine waves, shifted by 120°)
+\`\`\`
+
+This is a phase-shift concept, not a scale-accurate plot. Do not infer phase sequence or measured values from this sketch.
