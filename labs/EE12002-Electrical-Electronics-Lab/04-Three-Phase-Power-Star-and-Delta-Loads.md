@@ -12,6 +12,8 @@ Three-phase supplies can be lethal. This is a supervised laboratory experiment o
 ## Theory
 A balanced three-phase system has three equal-frequency phase voltages separated by \(120^\circ\).
 
+### Balanced loads — line and phase quantities
+
 For a balanced star (Y) connection:
 \[
 V_L=\sqrt3 V_{ph},\qquad I_L=I_{ph}.
@@ -20,12 +22,31 @@ For a balanced delta (Δ) connection:
 \[
 V_L=V_{ph},\qquad I_L=\sqrt3 I_{ph}.
 \]
+Here \(V_L,I_L\) are line-to-line voltage and line current; \(V_{ph},I_{ph}\) are the voltage across and current through one phase impedance. Do not mix a line quantity from one relation with a phase quantity from another.
+
 For either balanced connection, total real power is
 \[
-P=\sqrt3 V_L I_L\cos\phi
-=3V_{ph}I_{ph}\cos\phi.
+P_{3\phi}=3V_{ph}I_{ph}\cos\phi
+=\sqrt3 V_LI_L\cos\phi.
 \]
-For a balanced purely resistive load, \(\cos\phi\approx1\). For unbalanced loads, do not blindly apply the balanced-load formula; use the measurement method and equations specified by the instructor.
+For a balanced purely resistive load, \(\cos\phi=1\) ideally (approximately 1 in a real experiment).
+
+### Unbalanced loads — do not use the balanced shortcut
+
+If the three phase impedances or phase currents are unequal, the single balanced formula \(\sqrt3V_LI_L\cos\phi\) is generally not valid. Calculate the real power phase by phase:
+\[
+P_{3\phi}=P_a+P_b+P_c
+=V_{aN}I_a\cos\phi_a
++V_{bN}I_b\cos\phi_b
++V_{cN}I_c\cos\phi_c
+\]
+for a star load when the phase-to-neutral voltages and phase currents are known. For a delta load, use the corresponding branch voltage and branch current for each branch:
+\[
+P_{3\phi}=V_{ab}I_{ab}\cos\phi_{ab}
++V_{bc}I_{bc}\cos\phi_{bc}
++V_{ca}I_{ca}\cos\phi_{ca}.
+\]
+Use the measurement method specified by the instructor for the actual trainer. In a three-wire system, a two-wattmeter method may be used; its total real power is the algebraic sum \(P=W_1+W_2\). Do not assume that method is what this particular lab uses without checking the lab sheet.
 
 ## Circuit concept
 The load bank is configured in star or delta using the designated trainer terminals. The measurement instrument is connected according to the lab’s approved three-phase power-measurement diagram. The source must be isolated while changing the load configuration.
@@ -42,26 +63,43 @@ The load bank is configured in star or delta using the designated trainer termin
 
 ## Observation table
 
-| Connection | Load setting | \(V_L\) (V) | \(I_L\) (A) | Power factor (if known) | Measured power (W) |
+| Connection | Load setting / balance | \(V_L\) (V) | \(I_L\) (A) | Power factor (if known) | Measured power (W) |
 |---|---|---:|---:|---:|---:|
 | Star | | | | | |
 | Star | | | | | |
 | Delta | | | | | |
 | Delta | | | | | |
 
+If phase quantities are available, add a separate table with \(V_{ph}\), \(I_{ph}\), and phase power for phases a, b and c. Do not enter line voltage in a phase-voltage column.
+
 ## Calculations
-For a balanced load:
+
+**Step 1 — Identify the load condition.** State whether the three phase loads are balanced. Do not apply the balanced formula to unequal phase loads.
+
+**Step 2 — For a balanced load**, use either one consistent set of quantities:
 \[
-P_{Y/\Delta}=\sqrt3V_LI_L\cos\phi.
+P_{3\phi}=\sqrt3V_LI_L\cos\phi
 \]
-Where phase quantities are measured:
+or
 \[
-P=3V_{ph}I_{ph}\cos\phi.
+P_{3\phi}=3V_{ph}I_{ph}\cos\phi.
 \]
-Show the units and identify whether each voltage/current is a line or phase quantity.
+
+**Step 3 — For an unbalanced load**, add the three phase/branch real powers using the corresponding phase or branch voltage and current, or use the approved wattmeter method:
+\[
+P_{3\phi}=P_a+P_b+P_c
+\quad\text{or, for a two-wattmeter method,}\quad
+P_{3\phi}=W_1+W_2.
+\]
+
+**Balanced resistive-load check:** if each phase has resistance \(R_{ph}\), then
+- Star: \(V_{ph}=V_L/\sqrt3\), so \(P_Y=3V_{ph}^2/R_{ph}=V_L^2/R_{ph}\).
+- Delta: \(V_{ph}=V_L\), so \(P_\Delta=3V_L^2/R_{ph}\).
+
+This last comparison assumes the same resistance per phase and the same line voltage. Label all measured values as line or phase quantities and show units.
 
 ## Expected verification
-The readings should be consistent with the connection relationships and three-phase power equation for the load balance and power factor actually used.
+For a balanced load, the measured power should agree with the balanced line/phase relations within experimental uncertainty. For an unbalanced load, compare against the phase-by-phase or approved wattmeter calculation—not the balanced shortcut.
 
 ## Precautions and common errors
 - Verify phase sequence and connection diagram only using the lab’s approved method.
