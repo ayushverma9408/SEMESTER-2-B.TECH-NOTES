@@ -87,3 +87,38 @@ The calculated load power should be physically reasonable and agree with a refer
 
 ## Result
 The single-phase load power was calculated as ______ W by the three-ammeter method using the recorded RMS readings.
+
+## Circuit diagram — three-ammeter connection
+
+The standard non-inductive resistor \(R\) and unknown load \(Z_L\) are connected in parallel. Each ammeter is in series with the branch whose current it measures.
+
+\`\`\`text
+                ┌────( A_R )────[ R ]────┐
+ AC supply  ─( A )                      ├── return
+                └────( A_L )────[ Z_L ]─┘
+
+A   : total RMS current I
+A_R : standard-resistor current I_R
+A_L : load current I_L
+Voltage V is across both parallel branches.
+\`\`\`
+
+Use the actual trainer's wiring diagram and meter terminals; this is a connection concept, not a mains wiring instruction.
+
+## Phasor illustration
+
+Take the supply voltage and standard-resistor current as the horizontal reference. The load current lags by \(\phi\) for an inductive load.
+
+\`\`\`text
+                 I_R  (reference)
+O────────────────────────────►
+ \\
+  \\  I_L (lags by φ)
+   ↘
+    ↘
+     ↘
+
+Total current I = vector sum of I_R and I_L.
+\`\`\`
+
+The phasor sketch is qualitative. For a leading load, the load-current phasor is above the reference axis. Use the measured RMS magnitudes in the cosine-rule equation.
