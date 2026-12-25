@@ -83,16 +83,16 @@ The listed components and instruments were identified and basic measurements wer
 ## Instrument connection diagrams
 
 **Voltmeter — connected in parallel**
-\`\`\`text
+```text
       ┌──────( V )──────┐
   ────●──────[ R ]──────●────
       └─────────────────┘
-\`\`\`
+```
 
 **Ammeter — connected in series**
-\`\`\`text
+```text
   + supply ───( A )────[ R ]──── − supply
-\`\`\`
+```
 
 Never connect an ammeter directly across a source. Select the correct meter socket and mode before connecting.
 
@@ -100,12 +100,12 @@ Never connect an ammeter directly across a source. Select the correct meter sock
 
 A sine wave displayed on the oscilloscope:
 
-\`\`\`text
+```text
  +Vp       /‾‾\\          /‾‾\\
   0 ──────/────\\────────/────\\──── time
  -Vp     /      \\______/      \\____
           ←── T ──→
-\`\`\`
+```
 
 Measure \(V_{pp}\) vertically and period \(T\) horizontally using the graticule:
 \[
