@@ -88,6 +88,18 @@
 - [Lesson 49 — Operational Amplifiers: Solved Numericals](Unit-09-Integrated-Problem-Solving/49-Op-Amp-Solved-Numericals.md)
 - [Lesson 50 — Digital Electronics: Solved Practice](Unit-09-Integrated-Problem-Solving/50-Digital-Electronics-Solved-Practice.md)
 
+
+### Unit X — Advanced Exam Practice
+
+- [Lesson 51 — DC Networks: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/51-DC-Networks-Advanced-Exam-Practice.md)
+- [Lesson 52 — AC Circuits: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/52-AC-Circuits-Advanced-Exam-Practice.md)
+- [Lesson 53 — Three-Phase Systems and Instrumentation: Advanced Practice](Unit-10-Advanced-Exam-Practice/53-Three-Phase-and-Instrumentation-Advanced-Practice.md)
+- [Lesson 54 — Electrical Machines: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/54-Electrical-Machines-Advanced-Exam-Practice.md)
+- [Lesson 55 — Diodes and Rectifiers: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/55-Diodes-and-Rectifiers-Advanced-Practice.md)
+- [Lesson 56 — BJT and MOSFET: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/56-BJT-and-MOSFET-Advanced-Practice.md)
+- [Lesson 57 — Operational Amplifiers: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/57-Operational-Amplifiers-Advanced-Practice.md)
+- [Lesson 58 — Digital Electronics: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/58-Digital-Electronics-Advanced-Practice.md)
+
 ## Study material
 
 - [ ] Unit notes
