@@ -111,6 +111,17 @@
 - [Lesson 65 — Mock Paper 7 — Conceptual and Fault-Finding Test](Unit-11-Exam-Simulation/65-Mock-Paper-7-Conceptual-and-Fault-Finding.md)
 - [Lesson 66 — Mock Paper 8 — Full-Syllabus Cumulative Test](Unit-11-Exam-Simulation/66-Mock-Paper-8-Full-Syllabus-Cumulative-Test.md)
 
+### Unit XIII — Formula Sheets and Quick Revision
+
+- [Lesson 75 — DC Networks — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/75-DC-Networks-Formula-Sheet.md)
+- [Lesson 76 — AC Circuits — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/76-AC-Circuits-Formula-Sheet.md)
+- [Lesson 77 — Three-Phase Systems and Instruments — Formula Sheet](Unit-13-Formula-Sheets-and-Quick-Revision/77-Three-Phase-and-Instruments-Formula-Sheet.md)
+- [Lesson 78 — Electrical Machines — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/78-Electrical-Machines-Formula-Sheet.md)
+- [Lesson 79 — Diodes and Rectifiers — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/79-Diodes-and-Rectifiers-Formula-Sheet.md)
+- [Lesson 80 — BJT and MOSFET — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/80-BJT-and-MOSFET-Formula-Sheet.md)
+- [Lesson 81 — Operational Amplifiers — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/81-Operational-Amplifiers-Formula-Sheet.md)
+- [Lesson 82 — Digital Electronics — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/82-Digital-Electronics-Formula-Sheet.md)
+
 ### Unit XII — Viva and Important Questions
 
 - [Lesson 67 — Electrical Safety and DC Networks — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/67-DC-Networks-Viva-and-Important-Questions.md)
