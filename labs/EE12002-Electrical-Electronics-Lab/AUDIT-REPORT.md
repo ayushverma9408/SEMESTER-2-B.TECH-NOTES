@@ -26,10 +26,10 @@ The course code, title and 0-0-2-1 L-T-P-C entry in the folder README match the 
 |---|---|
 | 1 — Thevenin/Norton | Load-current, source-conversion and resistance relationships are correct for the stated linear-network assumptions. The guide correctly says to keep dependent sources active when finding equivalent resistance. |
 | 2 — Superposition | Algebraic addition and independent-source deactivation rules are correct. The guide correctly excludes direct superposition of power. |
-| 3 — Three-ammeter method | The cosine-rule relation and \(P=\\frac{R}{2}(I^2-I_R^2-I_L^2)\) are correct when the standard resistor is non-inductive and the readings are RMS values at the same frequency. |
-| 4 — Three-phase loads | Balanced star/delta line-phase relations and \(P=\\sqrt3 V_L I_L\\cos\\phi\) are correct. The guide warns not to apply the balanced-load formula blindly to unbalanced loads. |
+| 3 — Three-ammeter method | The cosine-rule relation and \(P=\frac{R}{2}(I^2-I_R^2-I_L^2)\) are correct when the standard resistor is non-inductive and the readings are RMS values at the same frequency. |
+| 4 — Three-phase loads | Balanced star/delta line-phase relations and \(P=\sqrt3 V_L I_L\cos\phi\) are correct. The guide warns not to apply the balanced-load formula blindly to unbalanced loads. |
 | 5 — Instruments | Oscilloscope divisions, period/frequency, and sine-wave RMS conversions are correct under the stated zero-offset sine-wave condition. |
-| 6 — Clippers/clampers | The conceptual distinction is correct: clipping limits a waveform; clamping shifts its DC level. \(RC\\gg T\) is the usual practical condition for a relatively stable clamp. |
+| 6 — Clippers/clampers | The conceptual distinction is correct: clipping limits a waveform; clamping shifts its DC level. \(RC\gg T\) is the usual practical condition for a relatively stable clamp. |
 | 7 — PN/Zener | The simple series-resistor Zener-current and power relations are correct when the Zener is in regulation and there is no additional load. |
 | 8 — Logic gates | The Boolean identities and XOR truth table are correct. |
 | 9 — Op-amps | Ideal closed-loop inverting, non-inverting and follower gain relations are correct for negative feedback and linear operation. |
