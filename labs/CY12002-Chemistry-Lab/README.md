@@ -20,6 +20,12 @@
 14. Determine relative viscosity of the given organic compound using an Ostwald viscometer.
 15. Determine surface tension of the given organic compound using a stalagmometer.
 
+## Experiment guides
+
+- [01 — Total hardness of water by EDTA titration](01-Total-Hardness-of-Water-EDTA.md)
+
+Each guide is written for learning and lab-record preparation. Fill observation tables with your own readings; illustrative numerical examples are explicitly labeled and are not experimental data. Follow the instructor's manual for exact reagent concentrations, sample volumes, procedures and safety requirements.
+
 ## Lab record template
 
 For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reactions · Procedure · Observation table · Calculations · Result · Precautions · Viva questions**.
