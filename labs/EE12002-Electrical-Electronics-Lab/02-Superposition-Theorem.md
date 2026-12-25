@@ -18,7 +18,7 @@ where \(x_k\) is the response due to source \(k\) acting alone, with all other i
 - Dependent sources, if any, remain active.
 - Superposition applies to voltages and currents, not directly to power, because power is nonlinear in voltage/current.
 
-For a chosen reference direction, contributions can be positive or negative. Add them algebraically, not merely by adding magnitudes.
+For a chosen reference direction, contributions can be positive or negative. Add them algebraically, not merely by adding magnitudes. Keep the selected response type and units fixed throughout the experiment.
 
 ## Circuit concept
 Use the instructor-provided linear resistive network with at least two independent DC sources and one selected branch as the response branch. Mark a reference direction for the branch current before taking readings.
@@ -34,24 +34,51 @@ Use the instructor-provided linear resistive network with at least two independe
 
 ## Observation table
 
-| Condition | Branch voltage (V) | Branch current (mA) |
-|---|---:|---:|
-| All independent sources active | | |
-| Source 1 alone | | |
-| Source 2 alone | | |
-| Source 3 alone (if applicable) | | |
-| Algebraic sum of individual responses | | |
+Select either the **voltage** table or the **current** table for the same response branch. Do not combine the two quantities in one algebraic sum.
+
+**Option A — branch voltage response**
+
+| Condition | Signed branch voltage (V) |
+|---|---:|
+| All independent sources active, measured | |
+| Source 1 alone: \(V_1\) | |
+| Source 2 alone: \(V_2\) | |
+| Source 3 alone: \(V_3\), if present | |
+| Predicted sum: \(\sum V_k\) | |
+| Difference: measured − predicted | |
+
+**Option B — branch current response**
+
+| Condition | Signed branch current (mA) |
+|---|---:|
+| All independent sources active, measured | |
+| Source 1 alone: \(I_1\) | |
+| Source 2 alone: \(I_2\) | |
+| Source 3 alone: \(I_3\), if present | |
+| Predicted sum: \(\sum I_k\) | |
+| Difference: measured − predicted | |
 
 ## Calculations
-For two sources:
+For \(n\) independent sources, choose **one response quantity** (either a branch current or a branch voltage) and keep the same reference direction/polarity in every trial:
 \[
-I_{predicted}=I_1+I_2,\qquad
-V_{predicted}=V_1+V_2.
+x_{predicted}=\sum_{k=1}^{n}x_k.
 \]
-Include signs according to the selected reference direction. Compare \(I_{predicted}\) with the measured all-source current (or the corresponding voltages).
+For three sources, for example:
+\[
+x_{predicted}=x_1+x_2+x_3.
+\]
+Here \(x_k\) is the signed contribution from source \(k\) acting alone. Do not add a voltage contribution to a current contribution. Compare the predicted sum with the measured response when all sources are active:
+\[
+\Delta x=x_{all,measured}-x_{predicted}.
+\]
+If a percentage difference is required, calculate it only when the predicted value is safely non-zero:
+\[
+\%\text{ difference}=\frac{|\Delta x|}{|x_{predicted}|}\times100\%.
+\]
+When \(x_{predicted}=0\) or is close to zero, report the absolute difference \(|\Delta x|\) instead.
 
 ## Expected verification
-The algebraic sum of individual source contributions should be close to the response measured with all sources active.
+The algebraic sum of individual source contributions should be close to the response measured with all sources active. The comparison is valid only when every contribution refers to the same branch quantity, reference direction and unit.
 
 ## Precautions and common errors
 - Switch OFF before reconfiguring the network.
