@@ -82,3 +82,37 @@ The circuit is verified when every observed output agrees with the theoretical t
 
 ## Result
 The specified Boolean function was implemented and [verified/not verified] against its complete truth table.
+
+## Logic-gate symbol and signal-flow illustrations
+
+A simple two-input AND implementation:
+
+\`\`\`text
+ A ─────┐
+        ├──[ AND ]──── F = A · B
+ B ─────┘
+\`\`\`
+
+An inverter:
+
+\`\`\`text
+ A ─────────[ NOT ]○──── F = NOT A
+\`\`\`
+
+A two-input XOR function can be built from the expression:
+\[
+F=\overline A B+A\overline B.
+\]
+
+## Example logic waveform
+
+For \(F=A\oplus B\), the output is high only while the two inputs differ. The following timing sketch uses equal time slots for the four input combinations.
+
+\`\`\`text
+Time slot:  | 00 | 01 | 10 | 11 |
+A:          |  0 |  0 |  1 |  1 |
+B:          |  0 |  1 |  0 |  1 |
+F = A XOR B:|  0 |  1 |  1 |  0 |
+\`\`\`
+
+The table is a digital timing illustration, not a physical voltage-versus-time scale. Use the truth table for verification.
