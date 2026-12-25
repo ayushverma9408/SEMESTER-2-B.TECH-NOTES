@@ -72,7 +72,7 @@ For prime p, every nonzero residue modulo p has a multiplicative inverse, so \(\
 1. 3, since \(2+3\equiv0\pmod5\).
 2. Yes; it contains 0 and is closed under addition modulo 6 and additive inverses.
 3. No; its generated elements are 0 and 3.
-4. No; gcd(3,8)=1, so yes it does: inverse is 3 because \(3\cdot3=9\equiv1\pmod8\). (This is a useful reminder to check the gcd rather than guess.)
+4. Yes. Since \(\gcd(3,8)=1\), an inverse exists; in fact \(3^{-1}\equiv3\pmod8\), because \(3\cdot3=9\equiv1\pmod8\).
 5. Yes, since 7 is prime.
 
 ## Exam checklist
