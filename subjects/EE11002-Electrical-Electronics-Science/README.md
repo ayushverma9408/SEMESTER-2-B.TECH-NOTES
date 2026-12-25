@@ -167,6 +167,18 @@
 - [Lesson 105 — Op-Amp Design and Non-Ideal Limitations](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/105-Op-Amp-Design-and-Non-Ideal-Limitations.md)
 - [Lesson 106 — Digital Logic Design and Troubleshooting Challenge](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/106-Digital-Logic-Design-and-Troubleshooting-Challenge.md)
 
+
+### Unit XVII — Multi-Concept Numerical Masterclass
+
+- [Lesson 107 — DC Networks: Multi-Step Numerical Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/107-DC-Networks-Multi-Step-Numerical-Masterclass.md)
+- [Lesson 108 — AC Circuits: Resonance and Power Numerical Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/108-AC-Circuits-Resonance-and-Power-Numerical-Masterclass.md)
+- [Lesson 109 — Three-Phase Power and Instrumentation Numerical Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/109-Three-Phase-Power-and-Instrumentation-Numerical-Masterclass.md)
+- [Lesson 110 — Transformer Equivalent Circuit and Motor Performance Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/110-Transformer-Equivalent-Circuit-and-Motor-Performance-Masterclass.md)
+- [Lesson 111 — Rectifier Ripple and Zener Regulator Numerical Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/111-Rectifier-Ripple-and-Zener-Regulator-Numerical-Masterclass.md)
+- [Lesson 112 — BJT Bias Point and MOSFET Region Analysis Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/112-BJT-Bias-Point-and-MOSFET-Region-Analysis-Masterclass.md)
+- [Lesson 113 — Op-Amp Combined Circuit Numerical Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/113-Op-Amp-Combined-Circuit-Numerical-Masterclass.md)
+- [Lesson 114 — Digital Logic K-Map and MUX Design Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/114-Digital-Logic-Kmap-and-Mux-Design-Masterclass.md)
+
 ## Study material
 
 - [ ] Unit notes
