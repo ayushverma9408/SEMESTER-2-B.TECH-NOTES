@@ -28,6 +28,7 @@
 - [04 — Determination of dissolved oxygen (Winkler method)](04-Dissolved-Oxygen-Winkler-Method.md)
 - [05 — Determination of total alkalinity by acid titration](05-Total-Alkalinity-Acid-Titration.md)
 - [06 — Standardization of KMnO₄ using standard oxalic acid](06-Standardization-of-KMnO4-Oxalic-Acid.md)
+- [07 — Estimation of Fe(II) using standard KMnO₄](07-Estimation-of-FeII-KMnO4.md)
 
 Each guide is written for learning and lab-record preparation. Fill observation tables with your own readings; illustrative numerical examples are explicitly labeled and are not experimental data. Follow the instructor's manual for exact reagent concentrations, sample volumes, procedures and safety requirements.
 
