@@ -11,8 +11,8 @@ Low-voltage function generator, oscilloscope, suitable diodes, resistors, capaci
 ### Clippers
 A clipper limits a portion of a waveform without ideally shifting the remaining waveform vertically. A diode’s orientation determines which polarity is clipped. A biased clipper uses a DC reference to set a clipping threshold.
 
-- Positive clipper: designed to limit the positive portion above the selected reference.
-- Negative clipper: designed to limit the negative portion below the selected reference.
+- In this guide, **positive clipper** means the positive portion is limited, and **negative clipper** means the negative portion is limited.
+- Some textbooks and lab sheets name a clipper by diode orientation or by the half-cycle passed, so naming conventions can differ. For your record, state explicitly which half-cycle is removed and follow the exact instructor circuit.
 - Practical silicon diode transitions are not perfectly ideal; the forward drop and load affect the observed clipping level.
 
 ### Clampers
