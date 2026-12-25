@@ -89,26 +89,26 @@ The V–I characteristics were plotted from measured readings. Compare the PN di
 ## Circuit diagrams — measurement concept
 
 **Forward-bias characteristic**
-\`\`\`text
+```text
  + DC ──[ current limit R ]──( A )──|>|── 0 V
                                   │   │
                                   └─( V )─┘
-\`\`\`
+```
 
 **Reverse-bias Zener characteristic**
-\`\`\`text
+```text
  + DC ──[ current limit R ]──( A )──|<|── 0 V
                                   Zener
                                   │   │
                                   └─( V )─┘
-\`\`\`
+```
 
 The polarity shown is conceptual; verify the actual diode symbol, terminal markings and trainer arrangement before use. The current-limiting resistor is essential. Use only instructor-approved voltages and current limits.
 
 ## Idealized V–I curve illustrations
 
 **Ordinary PN diode**
-\`\`\`text
+```text
        I
        ↑             /
        │           _/
@@ -117,10 +117,10 @@ The polarity shown is conceptual; verify the actual diode symbol, terminal marki
        │  small reverse leakage
        │──────
        │
-\`\`\`
+```
 
 **Zener diode (reverse region shown to the left)**
-\`\`\`text
+```text
        I
        ↑                 /
        │               _/
@@ -130,6 +130,6 @@ The polarity shown is conceptual; verify the actual diode symbol, terminal marki
        │  │
        │  │  reverse breakdown near −V_Z
        ↓  │
-\`\`\`
+```
 
 These sketches are not to scale. The Zener voltage is read in the reverse-breakdown region; do not force an ordinary PN diode into breakdown.
