@@ -77,6 +77,16 @@ If a percentage difference is required, calculate it only when the predicted val
 \]
 When \(x_{predicted}=0\) or is close to zero, report the absolute difference \(|\Delta x|\) instead.
 
+**Numerical consistency check (illustrative only):** suppose the signed contributions to one selected branch current are \(x_1=+20\,mA\), \(x_2=-5\,mA\), and \(x_3=+3\,mA\). Then
+\[
+x_{predicted}=20-5+3=18\,mA.
+\]
+If the measured all-source current is \(+17.8\,mA\), the absolute difference is \(|17.8-18|=0.2\,mA\), and the percentage difference is
+\[
+\frac{0.2}{18}\times100\%\approx1.11\%.
+\]
+The negative sign is essential: adding magnitudes would incorrectly give \(28\,mA\). These are example numbers, not expected lab readings.
+
 ## Expected verification
 The algebraic sum of individual source contributions should be close to the response measured with all sources active. The comparison is valid only when every contribution refers to the same branch quantity, reference direction and unit.
 
