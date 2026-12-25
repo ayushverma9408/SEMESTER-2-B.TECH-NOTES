@@ -68,3 +68,24 @@ These are not claims that the theory is wrong; they identify where a student sti
 All nine experiment files were fetched again after the corrections. Each contains the expected core lab-record sections (aim, theory, procedure, observations, precautions, viva and result); Markdown code fences are balanced and no escaped-backtick fence markers remain.
 
 **Overall assessment:** suitable as a structured preparation and lab-record drafting resource, with the limitations above. It is not a substitute for the current instructor-issued experiment sheet, wiring diagram or safety procedure.
+
+
+## 7. Additional independent review (25 December 2026)
+
+A second pass checked assumptions and places where a correct equation could still be misapplied:
+
+- **Experiment 1:** Thevenin/Norton load-current equations are dimensionally and algebraically consistent. Added a note that percentage error is undefined when the predicted current is zero; use absolute difference in that case.
+- **Experiment 2:** The source-deactivation rules are correct for ideal independent sources. The generic sketch is illustrative only; dependent sources must remain active.
+- **Experiment 3:** The three-ammeter power formula is correct for a non-inductive standard resistor in parallel with the unknown load, with all currents measured as RMS values at the same frequency. It is not a general formula for arbitrary branch arrangements.
+- **Experiment 4:** The line/phase relationships and balanced-load power equation are correct. The guide deliberately does not prescribe a specific wattmeter wiring method or claim to solve unbalanced-load power; those must be taken from the trainer sheet.
+- **Experiment 5:** The oscilloscope frequency and sine-wave RMS relations are correct with the stated waveform assumptions. Apply the probe attenuation factor; do not use the sine-wave RMS shortcut for arbitrary waveforms.
+- **Experiment 6:** Added a naming warning: positive/negative clipper labels are not used consistently across all teaching materials. Always describe which half-cycle is clipped and follow the assigned circuit diagram.
+- **Experiment 7:** The Zener current equation assumes the Zener is in regulation and no parallel load is present. The power check remains essential; no uncontrolled breakdown testing is recommended.
+- **Experiment 8:** XOR expression and truth table were checked row by row. The example is not a substitute for the Boolean function assigned in the lab.
+- **Experiment 9:** The gain equations are correct for ideal closed-loop linear operation. Device supply pins, common-mode range, output swing and bandwidth remain datasheet-dependent.
+
+### Evidence and source limitations
+
+The new [Visual References and Tutorials](Visual-References-and-Tutorials.md) page links external diagrams, equipment photographs, lab manuals and demonstrations. These are **reference examples from other institutions or publishers**, not photographs of NIT Silchar's EE12002 laboratory and not proof that the same trainer, wiring or component values are used locally. Remote images remain hosted by their original publishers; source attribution and links are provided. Do not copy a reference circuit into a live setup without instructor approval.
+
+**Revised overall assessment:** the nine guides are suitable for concept revision and lab-record preparation. The highest-priority remaining dependency is the current instructor-issued circuit sheet, particularly for three-phase measurement, clipper/clamper topology, IC pinouts and actual trainer connections.
