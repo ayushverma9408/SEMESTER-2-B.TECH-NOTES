@@ -127,3 +127,19 @@ These supplementary lessons extend the four official syllabus units through proo
 | 56 | [Recurrences and Generating Functions Workshop](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/56-Recurrences-and-Generating-Functions-Workshop.md) |
 | 57 | [Catalan, Stirling and Fibonacci Problem Set](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/57-Catalan-Stirling-and-Fibonacci-Problem-Set.md) |
 | 58 | [Unit-Integrated Proof and Combinatorics Mock](Unit-05-Advanced-Proofs-and-Integrated-Problem-Solving/58-Unit-Integrated-Proof-and-Combinatorics-Mock.md) |
+
+
+## Unit VI — Algebraic Structures: Advanced Problem-Solving
+
+These supplementary lessons deepen the algebraic-structure topics already listed in official Unit II. Cyclic and permutation groups are included as enrichment examples; follow the instructor's stated scope for examination preparation.
+
+| Lesson | Topic |
+|---|---|
+| 59 | [Binary Operations and Structure Classification](Unit-06-Algebraic-Structures-Problem-Solving/59-Binary-Operations-and-Structure-Classification.md) |
+| 60 | [Semigroups, Monoids and Operation Tables](Unit-06-Algebraic-Structures-Problem-Solving/60-Semigroups-Monoids-and-Operation-Tables.md) |
+| 61 | [Groups, Subgroups and Finite-Group Tests](Unit-06-Algebraic-Structures-Problem-Solving/61-Groups-Subgroups-and-Finite-Group-Tests.md) |
+| 62 | [Cyclic Groups and Permutation Examples](Unit-06-Algebraic-Structures-Problem-Solving/62-Cyclic-Groups-and-Permutation-Examples.md) |
+| 63 | [Rings, Integral Domains and Fields](Unit-06-Algebraic-Structures-Problem-Solving/63-Rings-Integral-Domains-and-Fields.md) |
+| 64 | [Vector Spaces, Subspaces and Basis Problems](Unit-06-Algebraic-Structures-Problem-Solving/64-Vector-Spaces-Subspaces-and-Basis-Problems.md) |
+| 65 | [Lattices, Boolean Algebra and Identity Drills](Unit-06-Algebraic-Structures-Problem-Solving/65-Lattices-Boolean-Algebra-and-Identity-Drills.md) |
+| 66 | [Algebraic Structures Integrated Mock](Unit-06-Algebraic-Structures-Problem-Solving/66-Algebraic-Structures-Integrated-Mock.md) |
