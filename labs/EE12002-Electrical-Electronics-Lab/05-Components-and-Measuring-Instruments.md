@@ -55,6 +55,9 @@ These sine-wave conversions do not apply to arbitrary waveforms.
 | Resistor 1 | | | Ω | |
 | Resistor 2 | | | Ω | |
 | Capacitor | | | F | |
+| Inductor | | | H | |
+| Diode / LED | | | — | Polarity, marking, current limit |
+| BJT | | | — | Part number and terminal identification |
 | DC supply output | | | V | |
 | Oscilloscope \(V_{pp}\) | | | V | |
 | Oscilloscope period \(T\) | | | s | |
