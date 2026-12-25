@@ -74,17 +74,16 @@ The superposition theorem was [verified/not verified]. Attach signed observation
 
 ## Circuit diagram — source-by-source method
 
-A generic two-source network is shown below. The resistor arrangement and values must match the circuit supplied in your lab sheet.
+A generic two-source, common-reference network is shown below. Each ideal voltage source feeds the load node through its own series resistance; the source negative terminals share the reference node. It illustrates source deactivation, not a prescribed lab wiring layout.
 
 ```text
-        R1                 R3
-  + ──/\/\/───●──────────/\/\/───●──
- V1           │                   │
-              R2                  RL  ← selected branch response
-              │                   │
-  - ──────────●───────────────────●──
-               \                 /
-                \── source V2 ──/
+       R1
+ +V1 ─/\/\/──┐
+  0V ────────┤
+             ├────● v ───[ R_L ]─── 0V
+       R2    │
+ +V2 ─/\/\/──┘
+  0V ────────┘
 ```
 
 When considering **V1 alone**, replace the ideal independent V2 voltage source with a short circuit. When considering **V2 alone**, short the ideal independent V1 voltage source. Keep all resistors and the selected response reference direction unchanged. The sketch is a conceptual topology; use your instructor's exact network for wiring.
