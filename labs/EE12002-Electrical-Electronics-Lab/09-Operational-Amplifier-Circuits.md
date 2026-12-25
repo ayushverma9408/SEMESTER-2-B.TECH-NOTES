@@ -121,16 +121,15 @@ GND ─────────(+) | \\____●── V_out
 
 **Non-inverting amplifier**
 ```text
-V_in ─────────(+) |\\
-                  | \\____ V_out
-             (−)  | /
-              ●───|/
-              │
-             [R1]
-              │
-             GND
-V_out ──[Rf]──┘
+V_in ─────────────── (+)\
+                         \_____ V_out
+                  (−) ___/
+                   ●
+                   ├────[ R1 ]──── GND
+                   └────[ Rf ]──── V_out
 ```
+
+The inverting-input node is the junction of \(R_1\) and \(R_f\); \(R_f\) returns from the output to that node.
 
 **Voltage follower**
 ```text
