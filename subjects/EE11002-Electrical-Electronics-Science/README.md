@@ -155,6 +155,18 @@
 - [Lesson 73 — Operational Amplifiers — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/73-Operational-Amplifiers-Viva.md)
 - [Lesson 74 — Basic Digital Electronics — Viva and Important Questions](Unit-12-Viva-and-Important-Questions/74-Digital-Electronics-Viva-and-Important-Questions.md)
 
+
+### Unit XVI — Design, Diagnosis and Error-Analysis Case Studies
+
+- [Lesson 99 — DC Network Design and Fault Analysis](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/99-DC-Network-Design-and-Fault-Analysis.md)
+- [Lesson 100 — AC Circuit Diagnostics and Power-Factor Correction](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/100-AC-Circuit-Diagnostics-and-Power-Factor-Correction.md)
+- [Lesson 101 — Three-Phase Load Analysis and Measurement Case Studies](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/101-Three-Phase-Load-Analysis-and-Measurement-Case-Studies.md)
+- [Lesson 102 — Transformer and Induction Motor Case Studies](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/102-Transformer-and-Induction-Motor-Case-Studies.md)
+- [Lesson 103 — Diode, Rectifier and Zener Design Case Studies](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/103-Diode-Rectifier-and-Zener-Design-Case-Studies.md)
+- [Lesson 104 — BJT and MOSFET Biasing and Switching Case Studies](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/104-BJT-MOSFET-Biasing-and-Switching-Case-Studies.md)
+- [Lesson 105 — Op-Amp Design and Non-Ideal Limitations](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/105-Op-Amp-Design-and-Non-Ideal-Limitations.md)
+- [Lesson 106 — Digital Logic Design and Troubleshooting Challenge](Unit-16-Design-Diagnosis-and-Error-Analysis-Case-Studies/106-Digital-Logic-Design-and-Troubleshooting-Challenge.md)
+
 ## Study material
 
 - [ ] Unit notes
