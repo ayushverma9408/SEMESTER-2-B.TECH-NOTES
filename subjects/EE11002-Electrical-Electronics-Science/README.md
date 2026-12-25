@@ -111,6 +111,17 @@
 - [Lesson 65 — Mock Paper 7 — Conceptual and Fault-Finding Test](Unit-11-Exam-Simulation/65-Mock-Paper-7-Conceptual-and-Fault-Finding.md)
 - [Lesson 66 — Mock Paper 8 — Full-Syllabus Cumulative Test](Unit-11-Exam-Simulation/66-Mock-Paper-8-Full-Syllabus-Cumulative-Test.md)
 
+### Unit XIV — Markwise Question Banks
+
+- [Lesson 83 — DC Networks — 1, 2, 5 and 10 Mark Question Bank](Unit-14-Markwise-Question-Banks/83-DC-Networks-Markwise-Question-Bank.md)
+- [Lesson 84 — AC Circuits — 1, 2, 5 and 10 Mark Question Bank](Unit-14-Markwise-Question-Banks/84-AC-Circuits-Markwise-Question-Bank.md)
+- [Lesson 85 — Three-Phase Systems and Instruments — Markwise Question Bank](Unit-14-Markwise-Question-Banks/85-Three-Phase-and-Instruments-Markwise-Question-Bank.md)
+- [Lesson 86 — Electrical Machines — Markwise Question Bank](Unit-14-Markwise-Question-Banks/86-Electrical-Machines-Markwise-Question-Bank.md)
+- [Lesson 87 — Diodes and Rectifiers — Markwise Question Bank](Unit-14-Markwise-Question-Banks/87-Diodes-and-Rectifiers-Markwise-Question-Bank.md)
+- [Lesson 88 — BJT and MOSFET — Markwise Question Bank](Unit-14-Markwise-Question-Banks/88-BJT-and-MOSFET-Markwise-Question-Bank.md)
+- [Lesson 89 — Operational Amplifiers — Markwise Question Bank](Unit-14-Markwise-Question-Banks/89-Operational-Amplifiers-Markwise-Question-Bank.md)
+- [Lesson 90 — Digital Electronics — Markwise Question Bank](Unit-14-Markwise-Question-Banks/90-Digital-Electronics-Markwise-Question-Bank.md)
+
 ### Unit XIII — Formula Sheets and Quick Revision
 
 - [Lesson 75 — DC Networks — Formula Sheet and Concept Checks](Unit-13-Formula-Sheets-and-Quick-Revision/75-DC-Networks-Formula-Sheet.md)
