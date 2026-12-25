@@ -121,3 +121,12 @@ A follow-up review found presentation/coverage inconsistencies that the earlier 
 
 ### Remaining audit note
 The core formulas in Experiments 1, 5, 7, 8 and 9 remain mathematically consistent under their stated assumptions. Experiment 6 is primarily a topology/terminology issue rather than an algebraic one. Every result still depends on using the actual instructor-approved circuit and measured readings.
+
+
+### Numerical cross-checks added
+
+- Experiment 2: \(+20\,mA-5\,mA+3\,mA=+18\,mA\); a measured \(+17.8\,mA\) differs by \(0.2\,mA\), or approximately \(1.11\%\).
+- Experiment 3: with \(R=100\,\Omega\), \(I_R=0.10\,A\), \(I_L=0.15\,A\), and \(\cos\phi=0.5\), both \(VI_L\cos\phi\) and the three-ammeter expression give \(0.75\,W\).
+- Experiment 4: for equal balanced \(12\,\Omega\) phase resistances at \(12\,V\) line voltage, the star and delta totals are respectively \(12\,W\) and \(36\,W\); the line-current formula reproduces the phase-quantity calculation.
+
+All example values are clearly labelled as arithmetic checks, not prescribed apparatus settings or actual experimental observations.
