@@ -37,7 +37,7 @@ I_{ph}=\frac{415}{30}=13.833\text{ A}
 I_L=\sqrt3I_{ph}\approx23.96\text{ A}
 \]
 \[
-P=3V_{ph}I_{ph}=3(415)(13.833)\approx17.20\text{ kW}
+P=3V_{ph}I_{ph}=3(415)(13.833)\approx17.22\text{ kW}
 \]
 
 The load is purely resistive, so power factor is unity.
