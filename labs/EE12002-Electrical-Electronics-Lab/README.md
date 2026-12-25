@@ -20,7 +20,7 @@ This folder follows the nine experiments listed for EE12002 in the NIT Silchar u
 
 ## Audit
 
-See [AUDIT-REPORT.md](AUDIT-REPORT.md) for syllabus alignment, equation checks, corrections made and remaining limitations.
+See [AUDIT-REPORT.md](AUDIT-REPORT.md) for syllabus alignment, equation checks, corrections made and remaining limitations. See [Visual-References-and-Tutorials.md](Visual-References-and-Tutorials.md) for externally sourced circuit diagrams, laboratory equipment photos and experiment-wise tutorial links. These are reference examples, not NIT Silchar lab evidence.
 
 ## Recommended lab-record structure
 
