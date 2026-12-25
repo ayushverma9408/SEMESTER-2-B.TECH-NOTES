@@ -22,6 +22,8 @@
 
 ## Experiment guides
 
+- [Experiment 8 — Estimation of Fe(III) using Standard K₂Cr₂O₇](./08-Estimation-of-FeIII-K2Cr2O7.md)
+
 - [01 — Total hardness of water by EDTA titration](01-Total-Hardness-of-Water-EDTA.md)
 - [02 — Estimation of magnesium by EDTA titration](02-Estimation-of-Magnesium-EDTA.md)
 - [03 — Estimation of calcium by EDTA titration](03-Estimation-of-Calcium-EDTA.md)
