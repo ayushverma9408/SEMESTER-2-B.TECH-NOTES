@@ -18,6 +18,10 @@ This folder follows the nine experiments listed for EE12002 in the NIT Silchar u
 | 8 | Boolean functions using logic gates | [08 — Logic gates](08-Boolean-Functions-Using-Logic-Gates.md) |
 | 9 | Operational-amplifier circuits | [09 — Op-amp circuits](09-Operational-Amplifier-Circuits.md) |
 
+## Audit
+
+See [AUDIT-REPORT.md](AUDIT-REPORT.md) for syllabus alignment, equation checks, corrections made and remaining limitations.
+
 ## Recommended lab-record structure
 
 For every experiment, complete the record with: **Aim · Apparatus · Circuit diagram · Theory · Procedure · Observation table · Sample calculations · Result · Precautions · Viva questions**.
