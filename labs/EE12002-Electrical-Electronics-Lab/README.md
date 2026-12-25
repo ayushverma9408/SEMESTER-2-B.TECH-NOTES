@@ -2,7 +2,7 @@
 
 **Semester:** II · **L-T-P-C:** 0-0-2-1 · **Course type:** Professional Core Laboratory
 
-This folder follows the nine experiments listed for EE12002 in the NIT Silchar undergraduate syllabus. Each guide is written for preparation and understanding; always follow the current lab manual, instructor's circuit diagram, component ratings and safety instructions.
+This folder follows the nine experiments listed for EE12002 in the NIT Silchar undergraduate syllabus. Each guide is written for preparation and understanding; always follow the current lab manual, instructor's circuit diagram, component ratings and safety instructions. A separate visual enhancement has been added to every guide: conceptual circuit/connection diagrams, waveform or timing illustrations where relevant, and measurement-layout sketches. These are learning aids, not substitutes for the official wiring diagrams.
 
 ## Experiment index
 
