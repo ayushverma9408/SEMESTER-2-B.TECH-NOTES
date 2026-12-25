@@ -67,6 +67,15 @@
 - [Lesson 33 — Logic Gates and Truth Tables](Unit-08-Basic-Digital-Electronics/33-Logic-Gates-and-Truth-Tables.md)
 - [Lesson 34 — Boolean Algebra and De Morgan's Theorems](Unit-08-Basic-Digital-Electronics/34-Boolean-Algebra-and-De-Morgans-Theorems.md)
 
+- [Lesson 35 — Karnaugh Maps: Two and Three Variables](Unit-08-Basic-Digital-Electronics/35-Karnaugh-Maps-Two-and-Three-Variables.md)
+- [Lesson 36 — Four-Variable Karnaugh Maps](Unit-08-Basic-Digital-Electronics/36-Four-Variable-Karnaugh-Maps.md)
+- [Lesson 37 — K-Maps with Don't-Care Conditions and POS Form](Unit-08-Basic-Digital-Electronics/37-K-Maps-Dont-Cares-and-POS-Form.md)
+- [Lesson 38 — Half Adders and Full Adders](Unit-08-Basic-Digital-Electronics/38-Half-Adder-and-Full-Adder.md)
+- [Lesson 39 — Multiplexers and Applications](Unit-08-Basic-Digital-Electronics/39-Multiplexers-and-Applications.md)
+- [Lesson 40 — Demultiplexers and Applications](Unit-08-Basic-Digital-Electronics/40-Demultiplexers-and-Applications.md)
+- [Lesson 41 — Combinational Logic Design Using MUX and Adders](Unit-08-Basic-Digital-Electronics/41-Combinational-Logic-Design-Using-MUX-and-Adders.md)
+- [Lesson 42 — Unit VIII Revision and Solved Practice](Unit-08-Basic-Digital-Electronics/42-Unit-08-Revision-and-Solved-Practice.md)
+
 ## Study material
 
 - [ ] Unit notes
