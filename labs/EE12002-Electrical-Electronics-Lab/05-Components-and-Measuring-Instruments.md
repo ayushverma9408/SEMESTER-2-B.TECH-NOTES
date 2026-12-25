@@ -79,3 +79,37 @@ These sine-wave conversions do not apply to arbitrary waveforms.
 
 ## Result
 The listed components and instruments were identified and basic measurements were performed. Record the actual component values and instrument settings.
+
+## Instrument connection diagrams
+
+**Voltmeter — connected in parallel**
+\`\`\`text
+      ┌──────( V )──────┐
+  ────●──────[ R ]──────●────
+      └─────────────────┘
+\`\`\`
+
+**Ammeter — connected in series**
+\`\`\`text
+  + supply ───( A )────[ R ]──── − supply
+\`\`\`
+
+Never connect an ammeter directly across a source. Select the correct meter socket and mode before connecting.
+
+## Oscilloscope waveform illustration
+
+A sine wave displayed on the oscilloscope:
+
+\`\`\`text
+ +Vp       /‾‾\\          /‾‾\\
+  0 ──────/────\\────────/────\\──── time
+ -Vp     /      \\______/      \\____
+          ←── T ──→
+\`\`\`
+
+Measure \(V_{pp}\) vertically and period \(T\) horizontally using the graticule:
+\[
+V_{pp}=N_v(\mathrm{V/div}),\qquad
+T=N_t(\mathrm{s/div}),\qquad f=1/T.
+\]
+Apply the probe attenuation factor where relevant. This waveform is illustrative only.
