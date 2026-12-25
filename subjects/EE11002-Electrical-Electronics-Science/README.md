@@ -100,6 +100,17 @@
 - [Lesson 57 — Operational Amplifiers: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/57-Operational-Amplifiers-Advanced-Practice.md)
 - [Lesson 58 — Digital Electronics: Advanced Exam Practice](Unit-10-Advanced-Exam-Practice/58-Digital-Electronics-Advanced-Practice.md)
 
+### Unit XI — Exam Simulation and Mock Papers
+
+- [Lesson 59 — Mock Paper 1 — DC and AC Circuit Analysis](Unit-11-Exam-Simulation/59-Mock-Paper-1-DC-and-AC-Circuit-Analysis.md)
+- [Lesson 60 — Mock Paper 2 — Three-Phase Systems and Machines](Unit-11-Exam-Simulation/60-Mock-Paper-2-Three-Phase-and-Machines.md)
+- [Lesson 61 — Mock Paper 3 — Diodes and Rectifier Circuits](Unit-11-Exam-Simulation/61-Mock-Paper-3-Diodes-and-Rectifiers.md)
+- [Lesson 62 — Mock Paper 4 — BJT and MOSFET Analysis](Unit-11-Exam-Simulation/62-Mock-Paper-4-BJT-and-MOSFET.md)
+- [Lesson 63 — Mock Paper 5 — Op-Amps and Digital Logic](Unit-11-Exam-Simulation/63-Mock-Paper-5-Op-Amps-and-Digital-Logic.md)
+- [Lesson 64 — Mock Paper 6 — Mixed Numerical Challenge](Unit-11-Exam-Simulation/64-Mock-Paper-6-Mixed-Numerical-Challenge.md)
+- [Lesson 65 — Mock Paper 7 — Conceptual and Fault-Finding Test](Unit-11-Exam-Simulation/65-Mock-Paper-7-Conceptual-and-Fault-Finding.md)
+- [Lesson 66 — Mock Paper 8 — Full-Syllabus Cumulative Test](Unit-11-Exam-Simulation/66-Mock-Paper-8-Full-Syllabus-Cumulative-Test.md)
+
 ## Study material
 
 - [ ] Unit notes
