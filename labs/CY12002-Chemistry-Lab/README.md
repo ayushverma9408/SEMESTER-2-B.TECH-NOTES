@@ -44,3 +44,4 @@ For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reacti
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, CY12002, Semester II.
 - [Experiment 12 — Detection of Functional Groups in Organic Compounds](./12-Detection-of-Functional-Groups-Organic-Compounds.md)
 - [Experiment 13 — Preparation of Copper(II) Glycinato Complex](./13-Preparation-of-Copper-II-Glycinato-Complex.md)
+- [Experiment 14 — Relative Viscosity Using an Ostwald Viscometer](./14-Relative-Viscosity-Ostwald-Viscometer.md)
