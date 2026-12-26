@@ -21,19 +21,22 @@
 15. Determine surface tension of the given organic compound using a stalagmometer.
 
 ## Experiment guides
-- [Experiment 11 — Detection of Special Elements in Organic Compounds](./11-Detection-of-Special-Elements-Organic-Compounds.md)
-- [Experiment 10 — Estimation of Calcium in Milk Powder using EDTA](./10-Estimation-of-Calcium-in-Milk-Powder-EDTA.md)
-- [Experiment 9 — Quantitative Estimation of Cu(II) by Iodometry](./09-Estimation-of-Copper-II-Iodometry.md)
 
-- [Experiment 8 — Estimation of Fe(III) using Standard K₂Cr₂O₇](./08-Estimation-of-FeIII-K2Cr2O7.md)
-
-- [01 — Total hardness of water by EDTA titration](01-Total-Hardness-of-Water-EDTA.md)
-- [02 — Estimation of magnesium by EDTA titration](02-Estimation-of-Magnesium-EDTA.md)
-- [03 — Estimation of calcium by EDTA titration](03-Estimation-of-Calcium-EDTA.md)
-- [04 — Determination of dissolved oxygen (Winkler method)](04-Dissolved-Oxygen-Winkler-Method.md)
-- [05 — Determination of total alkalinity by acid titration](05-Total-Alkalinity-Acid-Titration.md)
-- [06 — Standardization of KMnO₄ using standard oxalic acid](06-Standardization-of-KMnO4-Oxalic-Acid.md)
-- [07 — Estimation of Fe(II) using standard KMnO₄](07-Estimation-of-FeII-KMnO4.md)
+1. [Experiment 01 — Total hardness of water by EDTA titration](./01-Total-Hardness-of-Water-EDTA.md)
+2. [Experiment 02 — Estimation of magnesium by EDTA titration](./02-Estimation-of-Magnesium-EDTA.md)
+3. [Experiment 03 — Estimation of calcium by EDTA titration](./03-Estimation-of-Calcium-EDTA.md)
+4. [Experiment 04 — Determination of dissolved oxygen (Winkler method)](./04-Dissolved-Oxygen-Winkler-Method.md)
+5. [Experiment 05 — Determination of total alkalinity by acid titration](./05-Total-Alkalinity-Acid-Titration.md)
+6. [Experiment 06 — Standardization of KMnO₄ using standard oxalic acid](./06-Standardization-of-KMnO4-Oxalic-Acid.md)
+7. [Experiment 07 — Estimation of Fe(II) using standard KMnO₄](./07-Estimation-of-FeII-KMnO4.md)
+8. [Experiment 08 — Estimation of Fe(III) using standard K₂Cr₂O₇](./08-Estimation-of-FeIII-K2Cr2O7.md)
+9. [Experiment 09 — Quantitative estimation of Cu(II) by iodometry](./09-Estimation-of-Copper-II-Iodometry.md)
+10. [Experiment 10 — Estimation of calcium in milk powder using EDTA](./10-Estimation-of-Calcium-in-Milk-Powder-EDTA.md)
+11. [Experiment 11 — Detection of special elements in organic compounds](./11-Detection-of-Special-Elements-Organic-Compounds.md)
+12. [Experiment 12 — Detection of functional groups in organic compounds](./12-Detection-of-Functional-Groups-Organic-Compounds.md)
+13. [Experiment 13 — Preparation of copper(II) glycinato complex](./13-Preparation-of-Copper-II-Glycinato-Complex.md)
+14. [Experiment 14 — Relative viscosity using an Ostwald viscometer](./14-Relative-Viscosity-Ostwald-Viscometer.md)
+15. [Experiment 15 — Surface tension using a stalagmometer](./15-Surface-Tension-Stalagmometer.md)
 
 Each guide is written for learning and lab-record preparation. Fill observation tables with your own readings; illustrative numerical examples are explicitly labeled and are not experimental data. Follow the instructor's manual for exact reagent concentrations, sample volumes, procedures and safety requirements.
 
@@ -41,8 +44,8 @@ Each guide is written for learning and lab-record preparation. Fill observation 
 
 For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reactions · Procedure · Observation table · Calculations · Result · Precautions · Viva questions**.
 
+## Folder audit
+
+See [AUDIT.md](./AUDIT.md) for the structural and calculation-consistency review of all 15 guides.
+
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, CY12002, Semester II.
-- [Experiment 12 — Detection of Functional Groups in Organic Compounds](./12-Detection-of-Functional-Groups-Organic-Compounds.md)
-- [Experiment 13 — Preparation of Copper(II) Glycinato Complex](./13-Preparation-of-Copper-II-Glycinato-Complex.md)
-- [Experiment 14 — Relative Viscosity Using an Ostwald Viscometer](./14-Relative-Viscosity-Ostwald-Viscometer.md)
-- [Experiment 15 — Surface Tension Using a Stalagmometer](./15-Surface-Tension-Stalagmometer.md)
