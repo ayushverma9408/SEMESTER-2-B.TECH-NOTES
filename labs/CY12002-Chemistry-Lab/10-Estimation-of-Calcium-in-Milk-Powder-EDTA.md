@@ -128,7 +128,7 @@ Check the definition of \(D\): it must be 1 if no additional dilution occurred. 
 ### Illustrative calculation only
 
 Suppose, solely to demonstrate the calculation, that:
-- \(M_E=0.0100\;\mathrm{mol/L}\)
+- \(M_E=0.00300\;\mathrm{mol/L}\)
 - \(V_E=8.00\;\mathrm{mL}\)
 - \(V_a=10.00\;\mathrm{mL}\)
 - \(V_f=100.0\;\mathrm{mL}\)
@@ -138,13 +138,13 @@ Suppose, solely to demonstrate the calculation, that:
 Then:
 
 \[
-m_{Ca,aliquot}=40.078(0.0100)(8.00)=3.2062\;\mathrm{mg}
+m_{Ca,aliquot}=40.078(0.0100)(8.00)=0.9619\;\mathrm{mg}
 \]
 
 \[
 Ca=\frac{4007.8(0.0100)(8.00)(100.0)}
 {(10.00)(1.00)}
-=3206.24\;\mathrm{mg/100\,g}
+=961.87\;\mathrm{mg/100\,g}
 \]
 
 These invented numbers are for arithmetic practice only and are not actual results or a typical product value.
