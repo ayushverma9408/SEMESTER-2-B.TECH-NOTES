@@ -42,3 +42,4 @@ Each guide is written for learning and lab-record preparation. Fill observation 
 For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reactions · Procedure · Observation table · Calculations · Result · Precautions · Viva questions**.
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, CY12002, Semester II.
+- [Experiment 12 — Detection of Functional Groups in Organic Compounds](./12-Detection-of-Functional-Groups-Organic-Compounds.md)
