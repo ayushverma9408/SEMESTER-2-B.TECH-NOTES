@@ -21,6 +21,7 @@
 15. Determine surface tension of the given organic compound using a stalagmometer.
 
 ## Experiment guides
+- [Experiment 11 — Detection of Special Elements in Organic Compounds](./11-Detection-of-Special-Elements-Organic-Compounds.md)
 - [Experiment 10 — Estimation of Calcium in Milk Powder using EDTA](./10-Estimation-of-Calcium-in-Milk-Powder-EDTA.md)
 - [Experiment 9 — Quantitative Estimation of Cu(II) by Iodometry](./09-Estimation-of-Copper-II-Iodometry.md)
 
