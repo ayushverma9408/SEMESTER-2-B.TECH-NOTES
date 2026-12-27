@@ -44,6 +44,10 @@ Each guide is written for learning and lab-record preparation. Fill observation 
 
 For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reactions · Procedure · Observation table · Calculations · Result · Precautions · Viva questions**.
 
+## Viva preparation
+
+- [Complete Chemistry Lab Viva Preparation — all 15 experiments](./CHEMISTRY-LAB-VIVA-PREPARATION.md)
+
 ## Folder audit
 
 See [AUDIT.md](./AUDIT.md) for the structural and calculation-consistency review of all 15 guides.
