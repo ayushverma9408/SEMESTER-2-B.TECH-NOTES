@@ -13,6 +13,7 @@ A **junior-friendly, syllabus-aligned learning resource** for B.Tech Computer Sc
 4. Work through solved examples yourself, then attempt practice questions.
 5. Use quick revision sheets before tests and examinations.
 6. For laboratory courses, read the background concepts before attempting an experiment and follow your instructor's safety directions.
+7. Use the [central Semester II exam-preparation hub](exam-preparation/README.md) for course-wise revision checklists and practice questions.
 
 ## Semester II subjects
 
