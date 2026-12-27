@@ -1,5 +1,82 @@
-# Exam preparation
+# Semester II — Central Exam Preparation Hub
 
-Central place for revision plans, unit-wise checklists, formula sheets, mock questions and exam-writing guidance.
+Central revision workspace for all eight Semester II courses. Start here before midsem, endsem and practical examinations.
 
-Keep each resource linked to its course code and official unit number.
+> Unit coverage follows the course README files and the NIT Silchar UG syllabus referenced in this repository. Newly authored questions are practice questions, not verified PYQs. Original question-paper PDFs must remain unchanged.
+
+## Semester dashboard
+
+| Course | Title | Type | Exam guide | Learning material |
+|---|---|---|---|---|
+| MA11002 | Numerical and Mathematical Methods for Differential Equations | Theory | [Guide](course-guides/MA11002.md) | [Subject notes](../subjects/MA11002-Numerical-Mathematical-Methods/) |
+| CY11002 | Engineering Chemistry | Theory | [Guide](course-guides/CY11002.md) | [Subject notes](../subjects/CY11002-Engineering-Chemistry/) |
+| ME11002 | Engineering Mechanics | Theory | [Guide](course-guides/ME11002.md) | [Subject notes](../subjects/ME11002-Engineering-Mechanics/) |
+| EE11002 | Electrical and Electronics Science | Theory | [Guide](course-guides/EE11002.md) | [Subject notes](../subjects/EE11002-Electrical-Electronics-Science/) |
+| CS11004 | Discrete Structure | Theory | [Guide](course-guides/CS11004.md) | [Subject notes](../subjects/CS11004-Discrete-Structure/) |
+| ME12002 | Workshop Practice | Practical | [Guide](course-guides/ME12002.md) | [Manuals and record](../subjects/ME12002-Workshop-Practice/) |
+| EE12002 | Electrical and Electronics Science Laboratory | Laboratory | [Guide](course-guides/EE12002.md) | [Lab guides and exam bank](../labs/EE12002-Electrical-Electronics-Lab/) |
+| CY12002 | Chemistry Laboratory | Laboratory | [Guide](course-guides/CY12002.md) | [Lab guides and exam bank](../labs/CY12002-Chemistry-Lab/) |
+
+## How to use this hub
+
+1. Open the course guide and tick each unit only after you can recall and apply it without notes.
+2. Study linked topic notes and class material.
+3. Solve tutorials and assignments independently before reading solutions.
+4. Practise short, medium and long answers; show complete working for numerical questions.
+5. Attempt a timed mock paper and maintain an error log.
+6. Revisit errors after a day and again during final revision.
+
+## Exam-ready standard
+
+- Explain definitions, laws and assumptions in your own words.
+- Solve standard problems and unfamiliar variations.
+- Reproduce important derivations, diagrams, proofs or mechanisms.
+- Show intermediate steps, correct units, signs and a clear final result.
+- Complete answers within the time available for the marks.
+
+## Recommended revision cycle
+
+| Pass | Work | Evidence |
+|---|---|---|
+| 1. Learn | Topic notes, lectures and syllabus | Concept map and doubts list |
+| 2. Recall | Closed-book definitions, laws and formulae | One-page revision sheet |
+| 3. Apply | Tutorials, assignments and worked examples | Error log |
+| 4. Simulate | Timed practice paper | Accuracy and time review |
+| 5. Consolidate | Weak topics and final recall | Completed checklist |
+
+## Mark-wise answer writing
+
+- **2 marks:** precise definition, law, condition, formula or one key observation.
+- **3–4 marks:** principle, short derivation/calculation and result.
+- **5–6 marks:** structured explanation with labelled diagram/proof/calculation and assumptions.
+- **8–10 marks:** complete derivation or multi-step solution with reasoning, units and conclusion.
+
+These are general answer-writing guidelines, not a claimed official paper pattern. Follow the marks and format announced by the instructor.
+
+## PYQ integrity
+
+- Verified PYQ: actual paper with year, exam and source recorded.
+- Memory-based question: recollection clearly labelled as such.
+- Practice question: newly written for revision.
+- Mock paper: original timed simulation.
+
+See the [previous-year paper archive](../previous-year-papers/README.md). Do not label predictions or generated questions as actual past questions.
+
+## Repository rules
+
+- Keep original question-paper PDFs unchanged.
+- Store solutions beside their corresponding papers or in clearly linked solution files.
+- Preserve original question order and marks.
+- Use GitHub-readable mathematics: inline $...$ and display $$...$$.
+- Show derivations and intermediate steps; verify every equation and numerical answer.
+- Link to existing subject notes and lab banks instead of duplicating them.
+
+## Final exam checklist
+
+- [ ] Confirm syllabus and instructor announcements.
+- [ ] Revise every unit and important derivation.
+- [ ] Complete tutorial and assignment questions.
+- [ ] Attempt at least one timed mixed paper.
+- [ ] Review the error log and formula sheet.
+- [ ] Check diagrams, units, signs and presentation.
+- [ ] Keep final revision focused on weak areas.
