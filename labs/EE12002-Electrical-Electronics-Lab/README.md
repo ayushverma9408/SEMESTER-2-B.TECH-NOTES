@@ -18,6 +18,10 @@ This folder follows the nine experiments listed for EE12002 in the NIT Silchar u
 | 8 | Boolean functions using logic gates | [08 — Logic gates](08-Boolean-Functions-Using-Logic-Gates.md) |
 | 9 | Operational-amplifier circuits | [09 — Op-amp circuits](09-Operational-Amplifier-Circuits.md) |
 
+## Viva preparation
+
+- [EE12002 Viva Question Bank — 128 experiment-wise and general viva questions with model answers, formula revision and a 20-question self-test](EE12002-VIVA-QUESTION-BANK.md)
+
 ## Audit
 
 See [AUDIT-REPORT.md](AUDIT-REPORT.md) for syllabus alignment, equation checks, corrections made and remaining limitations. See [Visual-References-and-Tutorials.md](Visual-References-and-Tutorials.md) for externally sourced circuit diagrams, laboratory equipment photos and experiment-wise tutorial links. These are reference examples, not NIT Silchar lab evidence.
