@@ -48,6 +48,10 @@ For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reacti
 
 - [Complete Chemistry Lab Viva Preparation — all 15 experiments](./CHEMISTRY-LAB-VIVA-PREPARATION.md)
 
+## Practical examination question bank
+
+- [Chemistry Lab Practical Question Bank — exam-style questions, worked numericals, balanced reactions, observation interpretation and mock practical sets](./CHEMISTRY-LAB-PRACTICAL-QUESTION-BANK.md)
+
 ## Folder audit
 
 See [AUDIT.md](./AUDIT.md) for the structural and calculation-consistency review of all 15 guides.
