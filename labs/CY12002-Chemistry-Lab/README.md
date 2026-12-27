@@ -46,7 +46,7 @@ For each experiment, record: **Aim · Apparatus/Chemicals · Principle · Reacti
 
 ## Viva preparation
 
-- [Complete Chemistry Lab Viva Preparation — all 15 experiments](./CHEMISTRY-LAB-VIVA-PREPARATION.md)
+- [Chemistry Lab Viva Question Bank — 140+ viva questions with model answers, organized across all 15 experiments, plus rapid-fire revision and self-test](./CHEMISTRY-LAB-VIVA-PREPARATION.md)
 
 ## Practical examination question bank
 
