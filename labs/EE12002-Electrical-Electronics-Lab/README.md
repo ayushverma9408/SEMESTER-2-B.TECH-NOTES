@@ -22,6 +22,11 @@ This folder follows the nine experiments listed for EE12002 in the NIT Silchar u
 
 - [EE12002 Viva Question Bank — 128 experiment-wise and general viva questions with model answers, formula revision and a 20-question self-test](EE12002-VIVA-QUESTION-BANK.md)
 
+## Exam preparation
+
+- [Exam Questions Folder](exam-questions/README.md) — experiment-wise practical questions, solved numerical problems, midsem and endsem practice papers, three mock practical assessments, and a separate verified-PYQ collection template.
+- [EE12002 Viva Question Bank](EE12002-VIVA-QUESTION-BANK.md) — 128 viva questions with model answers and a self-test.
+
 ## Audit
 
 See [AUDIT-REPORT.md](AUDIT-REPORT.md) for syllabus alignment, equation checks, corrections made and remaining limitations. See [Visual-References-and-Tutorials.md](Visual-References-and-Tutorials.md) for externally sourced circuit diagrams, laboratory equipment photos and experiment-wise tutorial links. These are reference examples, not NIT Silchar lab evidence.
