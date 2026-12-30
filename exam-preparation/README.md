@@ -21,6 +21,11 @@ Central revision workspace for all eight Semester II courses. Start here before 
 
 Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-MAP.md). It records the books prescribed for each course, maps them to syllabus units, explains how to select exercises, and defines provenance labels for textbook exercises, assignment-linked questions, verified PYQs and original practice. Exact exercise numbers must be verified against the edition actually used.
 
+## External archive mapping
+
+- [CSE23 archive mapping](CSE23-ARCHIVE-MAPPING.md) — older-batch lessons classified as current-syllabus matches, partial matches, enrichment or out-of-scope.
+- [Textbook and question-source map](TEXTBOOK-AND-QUESTION-SOURCE-MAP.md) — prescribed books, unit-wise exercise strategy and question provenance rules.
+
 ## How to use this hub
 
 1. Open the course guide and tick each unit only after you can recall and apply it without notes.
