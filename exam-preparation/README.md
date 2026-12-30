@@ -17,6 +17,10 @@ Central revision workspace for all eight Semester II courses. Start here before 
 | EE12002 | Electrical and Electronics Science Laboratory | Laboratory | [Guide](course-guides/EE12002.md) | [Lab guides and exam bank](../labs/EE12002-Electrical-Electronics-Lab/) |
 | CY12002 | Chemistry Laboratory | Laboratory | [Guide](course-guides/CY12002.md) | [Lab guides and exam bank](../labs/CY12002-Chemistry-Lab/) |
 
+## Textbook-driven question preparation
+
+Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-MAP.md). It records the books prescribed for each course, maps them to syllabus units, explains how to select exercises, and defines provenance labels for textbook exercises, assignment-linked questions, verified PYQs and original practice. Exact exercise numbers must be verified against the edition actually used.
+
 ## How to use this hub
 
 1. Open the course guide and tick each unit only after you can recall and apply it without notes.
