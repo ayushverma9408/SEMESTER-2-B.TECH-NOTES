@@ -34,6 +34,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [CY11002 Unit II question bank](CY11002-UNIT-II-QUESTION-BANK.md) — fuel classification, HCV/LCV, bomb calorimetry, biofuels, petroleum refining, knocking, octane/cetane and petrochemicals.
 - [CY11002 Unit III question bank](CY11002-UNIT-III-QUESTION-BANK.md) — nanoscale properties, synthesis, characterization, applications, green chemistry principles and atom economy.
 - [CY11002 Unit IV question bank](CY11002-UNIT-IV-QUESTION-BANK.md) — redox, galvanic cells, EMF, Nernst equation, pH, batteries, fuel cells, corrosion mechanisms and prevention.
+- [CY11002 Unit V question bank](CY11002-UNIT-V-QUESTION-BANK.md) — hardness, EDTA, lime-soda, zeolite, ion exchange, boiler troubles, water treatment, BOD and COD.
 
 ## How to use this hub
 
