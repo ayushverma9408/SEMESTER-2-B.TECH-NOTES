@@ -295,7 +295,7 @@ If your course uses a normalization factor such as (\sqrt{2/\pi}), include that 
 | 6 | (-1/4s+1/2s^2+1/4(s+2)), hence (-1/4+ t/2+e^{-2t}/4) |
 | 7 | ((s+2)/((s+2)^2+4)), hence (e^{-2t}\cos2t) |
 | 8 | ((t-2)u(t-2)) |
-| 9 | (\frac18(1-\cos2t)) |
+| 9 | \\(t/4-\\sin(2t)/8\\) |
 | 10 | (y=2(1-e^{-2t})) |
 | 11 | (y=\sin2t) |
 | 12 | (y=e^t+e^{-t}=2\cosh t) |
@@ -307,7 +307,7 @@ If your course uses a normalization factor such as (\sqrt{2/\pi}), include that 
 | 18 | (a/(a^2+\alpha^2)) |
 | 19 | (e^{-i\omega a}F(\omega)) |
 | 20 | It reconstructs (f) from its spectrum; constants/signs depend on the declared convention. |
-| 21 | (1/4-\frac14e^{-t}+\frac14te^{-t}) |
+| 21 | \\(1-e^{-t}-te^{-t}\\) |
 | 22 | (y=te^{-t}) |
 | 23 | (\frac\pi2-\frac4\pi\sum_{k=0}^{\infty}\frac{\cos((2k+1)x)}{(2k+1)^2}) |
 | 24 | (b_n=\frac2L\int_0^Lx(L-x)\sin(n\pi x/L)dx=\frac{4L^2(1-(-1)^n)}{n^3\pi^3}) |
