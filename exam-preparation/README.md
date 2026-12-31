@@ -29,6 +29,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [MA11002 Unit I question bank](MA11002-UNIT-I-QUESTION-BANK.md) — worked ODE examples, practice sets, answer key and a 30-mark mock test.
 - [MA11002 Unit II question bank](MA11002-UNIT-II-QUESTION-BANK.md) — PDE formation, Lagrange, Charpit, constant-coefficient PDEs, classification and separation of variables.
 - [MA11002 Unit III question bank](MA11002-UNIT-III-QUESTION-BANK.md) — Laplace transforms, convolution, ODEs by Laplace, Fourier series and Fourier transforms.
+- [MA11002 Unit IV question bank](MA11002-UNIT-IV-QUESTION-BANK.md) — finite differences, interpolation, root-finding, iterative linear systems, Picard, Taylor and RK4.
 
 ## How to use this hub
 
