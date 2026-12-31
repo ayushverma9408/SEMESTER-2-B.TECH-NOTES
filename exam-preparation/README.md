@@ -35,6 +35,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [CY11002 Unit III question bank](CY11002-UNIT-III-QUESTION-BANK.md) — nanoscale properties, synthesis, characterization, applications, green chemistry principles and atom economy.
 - [CY11002 Unit IV question bank](CY11002-UNIT-IV-QUESTION-BANK.md) — redox, galvanic cells, EMF, Nernst equation, pH, batteries, fuel cells, corrosion mechanisms and prevention.
 - [CY11002 Unit V question bank](CY11002-UNIT-V-QUESTION-BANK.md) — hardness, EDTA, lime-soda, zeolite, ion exchange, boiler troubles, water treatment, BOD and COD.
+- [CY11002 Unit VI question bank](CY11002-UNIT-VI-QUESTION-BANK.md) — electromagnetic spectrum, UV-Visible, Beer-Lambert law, IR, NMR and structure elucidation.
 
 ## How to use this hub
 
