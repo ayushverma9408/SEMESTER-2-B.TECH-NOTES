@@ -40,6 +40,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [ME11002 Unit II question bank](ME11002-UNIT-II-QUESTION-BANK.md) — plane trusses, support reactions, zero-force members, method of joints/sections, virtual work and connected-body constraints.
 - [ME11002 Unit III question bank](ME11002-UNIT-III-QUESTION-BANK.md) — centroids, composite areas and holes, Pappus's theorems, area and polar moments of inertia, and axis theorems.
 - [ME11002 Unit IV question bank](ME11002-UNIT-IV-QUESTION-BANK.md) — particle and rigid-body kinematics/kinetics, constraints, Newton and D'Alembert, work-energy, impulse-momentum, impact and rolling.
+- [EE11002 Unit II question bank](EE11002-UNIT-II-QUESTION-BANK.md) — AC fundamentals, phasors, R/L/C, series RL/RC/RLC, resonance, AC power, power factor and balanced three-phase star/delta; worked examples, practice answers and 50-mark mock.
 - [EE11002 Unit I question bank](EE11002-UNIT-I-QUESTION-BANK.md) — electrical safety, basic quantities, KCL/KVL, resistor networks, source transformation, superposition, Thevenin, Norton and maximum power transfer.
 
 ## How to use this hub
