@@ -38,6 +38,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [CY11002 Unit VI question bank](CY11002-UNIT-VI-QUESTION-BANK.md) — electromagnetic spectrum, UV-Visible, Beer-Lambert law, IR, NMR and structure elucidation.
 - [ME11002 Unit I question bank](ME11002-UNIT-I-QUESTION-BANK.md) — force systems, moments, equivalent systems, equilibrium, Coulomb friction, wedges and belts.
 - [ME11002 Unit II question bank](ME11002-UNIT-II-QUESTION-BANK.md) — plane trusses, support reactions, zero-force members, method of joints/sections, virtual work and connected-body constraints.
+- [ME11002 Unit III question bank](ME11002-UNIT-III-QUESTION-BANK.md) — centroids, composite areas and holes, Pappus's theorems, area and polar moments of inertia, and axis theorems.
 
 ## How to use this hub
 
