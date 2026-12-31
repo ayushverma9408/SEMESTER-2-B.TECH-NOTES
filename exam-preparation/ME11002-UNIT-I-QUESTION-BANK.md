@@ -328,16 +328,16 @@ The relation depends on the stated wedge orientation, contact friction and smoot
 | 21 | \(A_y+B_y=6\); moments about A: \(5B_y=2(1)+4(3)=14\). \(B_y=2.8\\,kN\), \(A_y=3.2\\,kN\). |
 | 22 | \(N=600\\,N\), \(F_{lim}=150\\,N\). Required friction is 120 N, so friction is 120 N and equilibrium is possible. |
 | 23 | \(W\\sin25^\\circ=169.05\\,N\); \(N=362.52\\,N\); \(F_{lim}=181.26\\,N\). Static equilibrium is possible. |
-| 24 | \(N=700-P\\sin20^\\circ\); \(P\\cos20^\\circ=0.30N\). \(P=210/(\\cos20^\\circ+0.30\\sin20^\\circ)\\approx207.0\\,N\). |
-| 25 | \(N=500\\cos20^\\circ\); \(P=500\\sin20^\\circ+0.25N\\approx288.1\\,N\). |
-| 26 | \(\beta=210\\pi/180=3.665\\,rad\); \(T_1=150e^{0.20(3.665)}\\approx312.0\\,N\). |
+| 24 | \(N=700-P\\sin20^\\circ\); \(P\\cos20^\\circ=0.30N\). \(P=210/(\\cos20^\\circ+0.30\\sin20^\\circ)\\approx201.5\\,N\). |
+| 25 | \(N=500\\cos20^\\circ\); \(P=500\\sin20^\\circ+0.25N\\approx288.5\\,N\). |
+| 26 | \(\beta=210\\pi/180=3.665\\,rad\); \(T_1=150e^{0.20(3.665)}\\approx312.2\\,N\). |
 | 27 | \(\mu=\\ln(900/300)/\\pi\\approx0.350\). |
 | 28 | \(P=(700-250)(8)=3600\\,W=3.60\\,kW\). |
 | 29 | Ladder geometry: height 3.2 m. Moments about foot: \(3.2N_B=180(1.2)+300(1.8)=756\), so \(N_B=236.25\\,N\). Thus floor friction \(=236.25\\,N\), floor normal \(=480\\,N\), and \(\mu_{min}=0.4922\). |
-| 30 | \(P=W\\tan(10^\\circ+\\tan^{-1}0.20)\\approx0.779\\,kN\), for the stated orientation and impending upward load motion. |
+| 30 | \(P=W\\tan(10^\\circ+\\tan^{-1}0.20)\\approx0.780\\,kN\), for the stated orientation and impending upward load motion. |
 | 31 | Required table friction would be 40 N; maximum static friction \(=0.20(150)=30\\,N\). Static equilibrium is impossible. |
 | 32 | Let \(A_x,A_y,B_y\). \(\sum F_x=0\\Rightarrow A_x=0\). Moments about A: \(3B_y-2(1)-1=0\\Rightarrow B_y=1\\,kN\). Then \(A_y=1\\,kN\). |
-| 33 | Resolve horizontal P: up-plane component \(P\\cos30^\\circ\), into-plane component \(P\\sin30^\\circ\). \(N=600\\cos30^\\circ+P\\sin30^\\circ\). At impending upward motion: \(P\\cos30^\\circ=600\\sin30^\\circ+0.20N\). \(P\\approx463.3\\,N\). |
+| 33 | Resolve horizontal P: up-plane component \(P\\cos30^\\circ\), into-plane component \(P\\sin30^\\circ\). \(N=600\\cos30^\\circ+P\\sin30^\\circ\). At impending upward motion: \(P\\cos30^\\circ=600\\sin30^\\circ+0.20N\). \(P\\approx527.3\\,N\). |
 | 34 | \(\beta=240^\\circ=4\\pi/3\\,rad\). \(T_2=1200e^{-0.25(4\\pi/3)}\\approx419.5\\,N\). |
 | 35 | Ladder geometry is 3-4-5. Height 4 m; ladder weight acts 1.5 m horizontally from foot; person acts 2.4 m horizontally from foot. Moments about foot: \(4N_B=250(1.5)+500(2.4)=1575\), so \(N_B=393.75\\,N\). Horizontal equilibrium gives floor friction \(393.75\\,N\); vertical equilibrium gives floor normal \(750\\,N\). Thus \(\mu_{min}=0.525\). |
 
