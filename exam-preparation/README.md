@@ -32,6 +32,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [MA11002 Unit IV question bank](MA11002-UNIT-IV-QUESTION-BANK.md) — finite differences, interpolation, root-finding, iterative linear systems, Picard, Taylor and RK4.
 - [CY11002 Unit I question bank](CY11002-UNIT-I-QUESTION-BANK.md) — polymer classification, polymerisation, polyethylene, CPVC, conducting/biodegradable polymers and composites.
 - [CY11002 Unit II question bank](CY11002-UNIT-II-QUESTION-BANK.md) — fuel classification, HCV/LCV, bomb calorimetry, biofuels, petroleum refining, knocking, octane/cetane and petrochemicals.
+- [CY11002 Unit III question bank](CY11002-UNIT-III-QUESTION-BANK.md) — nanoscale properties, synthesis, characterization, applications, green chemistry principles and atom economy.
 
 ## How to use this hub
 
