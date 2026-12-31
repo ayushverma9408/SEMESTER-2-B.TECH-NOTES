@@ -179,6 +179,11 @@
 - [Lesson 113 — Op-Amp Combined Circuit Numerical Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/113-Op-Amp-Combined-Circuit-Numerical-Masterclass.md)
 - [Lesson 114 — Digital Logic K-Map and MUX Design Masterclass](Unit-17-Multi-Concept-Numerical-Masterclass/114-Digital-Logic-Kmap-and-Mux-Design-Masterclass.md)
 
+## Exam preparation
+
+- [EE11002 Unit I — Electrical Safety and DC Networks question bank](../../exam-preparation/EE11002-UNIT-I-QUESTION-BANK.md)
+- [EE11002 Unit II — AC Circuits question bank](../../exam-preparation/EE11002-UNIT-II-QUESTION-BANK.md)
+
 ## Study material
 
 - [ ] Unit notes
