@@ -25,7 +25,8 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 
 - [CSE23 archive mapping](CSE23-ARCHIVE-MAPPING.md) — older-batch lessons classified as current-syllabus matches, partial matches, enrichment or out-of-scope.
 - [Textbook and question-source map](TEXTBOOK-AND-QUESTION-SOURCE-MAP.md)
-- [MA11002 textbook chapter map](MA11002-TEXTBOOK-CHAPTER-MAP.md) — chapter-to-unit crosswalk for Kreyszig, Grewal and Jain–Iyengar–Jain; exercise numbers are left unfilled until verified in the exact edition. — prescribed books, unit-wise exercise strategy and question provenance rules.
+- [MA11002 textbook chapter map](MA11002-TEXTBOOK-CHAPTER-MAP.md) — chapter-to-unit crosswalk for Kreyszig, Grewal and Jain–Iyengar–Jain; exercise numbers are left unfilled until verified in the exact edition.
+- [MA11002 Unit I question bank](MA11002-UNIT-I-QUESTION-BANK.md) — worked ODE examples, practice sets, answer key and a 30-mark mock test.
 
 ## How to use this hub
 
