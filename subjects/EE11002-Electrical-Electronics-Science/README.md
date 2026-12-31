@@ -183,6 +183,7 @@
 
 - [EE11002 Unit I — Electrical Safety and DC Networks question bank](../../exam-preparation/EE11002-UNIT-I-QUESTION-BANK.md)
 - [EE11002 Unit II — AC Circuits question bank](../../exam-preparation/EE11002-UNIT-II-QUESTION-BANK.md)
+- [EE11002 Unit III — Measuring Instruments question bank](../../exam-preparation/EE11002-UNIT-III-QUESTION-BANK.md)
 
 ## Study material
 
