@@ -176,7 +176,7 @@ $$\boxed{I_x\approx5.674\times10^6\text{ mm}^4}$$
 An annulus has outer radius 40 mm and inner radius 15 mm.
 
 $$J_O=\frac{\pi}{2}(40^4-15^4)$$
-$$=\boxed{1,253,593.75\pi\text{ mm}^4}$$
+$$=\boxed{1,254,687.5\pi\text{ mm}^4}$$
 
 Numerically, $J_O\approx3.938\times10^6$ mm⁴.
 
@@ -281,7 +281,7 @@ Numerically, $J_O\approx3.938\times10^6$ mm⁴.
 | 21 | $I_G=bh^3/36=120(90)^3/36=2.43\times10^6$ mm⁴. |
 | 22 | $R=25$ mm; $I_x=\pi R^4/4=97,656.25\pi$ mm⁴; $J=\pi R^4/2=195,312.5\pi$ mm⁴. |
 | 23 | $I_G=100(80)^3/12=4.266667\times10^6$; $Ad^2=8000(20)^2=3.2\times10^6$. Total $7.466667\times10^6$ mm⁴. |
-| 24 | Rectangle $J=(bh/12)(b^2+h^2)$ about centre $=80(60)(80^2+60^2)/12=5.60\times10^6$ mm⁴. Hole $J=\pi(10)^4/2=5000\pi$. Subtract: $J\approx5.5843\times10^6$ mm⁴. |
+| 24 | Rectangle $J=(bh/12)(b^2+h^2)$ about centre $=80(60)(80^2+60^2)/12=4.00\times10^6$ mm⁴. Hole $J=\pi(10)^4/2=5000\pi$. Subtract: $J\approx3.9843\times10^6$ mm⁴. |
 | 25 | $J=\frac{\pi}{2}(40^4-20^4)=1,200,000\pi$ mm⁴. |
 | 26 | $A_1=2000,y_1=10$; $A_2=2400,y_2=50$. $\bar y=140000/4400=31.818$ mm. |
 | 27 | $I_x=\sum(I_{Gi}+A_id_i^2)\approx2.5321\times10^6$ mm⁴. |
