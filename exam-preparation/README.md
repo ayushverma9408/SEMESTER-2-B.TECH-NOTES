@@ -39,6 +39,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [ME11002 Unit I question bank](ME11002-UNIT-I-QUESTION-BANK.md) — force systems, moments, equivalent systems, equilibrium, Coulomb friction, wedges and belts.
 - [ME11002 Unit II question bank](ME11002-UNIT-II-QUESTION-BANK.md) — plane trusses, support reactions, zero-force members, method of joints/sections, virtual work and connected-body constraints.
 - [ME11002 Unit III question bank](ME11002-UNIT-III-QUESTION-BANK.md) — centroids, composite areas and holes, Pappus's theorems, area and polar moments of inertia, and axis theorems.
+- [ME11002 Unit IV question bank](ME11002-UNIT-IV-QUESTION-BANK.md) — particle and rigid-body kinematics/kinetics, constraints, Newton and D'Alembert, work-energy, impulse-momentum, impact and rolling.
 
 ## How to use this hub
 
