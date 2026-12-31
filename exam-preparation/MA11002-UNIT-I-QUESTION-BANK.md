@@ -257,7 +257,7 @@ Answers are provided for checking. Show your own working before consulting them.
 | 10 | \(y=C_1\cos x+C_2\sin x-\frac13\sin2x\) |
 | 11 | \(y=C_1x^4+C_2x^{-1}\) |
 | 12 | \(y=C_1\cos(3\ln x)+C_2\sin(3\ln x)\) |
-| 13 | \(y=C_1+C_2x^2+\frac{x^2}{2}\ln x-\frac{3x^2}{4}\) |
+| 13 | \(y=C_1+C_2x^2+\frac{x^2}{2}\ln x\) |
 | 14 | \(y=C_1\cos x+C_2\sin x-x\cos x+\sin x\ln|\sin x|\) |
 | 15 | \(y=C_1e^x+C_2e^{-x}+\frac13e^{2x}\) |
 | 16 | \(e^xy+ x^2+y^2=C\) |
