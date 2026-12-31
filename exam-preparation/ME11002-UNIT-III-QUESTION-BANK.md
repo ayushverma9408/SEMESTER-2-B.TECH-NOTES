@@ -286,7 +286,7 @@ Numerically, $J_O\approx3.938\times10^6$ mm⁴.
 | 26 | $A_1=2000,y_1=10$; $A_2=2400,y_2=50$. $\bar y=140000/4400=31.818$ mm. |
 | 27 | $I_x=\sum(I_{Gi}+A_id_i^2)\approx2.5321\times10^6$ mm⁴. |
 | 28 | Remaining centroid has $\bar y=40$ mm. Both component centroids lie on that horizontal axis, so $I_x=120(80)^3/12-\pi(10)^4/4\approx5.1121\times10^6$ mm⁴. |
-| 29 | Rectangle: $A_r=6000$, $y_r=30$. Semicircle removed: $A_s=-200\pi$, $y_s=60-4(20)/(3\pi)$. $\bar y=[6000(30)-200\pi(60-80/(3\pi))]/(6000-200\pi)\approx29.05$ mm. |
+| 29 | Rectangle: $A_r=6000$, $y_r=30$. Semicircle removed: $A_s=-200\pi$, $y_s=60-4(20)/(3\pi)$. $\bar y=[6000(30)-200\pi(60-80/(3\pi))]/(6000-200\pi)\approx27.484$ mm. |
 | 30 | Choose one origin; tabulate signed $A_i,x_i,y_i$; find $\bar x,\bar y$; for each component use its centroidal $I_G$ parallel to required axis plus $A_id_i^2$; subtract the hole's shifted contribution; check symmetry and length⁴ units. |
 
 ---
