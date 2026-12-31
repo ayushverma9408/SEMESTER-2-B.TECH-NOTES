@@ -325,9 +325,9 @@ y_1=1+\frac{0.1+2(0.105)+2(0.10525)+0.110525}{6}.
 | 18 | Bisection brackets and is robust but linear; secant needs no derivative and is typically superlinear; Newton uses a derivative and is locally quadratic under suitable conditions. |
 | 19 | It may diverge or converge to an unintended root; improve the initial guess, bracket the root first, or use a safeguarded method. |
 | 20 | Use the iteration formulas in the formula sheet and preserve update order; the first Jacobi and Gauss–Seidel iterates are those in Examples 5 and 6. |
-| 21 | (y_1(x)=0.5+\int_0^x(t- t^2+1-0.5)dt=0.5+0.5x+x^2/2-x^3/3). |
+| 21 | \\(y_1(x)=0.5+1.5x-x^3/3\\). |
 | 22 | (1+x+x^2+x^3/2). |
-| 23 | One RK4 step gives approximately (y(0.2)\approx0.83516). |
+| 23 | One RK4 step gives \\(y(0.2)\\approx0.8374667\\). |
 | 24 | They make the computation reproducible and show the requested accuracy has actually been reached. |
 
 ## 7. Mini mock test — Unit IV
