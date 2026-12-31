@@ -288,9 +288,9 @@ It satisfies all four boundary conditions and Laplace's equation.
 
 | Q | Final answer / key result |
 |---|---|
-| 1 | \(z=x^2p/(2x)+y^2q/(2y)\) is not the clearest reduced form; directly, \(p=2ax, q=2by\), hence \(z=\frac{xp+yq}{2}\). |
+| 1 | \\(z=\\frac{xp+yq}{2}\\). |
 | 2 | \(yp-xq=0\) (since \(p=2x\phi'\), \(q=2y\phi'\)). |
-| 3 | \(p=2(x-a)\), \(q=2y\), so \(a=x-p/2\); substitute to obtain \(z=py-p^2/4+y^2\). |
+| 3 | \\(p=2(x-a)\\), so \\(a=x-p/2\\); substituting gives \\(z=p^2/4+y^2\\). |
 | 4 | \(z=x^2+3xy+g(y)\). |
 | 5 | \(z=x\sin y+g(x)\). |
 | 6 | \(z=f(x)+g(y)\). |
