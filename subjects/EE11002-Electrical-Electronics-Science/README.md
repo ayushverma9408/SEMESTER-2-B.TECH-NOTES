@@ -83,7 +83,7 @@
 - [EE11002 Unit IV — Electrical Machines question bank](../../exam-preparation/EE11002-UNIT-IV-QUESTION-BANK.md)
 - [EE11002 Unit V — Electronic Devices and Diodes question bank](../../exam-preparation/EE11002-UNIT-V-QUESTION-BANK.md)
 - [EE11002 Unit VI — BJT and MOSFET question bank](../../exam-preparation/EE11002-UNIT-VI-QUESTION-BANK.md)
-- [EE11002 Unit VII — Operational Amplifiers question bank](../../exam-preparation/EE11002-UNIT-VII-QUESTION-BANK.md)
+- [EE11002 Unit VII — Operational Amplifiers question bank](../../exam-preparation/EE11002-UNIT-VII-QUESTION-BANK.md)\n- [EE11002 Unit VIII — Basic Digital Electronics question bank](../../exam-preparation/EE11002-UNIT-VIII-QUESTION-BANK.md)
 
 ## Study material
 
