@@ -57,6 +57,8 @@
 - [Lesson 27 — MOSFET Characteristics and Biasing](Unit-06-BJT-and-MOSFET/27-MOSFET-Characteristics-and-Biasing.md)
 
 ### Unit VII — Operational Amplifiers
+
+### Unit VII — Operational Amplifiers
 - [Lesson 28 — Operational Amplifier Basics and Ideal Op-Amp](Unit-07-Operational-Amplifiers/28-Operational-Amplifier-Basics-and-Ideal-Op-Amp.md)
 - [Lesson 29 — Op-Amp Open-Loop and Transfer Characteristics](Unit-07-Operational-Amplifiers/29-Op-Amp-Open-Loop-and-Transfer-Characteristics.md)
 - [Lesson 30 — Inverting and Non-Inverting Op-Amp Amplifiers](Unit-07-Operational-Amplifiers/30-Inverting-and-Non-Inverting-Amplifiers.md)
@@ -82,6 +84,7 @@
 - [EE11002 Unit III — Measuring Instruments question bank](../../exam-preparation/EE11002-UNIT-III-QUESTION-BANK.md)
 - [EE11002 Unit IV — Electrical Machines question bank](../../exam-preparation/EE11002-UNIT-IV-QUESTION-BANK.md)
 - [EE11002 Unit V — Electronic Devices and Diodes question bank](../../exam-preparation/EE11002-UNIT-V-QUESTION-BANK.md)
+- [EE11002 Unit VI — BJT and MOSFET question bank](../../exam-preparation/EE11002-UNIT-VI-QUESTION-BANK.md)
 
 ## Study material
 
@@ -91,5 +94,6 @@
 - [x] Solved numericals
 - [x] Unit IV exam question bank (original practice, not verified PYQs)
 - [x] Unit V exam question bank (original practice, not verified PYQs)
+- [x] Unit VI exam question bank (original practice, not verified PYQs)
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, EE11002.
