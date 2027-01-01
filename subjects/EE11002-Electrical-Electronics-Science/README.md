@@ -83,6 +83,7 @@
 - [EE11002 Unit IV — Electrical Machines question bank](../../exam-preparation/EE11002-UNIT-IV-QUESTION-BANK.md)
 - [EE11002 Unit V — Electronic Devices and Diodes question bank](../../exam-preparation/EE11002-UNIT-V-QUESTION-BANK.md)
 - [EE11002 Unit VI — BJT and MOSFET question bank](../../exam-preparation/EE11002-UNIT-VI-QUESTION-BANK.md)
+- [EE11002 Unit VII — Operational Amplifiers question bank](../../exam-preparation/EE11002-UNIT-VII-QUESTION-BANK.md)
 
 ## Study material
 
@@ -93,5 +94,6 @@
 - [x] Unit IV exam question bank (original practice, not verified PYQs)
 - [x] Unit V exam question bank (original practice, not verified PYQs)
 - [x] Unit VI exam question bank (original practice, not verified PYQs)
+- [x] Unit VII exam question bank (original practice, not verified PYQs)
 
 **Official source:** NIT Silchar NEP UG syllabus, CSE department section, EE11002.
