@@ -57,8 +57,6 @@
 - [Lesson 27 — MOSFET Characteristics and Biasing](Unit-06-BJT-and-MOSFET/27-MOSFET-Characteristics-and-Biasing.md)
 
 ### Unit VII — Operational Amplifiers
-
-### Unit VII — Operational Amplifiers
 - [Lesson 28 — Operational Amplifier Basics and Ideal Op-Amp](Unit-07-Operational-Amplifiers/28-Operational-Amplifier-Basics-and-Ideal-Op-Amp.md)
 - [Lesson 29 — Op-Amp Open-Loop and Transfer Characteristics](Unit-07-Operational-Amplifiers/29-Op-Amp-Open-Loop-and-Transfer-Characteristics.md)
 - [Lesson 30 — Inverting and Non-Inverting Op-Amp Amplifiers](Unit-07-Operational-Amplifiers/30-Inverting-and-Non-Inverting-Amplifiers.md)
