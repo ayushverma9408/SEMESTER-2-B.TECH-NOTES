@@ -193,3 +193,8 @@ These supplementary lessons focus on proof quality, deeper counting methods, rec
 | 89 | [Algebraic Structures: Operation Tables and Subgroup Tests](Unit-09-Advanced-Exam-Problem-Solving/89-Algebraic-Structures-Operation-Tables-and-Subgroup-Tests.md) |
 | 90 | [CS11004 Advanced 80-Mark Examination Mock and Solutions](Unit-09-Advanced-Exam-Problem-Solving/90-CS11004-Advanced-80-Mark-Examination-Mock-with-Solutions.md) |
 
+
+
+## Exam preparation
+
+- [CS11004 Unit I — Logic question bank](../../exam-preparation/CS11004-UNIT-I-QUESTION-BANK.md) — formula sheet, worked examples, original practice questions, detailed answer key and timed mock.
