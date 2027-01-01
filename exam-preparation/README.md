@@ -43,6 +43,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [EE11002 Unit III question bank](EE11002-UNIT-III-QUESTION-BANK.md) — ammeters, voltmeters, PMMC/MI, shunts, multipliers, wattmeters, energy meters, grounding, earthing and protective devices; worked examples, 36 practice questions, answer key and 50-mark mock.
 - [EE11002 Unit IV question bank](EE11002-UNIT-IV-QUESTION-BANK.md) — DC machines, transformers, three-phase induction motors; formula sheet, 10 worked examples, 36 practice questions with answers and a 50-mark mock.
 - [EE11002 Unit V question bank](EE11002-UNIT-V-QUESTION-BANK.md) — semiconductors, PN junctions, diode models, half/full-wave rectifiers, Zener regulation, clippers and clampers; worked examples, 44 practice questions, answer key and 50-mark mock.
+- [EE11002 Unit VI question bank](EE11002-UNIT-VI-QUESTION-BANK.md) — BJT structure/configurations, DC bias and Q-point, MOSFET fundamentals, operating regions and characteristics; 8 worked examples, 34 practice questions, detailed answer key and 50-mark mock.
 - [EE11002 Unit II question bank](EE11002-UNIT-II-QUESTION-BANK.md) — AC fundamentals, phasors, R/L/C, series RL/RC/RLC, resonance, AC power, power factor and balanced three-phase star/delta; worked examples, practice answers and 50-mark mock.
 - [EE11002 Unit I question bank](EE11002-UNIT-I-QUESTION-BANK.md) — electrical safety, basic quantities, KCL/KVL, resistor networks, source transformation, superposition, Thevenin, Norton and maximum power transfer.
 
