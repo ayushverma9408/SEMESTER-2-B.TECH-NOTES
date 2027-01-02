@@ -12,7 +12,8 @@
 | $A\times B$ | Cartesian product: ordered pairs $(a,b)$ |
 | $\forall$ | For every / for all |
 | $\exists$ | There exists at least one |
-| $\neg p$ | NOT $p$ |
+| $
+eg p$ | NOT $p$ |
 | $p\land q$ | $p$ AND $q$ |
 | $p\lor q$ | $p$ OR $q$ |
 | $p\to q$ | If $p$, then $q$ |
@@ -197,4 +198,5 @@ These supplementary lessons focus on proof quality, deeper counting methods, rec
 
 ## Exam preparation
 
-- [CS11004 Unit I — Logic question bank](../../exam-preparation/CS11004-UNIT-I-QUESTION-BANK.md) — formula sheet, worked examples, original practice questions, detailed answer key and timed mock.\n- [CS11004 Unit II — Set Theory, Functions and Algebraic Structures question bank](../../exam-preparation/CS11004-UNIT-II-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.
+- [CS11004 Unit I — Logic question bank](../../exam-preparation/CS11004-UNIT-I-QUESTION-BANK.md) — formula sheet, worked examples, original practice questions, detailed answer key and timed mock.
+- [CS11004 Unit II — Set Theory, Functions and Algebraic Structures question bank](../../exam-preparation/CS11004-UNIT-II-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.
