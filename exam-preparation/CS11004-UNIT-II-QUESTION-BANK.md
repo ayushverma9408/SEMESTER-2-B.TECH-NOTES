@@ -186,8 +186,8 @@ The two displayed vectors are linearly independent and span $W$. Hence they form
 ### C. Functions
 
 21. Let $f:\mathbb Z\to\mathbb Z$ be $f(n)=n+4$. Test injectivity and surjectivity.
-22. Let $f:\math R\to\math R$ be $f(x)=x^2$. Test injectivity and surjectivity, giving counterexamples where appropriate.
-23. Let $f:\math R\to[0,\infty)$ be $f(x)=x^2$. Is it injective? Is it surjective?
+22. Let $f:\mathbb R\to\mathbb R$ be $f(x)=x^2$. Test injectivity and surjectivity, giving counterexamples where appropriate.
+23. Let $f:\mathbb R\to[0,\infty)$ be $f(x)=x^2$. Is it injective? Is it surjective?
 24. Let $f:A\to B$ be bijective. Explain why its inverse is a function from $B$ to $A$.
 25. If $f(x)=2x+1$ and $g(x)=x-3$, find $f\circ g$ and $g\circ f$.
 26. If $f(x)=5x-10$, find $f^{-1}(x)$.
@@ -242,7 +242,7 @@ The two displayed vectors are linearly independent and span $W$. Hence they form
 27. $F(1)=5$, $F(2)=13$, $F(3)=29$.
 28. An injection maps $|A|$ distinct elements to $|A|$ distinct elements of $B$. Since $|A|=|B|$, its image contains all elements of $B$, so it is onto.
 29. Closed on integers. Associative: $(a*b)*c=a+b+c+2=a*(b*c)$. Identity is $-1$ because $a+(-1)+1=a$.
-30. Semigroup and monoid: addition is associative and identity is 0. Not a group because most integers have no additive inverse? Correction: under addition every integer has inverse $-a$, so it **is an abelian group**.
+30. It is an abelian group: addition is associative and commutative, identity is 0, and every integer $a$ has inverse $-a$.
 31. Not a group: multiplication on $\mathbb Z$ has identity 1, but most elements (e.g. 2) have no multiplicative inverse in $\mathbb Z$.
 32. Multiplication is closed on $\mathbb R\setminus\{0\}$, associative and commutative; identity 1; inverse of $a$ is $1/a$.
 33. $0\leftrightarrow0$, $1\leftrightarrow7$, $2\leftrightarrow6$, $3\leftrightarrow5$, and $4\leftrightarrow4$.
@@ -271,9 +271,9 @@ The two displayed vectors are linearly independent and span $W$. Hence they form
 ### Section B — Medium answer (4 × 5 = 20)
 
 6. Let $A=\{1,2,3,4,5\}$ and $B=\{4,5,6,7\}$. Find union, intersection, both differences and verify one De Morgan identity using $U=\{1,2,3,4,5,6,7,8\}$. (5)
-7. On $\math Z$, define $a\sim b$ iff $a-b$ is divisible by 5. Prove that this is an equivalence relation and state the number of equivalence classes. (5)
+7. On $\mathbb Z$, define $a\sim b$ iff $a-b$ is divisible by 5. Prove that this is an equivalence relation and state the number of equivalence classes. (5)
 8. Let $f:\mathbb R\to\mathbb R$ be $f(x)=4x+7$. Prove it is bijective and find its inverse. (5)
-9. Test whether $(\math Z_5,+_5)$ is a group. Identify its identity and inverses. (5)
+9. Test whether $(\mathbb Z_5,+_5)$ is a group. Identify its identity and inverses. (5)
 
 ### Section C — Long answer (2 × 10 = 20)
 
