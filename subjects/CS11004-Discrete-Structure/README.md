@@ -200,4 +200,5 @@ These supplementary lessons focus on proof quality, deeper counting methods, rec
 
 - [CS11004 Unit I — Logic question bank](../../exam-preparation/CS11004-UNIT-I-QUESTION-BANK.md) — formula sheet, worked examples, original practice questions, detailed answer key and timed mock.
 - [CS11004 Unit II — Set Theory, Functions and Algebraic Structures question bank](../../exam-preparation/CS11004-UNIT-II-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.
-- [CS11004 Unit III — Elementary Combinatorics question bank](../../exam-preparation/CS11004-UNIT-III-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.\n- [CS11004 Unit IV — Number Theory question bank](../../exam-preparation/CS11004-UNIT-IV-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.
+- [CS11004 Unit III — Elementary Combinatorics question bank](../../exam-preparation/CS11004-UNIT-III-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.
+- [CS11004 Unit IV — Number Theory question bank](../../exam-preparation/CS11004-UNIT-IV-QUESTION-BANK.md) — 8 worked examples, 40 original practice questions, detailed answer key and 50-mark mock.
