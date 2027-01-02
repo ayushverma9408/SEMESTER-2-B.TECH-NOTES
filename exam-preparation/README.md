@@ -27,6 +27,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [Textbook and question-source map](TEXTBOOK-AND-QUESTION-SOURCE-MAP.md)
 - [MA11002 textbook chapter map](MA11002-TEXTBOOK-CHAPTER-MAP.md) — chapter-to-unit crosswalk for Kreyszig, Grewal and Jain–Iyengar–Jain; exercise numbers are left unfilled until verified in the exact edition.
 - [CY11002 textbook chapter map](CY11002-TEXTBOOK-CHAPTER-MAP.md) — six-unit topic crosswalk for Jain, Chawla, Glasstone, Dey and Rao et al.; exact chapter/exercise references are deliberately pending edition-level verification.
+- [ME11002 textbook chapter map](ME11002-TEXTBOOK-CHAPTER-MAP.md) — four-unit statics/dynamics crosswalk for Meriam–Kraige, Beer–Johnston, Shames and the listed references; exact exercise references await edition verification.
 - [MA11002 Unit I question bank](MA11002-UNIT-I-QUESTION-BANK.md) — worked ODE examples, practice sets, answer key and a 30-mark mock test.
 - [MA11002 Unit II question bank](MA11002-UNIT-II-QUESTION-BANK.md) — PDE formation, Lagrange, Charpit, constant-coefficient PDEs, classification and separation of variables.
 - [MA11002 Unit III question bank](MA11002-UNIT-III-QUESTION-BANK.md) — Laplace transforms, convolution, ODEs by Laplace, Fourier series and Fourier transforms.
