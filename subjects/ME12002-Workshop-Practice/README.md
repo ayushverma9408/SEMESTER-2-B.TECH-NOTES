@@ -10,7 +10,7 @@
 4. **Fitting shop (6 hours):** Safety; tools and equipment; operations and uses; marking and measuring practice.
 5. **Machine shop (6 hours):** Safety; working principles and demonstrations of lathe, shaper, milling, drilling, grinding and slotting machines; cutting tools.
 
-## Practical record checklist
+## Exam preparation\n\n- [Practical examination and viva question bank](../../exam-preparation/ME12002-PRACTICAL-VIVA-QUESTION-BANK.md) — original revision questions, concise answers, tool-identification drill and mock viva.\n\n## Practical record checklist
 
 - [ ] Workshop safety notes
 - [ ] Carpentry record
