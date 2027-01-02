@@ -54,6 +54,7 @@ Start with the [Textbook and Question-Source Map](TEXTBOOK-AND-QUESTION-SOURCE-M
 - [CS11004 Unit IV question bank](CS11004-UNIT-IV-QUESTION-BANK.md) — divisibility, modular arithmetic, integer representations, primes, GCD/Euclid, Bézout, modular inverses, linear congruences, Fermat's Little Theorem, CRT and cryptography concepts; 8 worked examples, 40 practice questions, detailed answer key and 50-mark mock.
 - [ME12002 practical and viva question bank](ME12002-PRACTICAL-VIVA-QUESTION-BANK.md) — workshop safety, carpentry, welding concepts, fitting, metrology and machine-shop principles; 50 viva questions with answers, tool-identification drill, rapid revision and a 50-mark mock practical/viva.
 - [EE12002 laboratory viva question bank](../labs/EE12002-Electrical-Electronics-Lab/EE12002-VIVA-QUESTION-BANK.md) — 128 experiment-wise and general viva questions with model answers, formula revision and a self-test; paired with the [practical exam question set](../labs/EE12002-Electrical-Electronics-Lab/exam-questions/Practical-Exam-Questions.md), [numerical problems](../labs/EE12002-Electrical-Electronics-Lab/exam-questions/Numerical-Problems.md) and mock practical papers.
+- [CY12002 Chemistry Laboratory preparation](../labs/CY12002-Chemistry-Lab/) — all 15 syllabus experiment guides, 140+ viva questions with model answers, a practical examination question bank, worked numerical problems and a calculation/syllabus audit.
 
 ## How to use this hub
 
