@@ -24,7 +24,8 @@
 
 ### Divisibility and division algorithm
 
-- $a\mid b$ iff $b=ak$ for some $k\in\mathbb Z$ and $a\ne0$.
+- $a\mid b$ iff $b=ak$ for some $k\in\mathbb Z$ and $a
+e0$.
 - If $a\mid b$ and $a\mid c$, then $a\mid (mb+nc)$ for all integers $m,n$.
 - For integer $a$ and positive integer $d$, there are unique $q,r$ such that
   $$a=dq+r,\qquad 0\le r<d.$$
@@ -77,9 +78,11 @@ If solvable, divide by $d$ to obtain one reduced congruence modulo $n/d$. There 
 
 For prime $p$:
 $$a^p\equiv a\pmod p\quad\text{for every integer }a.$$
-If $p\nmid a$, then
+If $p
+mid a$, then
 $$a^{p-1}\equiv1\pmod p.$$
-For prime $p$ and $p\nmid a$, an inverse is
+For prime $p$ and $p
+mid a$, an inverse is
 $$a^{-1}\equiv a^{p-2}\pmod p.$$
 
 ### Chinese Remainder Theorem
@@ -161,7 +164,8 @@ $$\boxed{x\equiv4,9,14,19\pmod{20}}.$$
 
 Find $3^{100}$ modulo 7.
 
-**Solution.** Since 7 is prime and $7\nmid3$, FLT gives $3^6\equiv1\pmod7$. Since $100=6(16)+4$,
+**Solution.** Since 7 is prime and $7
+mid3$, FLT gives $3^6\equiv1\pmod7$. Since $100=6(16)+4$,
 $$3^{100}\equiv3^4=81\equiv4\pmod7.$$
 
 ### Example 7 — Chinese Remainder Theorem
@@ -269,11 +273,12 @@ The totient calculation illustrates a number-theory ingredient in public-key cry
 24. $2^{12}\equiv1\pmod{13}$ and $50=12(4)+2$, so $2^{50}\equiv2^2=4\pmod{13}$.
 25. $5^{10}\equiv1\pmod{11}$ and 100 is a multiple of 10, so the remainder is 1.
 26. $17=2(6)+5$, $6=1(5)+1$, so $1=3(6)-17$. Hence $6^{-1}\equiv3\pmod{17}$.
-27. For prime $p$, $a^p\equiv a\pmod p$ for all integers $a$. If additionally $p\nmid a$, then $a^{p-1}\equiv1\pmod p$.
+27. For prime $p$, $a^p\equiv a\pmod p$ for all integers $a$. If additionally $p
+mid a$, then $a^{p-1}\equiv1\pmod p$.
 28. The theorem's modulus must be prime. Since 15 is composite, the stated prime-modulus conclusion is not guaranteed.
 29. $x=5$ satisfies both; $x\equiv5\pmod6$.
 30. $x=10$ satisfies both; $x\equiv10\pmod{12}$.
-31. $x=8$ satisfies all three; the product modulus is 105, so $x\equiv8\pmod{105}$.
+31. $x=52$ satisfies all three; the product modulus is 105, so $x\equiv52\pmod{105}$.
 32. No. $\gcd(6,9)=3$ does not divide the difference 1.
 33. Yes. $\gcd(4,6)=2$ divides $3-1=2$. Testing gives $x\equiv9\pmod{12}$.
 34. For pairwise coprime moduli, the solution is unique modulo the product of all moduli.
@@ -316,7 +321,8 @@ The totient calculation illustrates a number-theory ingredient in public-key cry
 2. $a\equiv b\pmod n$ iff $n\mid(a-b)$.
 3. Every integer greater than 1 has a unique prime factorisation apart from order.
 4. There are integers $x,y$ with $ax+by=\gcd(a,b)$.
-5. For prime $p$, $a^p\equiv a\pmod p$; if $p\nmid a$, then $a^{p-1}\equiv1\pmod p$.
+5. For prime $p$, $a^p\equiv a\pmod p$; if $p
+mid a$, then $a^{p-1}\equiv1\pmod p$.
 6. $540=2^2\cdot3^3\cdot5$; $360=2^3\cdot3^2\cdot5$, so GCD $=2^2\cdot3^2\cdot5=180$.
 7. $662=414+248$; $414=248+166$; $248=166+82$; $166=2(82)+2$; $82=41(2)$. GCD 2.
 8. GCD is 4 and divides 12. Reduced congruence $2x\equiv3\pmod5$ gives $x\equiv4\pmod5$. Solutions modulo 20: 4, 9, 14, 19.
